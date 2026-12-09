@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generated": "2026-09-18",
-  "asOf": "2026-09-18",
+  "generated": "2026-12-09",
+  "asOf": "2026-12-09",
   "start": "2026-05-30",
   "decay": 0.93,
   "methodology": {
@@ -7153,6 +7153,438 @@
         "scanStatus": "partial",
         "scopeReviewExcludedCount": 2,
         "date": "2026-09-18"
+      },
+      {
+        "sourceId": "archaeology",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 1,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-03"
+      },
+      {
+        "sourceId": "cctv-wenbo",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-03"
+      },
+      {
+        "sourceId": "cultural-relics-news",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-03"
+      },
+      {
+        "sourceId": "museum-association",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-03"
+      },
+      {
+        "sourceId": "ncha",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 1,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-03"
+      },
+      {
+        "sourceId": "xinhua-wenbo",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 1,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-03"
+      },
+      {
+        "sourceId": "archaeology",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 1,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-04"
+      },
+      {
+        "sourceId": "cctv-wenbo",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-04"
+      },
+      {
+        "sourceId": "cultural-relics-news",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-04"
+      },
+      {
+        "sourceId": "museum-association",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 1,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-04"
+      },
+      {
+        "sourceId": "ncha",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 3,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-04"
+      },
+      {
+        "sourceId": "xinhua-wenbo",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 2,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-04"
+      },
+      {
+        "sourceId": "archaeology",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-06"
+      },
+      {
+        "sourceId": "cctv-wenbo",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-06"
+      },
+      {
+        "sourceId": "cultural-relics-news",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-06"
+      },
+      {
+        "sourceId": "museum-association",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-06"
+      },
+      {
+        "sourceId": "ncha",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-06"
+      },
+      {
+        "sourceId": "xinhua-wenbo",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 4,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-06"
+      },
+      {
+        "sourceId": "archaeology",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-07"
+      },
+      {
+        "sourceId": "cctv-wenbo",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-07"
+      },
+      {
+        "sourceId": "cultural-relics-news",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-07"
+      },
+      {
+        "sourceId": "museum-association",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 1,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-07"
+      },
+      {
+        "sourceId": "ncha",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 1,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-07"
+      },
+      {
+        "sourceId": "xinhua-wenbo",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 2,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-07"
+      },
+      {
+        "sourceId": "archaeology",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 1,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-08"
+      },
+      {
+        "sourceId": "cctv-wenbo",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-08"
+      },
+      {
+        "sourceId": "cultural-relics-news",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-08"
+      },
+      {
+        "sourceId": "museum-association",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-08"
+      },
+      {
+        "sourceId": "ncha",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 0,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-08"
+      },
+      {
+        "sourceId": "xinhua-wenbo",
+        "mode": "archive-backfill",
+        "status": "partial",
+        "checkedAt": null,
+        "candidateCount": 1,
+        "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+        "checkedAtStatus": "unknown",
+        "checkedAtNote": "仅有后续补收，没有原日检查时间。",
+        "date": "2026-12-08"
+      },
+      {
+        "sourceId": "archaeology",
+        "mode": "operational",
+        "runType": "live",
+        "status": "success",
+        "checkedAt": "2026-12-09T21:45:09+08:00",
+        "candidateCount": 2,
+        "note": "",
+        "rawCount": 5,
+        "eligibleCount": 5,
+        "acceptedThisRun": 2,
+        "retainedExisting": 0,
+        "finalItemCount": 2,
+        "duplicatesSkipped": 0,
+        "scanStatus": "checked",
+        "date": "2026-12-09"
+      },
+      {
+        "sourceId": "cctv-wenbo",
+        "mode": "operational",
+        "runType": "live",
+        "status": "partial",
+        "checkedAt": "2026-12-09T21:45:38+08:00",
+        "candidateCount": 0,
+        "note": "央视网文博与央视新闻公开页可回溯部分栏目，完整历史索引仍待补齐。",
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "partial",
+        "date": "2026-12-09"
+      },
+      {
+        "sourceId": "cultural-relics-news",
+        "mode": "operational",
+        "runType": "live",
+        "status": "no_update",
+        "checkedAt": "2026-12-09T21:45:09+08:00",
+        "candidateCount": 0,
+        "note": "",
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "checked",
+        "date": "2026-12-09"
+      },
+      {
+        "sourceId": "museum-association",
+        "mode": "operational",
+        "runType": "live",
+        "status": "partial",
+        "checkedAt": "2026-12-09T21:45:11+08:00",
+        "candidateCount": 0,
+        "note": "中国博物馆协会公开资讯、行业资讯、公告和展览档案已回溯。",
+        "rawCount": 2,
+        "eligibleCount": 2,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "partial",
+        "date": "2026-12-09"
+      },
+      {
+        "sourceId": "ncha",
+        "mode": "operational",
+        "runType": "live",
+        "status": "no_update",
+        "checkedAt": "2026-12-09T21:45:07+08:00",
+        "candidateCount": 0,
+        "note": "",
+        "rawCount": 5,
+        "eligibleCount": 5,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "checked",
+        "date": "2026-12-09"
+      },
+      {
+        "sourceId": "xinhua-wenbo",
+        "mode": "operational",
+        "runType": "live",
+        "status": "partial",
+        "checkedAt": "2026-12-09T21:45:12+08:00",
+        "candidateCount": 1,
+        "note": "新华网文博与文化频道公开页可回溯部分栏目，完整历史索引仍待补齐。",
+        "rawCount": 262,
+        "eligibleCount": 11,
+        "acceptedThisRun": 1,
+        "retainedExisting": 0,
+        "finalItemCount": 1,
+        "duplicatesSkipped": 35,
+        "scanStatus": "partial",
+        "date": "2026-12-09"
       }
     ],
     "monitoringStart": "2026-05-30",
@@ -7169,60 +7601,60 @@
     }
   },
   "stats": {
-    "totalMonitoredRecords": 668,
-    "includedProvincialRecords": 173,
-    "provincialEvents": 145,
-    "nationalEvents": 43,
+    "totalMonitoredRecords": 691,
+    "includedProvincialRecords": 186,
+    "provincialEvents": 157,
+    "nationalEvents": 45,
     "internationalEvents": 0,
     "legacyBaselineRecords": 69,
     "archiveBackfillRecords": 418,
-    "fixedPanelMonitoringRecords": 181,
-    "operationalRecords": 181,
+    "fixedPanelMonitoringRecords": 204,
+    "operationalRecords": 204,
     "operationalRecordTypes": {
-      "live": 162,
+      "live": 185,
       "replay": 19,
       "unknown": 0
     },
     "provenanceRecords": {
       "legacy-daily-selection": 69,
       "archive-backfill": 418,
-      "fixed-panel-monitoring": 181
+      "fixed-panel-monitoring": 204
     },
     "otherProvenanceRecords": {},
     "provenanceReconciled": true,
-    "analysisRecords": 599,
+    "analysisRecords": 622,
     "analysisProvenanceRecords": {
       "archive-backfill": 418,
-      "fixed-panel-monitoring": 181
+      "fixed-panel-monitoring": 204
     },
     "excludedNonPanel": 0,
-    "unassigned": 355,
+    "unassigned": 363,
     "panelSourceCount": 6,
-    "coverageDays": 112,
+    "coverageDays": 118,
     "completeCoverageDays": 11,
-    "successfulSourceChecks": 367,
+    "successfulSourceChecks": 370,
     "coverageStatuses": {
-      "success": 151,
-      "no_update": 216,
-      "partial": 304,
+      "success": 152,
+      "no_update": 218,
+      "partial": 337,
       "failed": 1
     },
     "coverageByMode": {
       "archive-backfill": {
-        "checks": 540,
+        "checks": 570,
         "good": 273,
-        "days": 90
+        "days": 95
       },
       "operational": {
-        "checks": 132,
-        "good": 94,
-        "days": 22
+        "checks": 138,
+        "good": 97,
+        "days": 23
       }
     },
-    "archiveBackfillCoverageChecks": 540,
-    "operationalCoverageChecks": 132,
-    "archiveBackfillCoverageDays": 90,
-    "operationalCoverageDays": 22,
+    "archiveBackfillCoverageChecks": 570,
+    "operationalCoverageChecks": 138,
+    "archiveBackfillCoverageDays": 95,
+    "operationalCoverageDays": 23,
     "operationalCoverageByRunType": {
       "replay": {
         "checks": 24,
@@ -7230,25 +7662,725 @@
         "days": 4
       },
       "live": {
-        "checks": 108,
-        "good": 70,
-        "days": 18
+        "checks": 114,
+        "good": 73,
+        "days": 19
       }
     },
-    "liveOperationalCoverageChecks": 108,
-    "liveOperationalCoverageDays": 18,
+    "liveOperationalCoverageChecks": 114,
+    "liveOperationalCoverageDays": 19,
     "replayOperationalCoverageChecks": 24,
     "replayOperationalCoverageDays": 4,
     "recordsBySource": {
-      "ncha": 93,
+      "ncha": 98,
       "cultural-relics-news": 158,
-      "archaeology": 237,
-      "museum-association": 34,
-      "xinhua-wenbo": 52,
+      "archaeology": 242,
+      "museum-association": 36,
+      "xinhua-wenbo": 63,
       "cctv-wenbo": 25
     }
   },
   "events": [
+    {
+      "title": "“鼓韵华章 山海和鸣”展览在西安开展",
+      "firstDate": "2026-12-09",
+      "lastDate": "2026-12-09",
+      "primaryProvince": "广西",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "展览"
+      ],
+      "tags": [
+        "展览",
+        "广西"
+      ],
+      "impact": 60.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-09",
+          "title": "“鼓韵华章 山海和鸣”展览在西安开展",
+          "url": "http://www.sn.xinhuanet.com/20261209/d26c8d6ebfd94dbe876434d7d62395a5/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "http://www.sn.xinhuanet.com/20261209/d26c8d6ebfd94dbe876434d7d62395a5/c.html",
+              "host": "sn.xinhuanet.com",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-c0fc58e7e9",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "关注",
+      "primaryTheme": "展览",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "http://www.sn.xinhuanet.com/20261209/d26c8d6ebfd94dbe876434d7d62395a5/c.html",
+          "host": "sn.xinhuanet.com",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "河南安阳市濮阳蛋库商代墓M168的发掘",
+      "firstDate": "2026-12-08",
+      "lastDate": "2026-12-08",
+      "primaryProvince": "河南",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "考古"
+      ],
+      "tags": [
+        "考古",
+        "河南"
+      ],
+      "impact": 45.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-08",
+          "title": "河南安阳市濮阳蛋库商代墓M168的发掘",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/jbbg/202612/t20261208_6083323.shtml",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "中国考古网",
+              "url": "http://kaogu.cssn.cn/xsqy/kycg/jbbg/202612/t20261208_6083323.shtml",
+              "host": "kaogu.cssn.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "archaeology"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-c5925a6f35",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "一般",
+      "primaryTheme": "考古",
+      "sources": [
+        {
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/jbbg/202612/t20261208_6083323.shtml",
+          "host": "kaogu.cssn.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "archaeology"
+        }
+      ]
+    },
+    {
+      "title": "垂域大模型看山东 | 让文物“开口”，把故事讲准讲透",
+      "firstDate": "2026-12-07",
+      "lastDate": "2026-12-07",
+      "primaryProvince": "山东",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "文化遗产",
+        "数字化",
+        "政策行业"
+      ],
+      "tags": [
+        "文化遗产",
+        "数字化",
+        "政策行业",
+        "山东"
+      ],
+      "impact": 80.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-07",
+          "title": "垂域大模型看山东 | 让文物“开口”，把故事讲准讲透",
+          "url": "http://sd.xinhuanet.com/20261207/7a956b3627ab4659b91341d0b512b638/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "http://sd.xinhuanet.com/20261207/7a956b3627ab4659b91341d0b512b638/c.html",
+              "host": "sd.xinhuanet.com",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-a61cc13bb2",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "重要",
+      "primaryTheme": "文化遗产",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "http://sd.xinhuanet.com/20261207/7a956b3627ab4659b91341d0b512b638/c.html",
+          "host": "sd.xinhuanet.com",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "江西万安：银杏古村乡村文旅促增收",
+      "firstDate": "2026-12-07",
+      "lastDate": "2026-12-07",
+      "primaryProvince": "江西",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业",
+        "江西"
+      ],
+      "impact": 45.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-07",
+          "title": "江西万安：银杏古村乡村文旅促增收",
+          "url": "https://www.news.cn/ci/20261207/fa1ca3f3cc754ac7bdf73584620a6169/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/ci/20261207/fa1ca3f3cc754ac7bdf73584620a6169/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-b589fe11c2",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "一般",
+      "primaryTheme": "政策行业",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261207/fa1ca3f3cc754ac7bdf73584620a6169/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "峨眉山—乐山大佛世界遗产保护与可持续发展国际研讨会开幕",
+      "firstDate": "2026-12-06",
+      "lastDate": "2026-12-06",
+      "primaryProvince": "四川",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "展览",
+        "文化遗产",
+        "国际交流"
+      ],
+      "tags": [
+        "展览",
+        "文化遗产",
+        "国际交流",
+        "四川"
+      ],
+      "impact": 80.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-06",
+          "title": "峨眉山—乐山大佛世界遗产保护与可持续发展国际研讨会开幕",
+          "url": "https://sc.news.cn/20261206/2022cb4d63fa4b6784ac0aab519d5aea/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://sc.news.cn/20261206/2022cb4d63fa4b6784ac0aab519d5aea/c.html",
+              "host": "sc.news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-5519837357",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "重要",
+      "primaryTheme": "展览",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://sc.news.cn/20261206/2022cb4d63fa4b6784ac0aab519d5aea/c.html",
+          "host": "sc.news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "沙埠窑考古发现70年学术交流活动在浙江黄岩举行",
+      "firstDate": "2026-12-06",
+      "lastDate": "2026-12-06",
+      "primaryProvince": "浙江",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "考古",
+        "文化遗产",
+        "国际交流"
+      ],
+      "tags": [
+        "考古",
+        "文化遗产",
+        "国际交流",
+        "浙江"
+      ],
+      "impact": 80.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-06",
+          "title": "沙埠窑考古发现70年学术交流活动在浙江黄岩举行",
+          "url": "http://www.zj.xinhuanet.com/20261206/22ad1238d1384de79d68d9c25dc36fa2/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "http://www.zj.xinhuanet.com/20261206/22ad1238d1384de79d68d9c25dc36fa2/c.html",
+              "host": "zj.xinhuanet.com",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-7fe6b8bbc7",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "重要",
+      "primaryTheme": "考古",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "http://www.zj.xinhuanet.com/20261206/22ad1238d1384de79d68d9c25dc36fa2/c.html",
+          "host": "zj.xinhuanet.com",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "申遗成功三十载 乐山如何写好世界遗产保护答卷",
+      "firstDate": "2026-12-06",
+      "lastDate": "2026-12-06",
+      "primaryProvince": "四川",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "文物保护",
+        "文化遗产",
+        "国际交流"
+      ],
+      "tags": [
+        "文物保护",
+        "文化遗产",
+        "国际交流",
+        "四川"
+      ],
+      "impact": 80.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-06",
+          "title": "申遗成功三十载 乐山如何写好世界遗产保护答卷",
+          "url": "https://sc.news.cn/20261206/37704b6131dc4d2cbe154705c59dc864/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://sc.news.cn/20261206/37704b6131dc4d2cbe154705c59dc864/c.html",
+              "host": "sc.news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-a70f6cb2f9",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "重要",
+      "primaryTheme": "文物保护",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://sc.news.cn/20261206/37704b6131dc4d2cbe154705c59dc864/c.html",
+          "host": "sc.news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "泾源四馆签约 绘就“博物馆之城”新图景",
+      "firstDate": "2026-12-06",
+      "lastDate": "2026-12-06",
+      "primaryProvince": "北京",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "博物馆",
+        "政策行业"
+      ],
+      "tags": [
+        "博物馆",
+        "政策行业",
+        "北京"
+      ],
+      "impact": 60.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-06",
+          "title": "泾源四馆签约 绘就“博物馆之城”新图景",
+          "url": "http://nx.xinhuanet.com/20261206/0395701c774f4e2c986acfb423cc6182/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "http://nx.xinhuanet.com/20261206/0395701c774f4e2c986acfb423cc6182/c.html",
+              "host": "nx.xinhuanet.com",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-4ce455a9cf",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "关注",
+      "primaryTheme": "博物馆",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "http://nx.xinhuanet.com/20261206/0395701c774f4e2c986acfb423cc6182/c.html",
+          "host": "nx.xinhuanet.com",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "中国博物馆协会博物馆传播与推广专委会换届大会暨2026年年会在京召开",
+      "firstDate": "2026-12-04",
+      "lastDate": "2026-12-04",
+      "primaryProvince": "北京",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "博物馆",
+        "政策行业",
+        "文物保护",
+        "文化遗产"
+      ],
+      "tags": [
+        "博物馆",
+        "政策行业",
+        "北京",
+        "文物保护",
+        "文化遗产"
+      ],
+      "impact": 60.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-04",
+          "title": "中国博物馆协会博物馆传播与推广专业委员会2026年年会暨换届工作会议在北京召开",
+          "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=12&contentId=14881",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "中国博物馆协会",
+              "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=12&contentId=14881",
+              "host": "chinamuseum.org.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "museum-association"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "title": "中国博物馆协会博物馆传播与推广专委会换届大会暨2026年年会在京召开",
+          "url": "https://www.news.cn/ci/20261204/14f7c2e016e7478e9dc325f031aa447a/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/ci/20261204/14f7c2e016e7478e9dc325f031aa447a/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-946337dcf2",
+      "sourceTier": "A",
+      "sourceCount": 2,
+      "reportCount": 2,
+      "evidence": 100,
+      "breadth": 65,
+      "impactLabel": "关注",
+      "primaryTheme": "博物馆",
+      "sources": [
+        {
+          "name": "中国博物馆协会",
+          "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=12&contentId=14881",
+          "host": "chinamuseum.org.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "museum-association"
+        },
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261204/14f7c2e016e7478e9dc325f031aa447a/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "潘天寿书画艺术作品在黑龙江省博物馆对公众展出",
+      "firstDate": "2026-12-04",
+      "lastDate": "2026-12-04",
+      "primaryProvince": "黑龙江",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "展览",
+        "博物馆"
+      ],
+      "tags": [
+        "展览",
+        "博物馆",
+        "黑龙江"
+      ],
+      "impact": 60.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-04",
+          "title": "潘天寿书画艺术作品在黑龙江省博物馆对公众展出",
+          "url": "https://www.news.cn/ci/20261204/d09ea5f6164843ae821718c925a89ab0/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/ci/20261204/d09ea5f6164843ae821718c925a89ab0/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-d82bbd44ca",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "关注",
+      "primaryTheme": "展览",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261204/d09ea5f6164843ae821718c925a89ab0/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "摸清家底 建档立制 西藏可移动文物普查筑牢高原文化根基",
+      "firstDate": "2026-12-04",
+      "lastDate": "2026-12-04",
+      "primaryProvince": "西藏",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业",
+        "西藏"
+      ],
+      "impact": 45.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-04",
+          "title": "摸清家底 建档立制 西藏可移动文物普查筑牢高原文化根基",
+          "url": "http://www.ncha.gov.cn/art/2026/12/4/art_722_206246.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "国家文物局",
+              "url": "http://www.ncha.gov.cn/art/2026/12/4/art_722_206246.html",
+              "host": "ncha.gov.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "ncha"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-f703dc894e",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "一般",
+      "primaryTheme": "政策行业",
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/4/art_722_206246.html",
+          "host": "ncha.gov.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "ncha"
+        }
+      ]
+    },
+    {
+      "title": "文旅新探｜上山博物馆：一万年前“稻花香”",
+      "firstDate": "2026-12-03",
+      "lastDate": "2026-12-03",
+      "primaryProvince": "北京",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "博物馆",
+        "政策行业"
+      ],
+      "tags": [
+        "博物馆",
+        "政策行业",
+        "北京"
+      ],
+      "impact": 80.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-03",
+          "title": "文旅新探｜上山博物馆：一万年前“稻花香”",
+          "url": "https://www.news.cn/ci/20261203/c0aa4709035046edbec4ac22b94543e9/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/ci/20261203/c0aa4709035046edbec4ac22b94543e9/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-c658310193",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "重要",
+      "primaryTheme": "博物馆",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261203/c0aa4709035046edbec4ac22b94543e9/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
     {
       "title": "走进沈阳“九·一八”历史博物馆",
       "firstDate": "2026-09-18",
@@ -15843,6 +16975,116 @@
     }
   ],
   "nationalEvents": [
+    {
+      "title": "关于征集博物馆交换展览及企业推广信息的通知",
+      "firstDate": "2026-12-07",
+      "lastDate": "2026-12-07",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "national",
+      "locationConfidence": 0.85,
+      "themes": [
+        "展览",
+        "博物馆",
+        "政策行业"
+      ],
+      "tags": [
+        "展览",
+        "博物馆",
+        "政策行业"
+      ],
+      "impact": 45.0,
+      "scope": "national",
+      "reports": [
+        {
+          "date": "2026-12-07",
+          "title": "关于征集博物馆交换展览及企业推广信息的通知",
+          "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=11&contentId=14882",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "中国博物馆协会",
+              "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=11&contentId=14882",
+              "host": "chinamuseum.org.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "museum-association"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-6aed4ed203",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "一般",
+      "primaryTheme": "政策行业",
+      "sources": [
+        {
+          "name": "中国博物馆协会",
+          "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=11&contentId=14882",
+          "host": "chinamuseum.org.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "museum-association"
+        }
+      ]
+    },
+    {
+      "title": "国家文物局成功追索中国被盗文物",
+      "firstDate": "2026-12-04",
+      "lastDate": "2026-12-04",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "national",
+      "locationConfidence": 0.85,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 80.0,
+      "scope": "national",
+      "reports": [
+        {
+          "date": "2026-12-04",
+          "title": "国家文物局成功追索中国被盗文物",
+          "url": "http://www.ncha.gov.cn/art/2026/12/4/art_722_206249.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "国家文物局",
+              "url": "http://www.ncha.gov.cn/art/2026/12/4/art_722_206249.html",
+              "host": "ncha.gov.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "ncha"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-b5c0593636",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "重要",
+      "primaryTheme": "政策行业",
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/4/art_722_206249.html",
+          "host": "ncha.gov.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "ncha"
+        }
+      ]
+    },
     {
       "title": "讲解传文脉 赛会育英才 第二届“博协杯”全国博物馆讲解大赛决赛在扬州圆满落幕",
       "firstDate": "2026-07-23",

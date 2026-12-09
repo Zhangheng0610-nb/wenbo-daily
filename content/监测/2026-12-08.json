@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "mode": "archive-backfill",
+  "coverage": [
+    {
+      "sourceId": "ncha",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "cultural-relics-news",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "archaeology",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 1,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "museum-association",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "xinhua-wenbo",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 1,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "cctv-wenbo",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    }
+  ],
+  "items": [
+    {
+      "recordId": "operational-20261208-archaeology-0019-6083323shtml",
+      "date": "2026-12-08",
+      "title": "河南安阳市濮阳蛋库商代墓M168的发掘",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/jbbg/202612/t20261208_6083323.shtml"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "河南",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "考古"
+      ],
+      "tags": [
+        "考古",
+        "河南"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-09T21:45:07+08:00",
+      "observationDate": "2026-12-09"
+    },
+    {
+      "recordId": "operational-20261208-xinhua-wenbo-0020-ccb826echtml",
+      "date": "2026-12-08",
+      "title": "文物归途映照世界之变",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/world/20261208/0e359632f531498c9d77ad206ccb826e/c.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "文化遗产",
+        "文物追索",
+        "国际交流"
+      ],
+      "tags": [
+        "文化遗产",
+        "文物追索",
+        "国际交流"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-09T21:45:07+08:00",
+      "observationDate": "2026-12-09"
+    }
+  ]
+}

@@ -1,50 +1,50 @@
 {
- "generated": "2026-09-18",
+ "generated": "2026-12-09",
  "source": "国家文物局官网「文物新闻」栏目",
  "range": {
   "start": "2021-01-01",
-  "end": "2026-09-18"
+  "end": "2026-12-09"
  },
  "stats": {
-  "total": 279,
+  "total": 282,
   "title_hit": 26,
-  "digest_extra": 649,
+  "digest_extra": 651,
   "levels": {
-   "core": 222,
+   "core": 225,
    "ext": 12,
    "tech": 45
   },
-  "digest_articles": 513,
-  "unique_source_pages": 161,
-  "source_article_total": 13789,
-  "source_unique_pages": 4791,
-  "overall_share": 3.36,
+  "digest_articles": 515,
+  "unique_source_pages": 164,
+  "source_article_total": 13798,
+  "source_unique_pages": 4800,
+  "overall_share": 3.42,
   "topic_unique_counts": {
-   "数字保护与数字采集": 82,
-   "AI、三维扫描与科技考古": 76,
-   "数字展览与沉浸式体验": 82,
+   "数字保护与数字采集": 84,
+   "AI、三维扫描与科技考古": 77,
+   "数字展览与沉浸式体验": 83,
    "数字博物馆与公共服务": 30,
-   "数字档案、数据库与知识平台": 49,
+   "数字档案、数据库与知识平台": 50,
    "数字传播与国际交流": 13
   },
-  "classified_article_count": 230,
+  "classified_article_count": 233,
   "unclassified_article_count": 49,
-  "matched_record_count": 279,
-  "content_item_count": 279,
-  "digest_content_item_count": 245,
-  "standalone_content_item_count": 34,
-  "digital_source_pages": 161,
-  "digest_source_pages": 127,
-  "standalone_source_pages": 34,
+  "matched_record_count": 282,
+  "content_item_count": 282,
+  "digest_content_item_count": 247,
+  "standalone_content_item_count": 35,
+  "digital_source_pages": 164,
+  "digest_source_pages": 129,
+  "standalone_source_pages": 35,
   "topic_content_item_counts": {
-   "数字保护与数字采集": 82,
-   "AI、三维扫描与科技考古": 76,
-   "数字展览与沉浸式体验": 82,
+   "数字保护与数字采集": 84,
+   "AI、三维扫描与科技考古": 77,
+   "数字展览与沉浸式体验": 83,
    "数字博物馆与公共服务": 30,
-   "数字档案、数据库与知识平台": 49,
+   "数字档案、数据库与知识平台": 50,
    "数字传播与国际交流": 13
   },
-  "classified_content_item_count": 230,
+  "classified_content_item_count": 233,
   "unclassified_content_item_count": 49
  },
  "quality": {
@@ -53,10 +53,10 @@
   "note": "关键词只负责纳入趋势库；页面按六类行业方向展示。主数据 articles 按原文URL聚合，保留关键词、方向与摘编命中片段；unique_count按原文URL去重，share按国家文物局全部文物新闻原文URL计算。",
   "topic_taxonomy": "六类行业方向和趋势按 content_items 统计；source_pages 仅用于来源页和 page-level 占比；同一摘编父页的不同条目不会继承彼此方向。",
   "incremental_update_mode": "recent source-page scan",
-  "last_incremental_scan_at": "2026-09-18T12:19:41+08:00",
+  "last_incremental_scan_at": "2026-12-09T21:45:28+08:00",
   "last_incremental_scan_window": {
-   "start": "2026-09-05",
-   "end": "2026-09-18"
+   "start": "2026-11-26",
+   "end": "2026-12-09"
   }
  },
  "topic_info": [
@@ -5219,6 +5219,78 @@
    "from_digest": false,
    "digest_title": "",
    "evidence_snippet": "…政策资金扶持，完善非国有产权救治保障措施；四是强化业务指导、帮扶，以项目为抓手培养专业人才。 也有与会者提出，革命文物的数字化不能和其他历史建筑的数字化在同一层面考虑，因为革命文物承载着更多的精神内核，其数字化单一参照历史建筑的数字化标准较为浪费；低级别革命文物产权问题不容回避，希望通过出台相应的指导性文件，如以产权流转、置换来提升基层工作的积极性；工作中存…",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/11/29/art_722_206145.html#digest-2d4a24c157b1",
+   "display_title": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+   "source_url": "/art/2026/11/29/art_722_206145.html",
+   "source_page_title": "一周文物动态摘编（11.21-11.27）",
+   "is_digest_item": true,
+   "t": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+   "d": "2026-11-29",
+   "u": "/art/2026/11/29/art_722_206145.html",
+   "l": "core",
+   "w": "数字化",
+   "topics": [
+    "数字保护与数字采集"
+   ],
+   "matched_keywords": [
+    "数字化",
+    "数字化采集"
+   ],
+   "from_digest": true,
+   "digest_title": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+   "evidence_snippet": "…“一带一路”联合实验室第四次合作推进工作会议在吉尔吉斯斯坦比什凯克举办。会上，中吉分别汇报“一带一路”联合实验室建设期一年来的成果，围绕吉尔吉斯斯坦楚河流域遗址保护研究野外试验场建设、碎叶城等遗址数字化采集、重点科研课题研究、高层次人才联合培养等内容进行探讨，并讨论修改了《吉尔吉斯斯坦历史文化遗迹保护准则》，就保护理念、技术方法和管理程序等核心内容达成共识。",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/12/1/art_722_206209.html",
+   "display_title": "看展览 | 博物馆展讯速览",
+   "source_url": "/art/2026/12/1/art_722_206209.html",
+   "source_page_title": "看展览 | 博物馆展讯速览",
+   "is_digest_item": false,
+   "t": "看展览 | 博物馆展讯速览",
+   "d": "2026-12-01",
+   "u": "/art/2026/12/1/art_722_206209.html",
+   "l": "core",
+   "w": "数字化",
+   "topics": [
+    "数字展览与沉浸式体验"
+   ],
+   "matched_keywords": [
+    "数字化",
+    "VR",
+    "沉浸式"
+   ],
+   "from_digest": false,
+   "digest_title": "",
+   "evidence_snippet": "…馆 时间： 2026年11月10日至2027年4月11日 简介： 展览依托上海孙中山故居纪念馆馆藏珍贵历史文献、老照片等数字化素材，以“和平、奋斗、救中国”为主线，以“广州启程·为和平而来”“沪上停留·重申统一主张”“途径日本·平等联合的亚洲观”“由津抵京·生命最后的嘱托”为脉络，梳理孙中山先生北上的时代背景、行程轨迹、重要演说与历史影响，再现1924年孙中…",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/12/7/art_722_206271.html#digest-7fc97611e3e5",
+   "display_title": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+   "source_url": "/art/2026/12/7/art_722_206271.html",
+   "source_page_title": "一周文物动态摘编（11.28-12.4）",
+   "is_digest_item": true,
+   "t": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+   "d": "2026-12-07",
+   "u": "/art/2026/12/7/art_722_206271.html",
+   "l": "core",
+   "w": "数字化",
+   "topics": [
+    "数字保护与数字采集",
+    "AI、三维扫描与科技考古",
+    "数字档案、数据库与知识平台"
+   ],
+   "matched_keywords": [
+    "数字化",
+    "数字化技术"
+   ],
+   "from_digest": true,
+   "digest_title": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+   "evidence_snippet": "…日，知识产权强国建设第五批典型案例正式发布，山西省云冈研究院《以文物数据保护应用赋能文旅协同发展》入选。近年来，山西省云冈研究院依托高精度三维建模技术、高光谱技术等数字化技术，已完成云冈石窟本体85%文物资源数字化建档工作。此次入选填补了山西省“文物数据知识产权+文旅融合”的示范空白，是山西省云冈研究院深度落实国家文化数字化战略、知识产权强国战略取得的成果。",
    "admission_reason": "strong-body"
   }
  ],
@@ -11681,6 +11753,93 @@
      "d": "2026-09-17",
      "u": "/art/2026/9/17/art_722_204867.html",
      "t": "夯基垒台 积厚成势——革命文物保护利用片区建设迈入新阶段",
+     "l": "core"
+    }
+   ]
+  },
+  {
+   "key": "2026-11",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 2,
+   "source_unique_count": 2,
+   "share": 50.0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/11/29/art_722_206145.html#digest-2d4a24c157b1",
+     "display_title": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+     "source_url": "/art/2026/11/29/art_722_206145.html",
+     "source_page_title": "一周文物动态摘编（11.21-11.27）",
+     "digest_title": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+     "is_digest_item": true,
+     "evidence_snippet": "…“一带一路”联合实验室第四次合作推进工作会议在吉尔吉斯斯坦比什凯克举办。会上，中吉分别汇报“一带一路”联合实验室建设期一年来的成果，围绕吉尔吉斯斯坦楚河流域遗址保护研究野外试验场建设、碎叶城等遗址数字化采集、重点科研课题研究、高层次人才联合培养等内容进行探讨，并讨论修改了《吉尔吉斯斯坦历史文化遗迹保护准则》，就保护理念、技术方法和管理程序等核心内容达成共识。",
+     "matched_keywords": [
+      "数字化",
+      "数字化采集"
+     ],
+     "topics": [
+      "数字保护与数字采集"
+     ],
+     "d": "2026-11-29",
+     "u": "/art/2026/11/29/art_722_206145.html",
+     "t": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+     "l": "core"
+    }
+   ]
+  },
+  {
+   "key": "2026-12",
+   "count": 2,
+   "content_item_count": 2,
+   "source_page_count": 2,
+   "unique_count": 2,
+   "source_count": 7,
+   "source_unique_count": 7,
+   "share": 28.57,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/1/art_722_206209.html",
+     "display_title": "看展览 | 博物馆展讯速览",
+     "source_url": "/art/2026/12/1/art_722_206209.html",
+     "source_page_title": "看展览 | 博物馆展讯速览",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…馆 时间： 2026年11月10日至2027年4月11日 简介： 展览依托上海孙中山故居纪念馆馆藏珍贵历史文献、老照片等数字化素材，以“和平、奋斗、救中国”为主线，以“广州启程·为和平而来”“沪上停留·重申统一主张”“途径日本·平等联合的亚洲观”“由津抵京·生命最后的嘱托”为脉络，梳理孙中山先生北上的时代背景、行程轨迹、重要演说与历史影响，再现1924年孙中…",
+     "matched_keywords": [
+      "数字化",
+      "VR",
+      "沉浸式"
+     ],
+     "topics": [
+      "数字展览与沉浸式体验"
+     ],
+     "d": "2026-12-01",
+     "u": "/art/2026/12/1/art_722_206209.html",
+     "t": "看展览 | 博物馆展讯速览",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/7/art_722_206271.html#digest-7fc97611e3e5",
+     "display_title": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+     "source_url": "/art/2026/12/7/art_722_206271.html",
+     "source_page_title": "一周文物动态摘编（11.28-12.4）",
+     "digest_title": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+     "is_digest_item": true,
+     "evidence_snippet": "…日，知识产权强国建设第五批典型案例正式发布，山西省云冈研究院《以文物数据保护应用赋能文旅协同发展》入选。近年来，山西省云冈研究院依托高精度三维建模技术、高光谱技术等数字化技术，已完成云冈石窟本体85%文物资源数字化建档工作。此次入选填补了山西省“文物数据知识产权+文旅融合”的示范空白，是山西省云冈研究院深度落实国家文化数字化战略、知识产权强国战略取得的成果。",
+     "matched_keywords": [
+      "数字化",
+      "数字化技术"
+     ],
+     "topics": [
+      "数字保护与数字采集",
+      "AI、三维扫描与科技考古",
+      "数字档案、数据库与知识平台"
+     ],
+     "d": "2026-12-07",
+     "u": "/art/2026/12/7/art_722_206271.html",
+     "t": "云冈研究院案例入选知识产权强国建设第五批典型案例",
      "l": "core"
     }
    ]
@@ -20764,6 +20923,105 @@
      "d": "2026-09-17",
      "u": "/art/2026/9/17/art_722_204867.html",
      "t": "夯基垒台 积厚成势——革命文物保护利用片区建设迈入新阶段",
+     "l": "core"
+    }
+   ]
+  },
+  {
+   "key": "2026-W48",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 2,
+   "source_unique_count": 2,
+   "share": 50.0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/11/29/art_722_206145.html#digest-2d4a24c157b1",
+     "display_title": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+     "source_url": "/art/2026/11/29/art_722_206145.html",
+     "source_page_title": "一周文物动态摘编（11.21-11.27）",
+     "digest_title": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+     "is_digest_item": true,
+     "evidence_snippet": "…“一带一路”联合实验室第四次合作推进工作会议在吉尔吉斯斯坦比什凯克举办。会上，中吉分别汇报“一带一路”联合实验室建设期一年来的成果，围绕吉尔吉斯斯坦楚河流域遗址保护研究野外试验场建设、碎叶城等遗址数字化采集、重点科研课题研究、高层次人才联合培养等内容进行探讨，并讨论修改了《吉尔吉斯斯坦历史文化遗迹保护准则》，就保护理念、技术方法和管理程序等核心内容达成共识。",
+     "matched_keywords": [
+      "数字化",
+      "数字化采集"
+     ],
+     "topics": [
+      "数字保护与数字采集"
+     ],
+     "d": "2026-11-29",
+     "u": "/art/2026/11/29/art_722_206145.html",
+     "t": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+     "l": "core"
+    }
+   ]
+  },
+  {
+   "key": "2026-W49",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 6,
+   "source_unique_count": 6,
+   "share": 16.67,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/1/art_722_206209.html",
+     "display_title": "看展览 | 博物馆展讯速览",
+     "source_url": "/art/2026/12/1/art_722_206209.html",
+     "source_page_title": "看展览 | 博物馆展讯速览",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…馆 时间： 2026年11月10日至2027年4月11日 简介： 展览依托上海孙中山故居纪念馆馆藏珍贵历史文献、老照片等数字化素材，以“和平、奋斗、救中国”为主线，以“广州启程·为和平而来”“沪上停留·重申统一主张”“途径日本·平等联合的亚洲观”“由津抵京·生命最后的嘱托”为脉络，梳理孙中山先生北上的时代背景、行程轨迹、重要演说与历史影响，再现1924年孙中…",
+     "matched_keywords": [
+      "数字化",
+      "VR",
+      "沉浸式"
+     ],
+     "topics": [
+      "数字展览与沉浸式体验"
+     ],
+     "d": "2026-12-01",
+     "u": "/art/2026/12/1/art_722_206209.html",
+     "t": "看展览 | 博物馆展讯速览",
+     "l": "core"
+    }
+   ]
+  },
+  {
+   "key": "2026-W50",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 100.0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/7/art_722_206271.html#digest-7fc97611e3e5",
+     "display_title": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+     "source_url": "/art/2026/12/7/art_722_206271.html",
+     "source_page_title": "一周文物动态摘编（11.28-12.4）",
+     "digest_title": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+     "is_digest_item": true,
+     "evidence_snippet": "…日，知识产权强国建设第五批典型案例正式发布，山西省云冈研究院《以文物数据保护应用赋能文旅协同发展》入选。近年来，山西省云冈研究院依托高精度三维建模技术、高光谱技术等数字化技术，已完成云冈石窟本体85%文物资源数字化建档工作。此次入选填补了山西省“文物数据知识产权+文旅融合”的示范空白，是山西省云冈研究院深度落实国家文化数字化战略、知识产权强国战略取得的成果。",
+     "matched_keywords": [
+      "数字化",
+      "数字化技术"
+     ],
+     "topics": [
+      "数字保护与数字采集",
+      "AI、三维扫描与科技考古",
+      "数字档案、数据库与知识平台"
+     ],
+     "d": "2026-12-07",
+     "u": "/art/2026/12/7/art_722_206271.html",
+     "t": "云冈研究院案例入选知识产权强国建设第五批典型案例",
      "l": "core"
     }
    ]
@@ -44379,6 +44637,138 @@
      "l": "core"
     }
    ]
+  },
+  {
+   "key": "2026-11-26",
+   "count": 0,
+   "content_item_count": 0,
+   "source_page_count": 0,
+   "unique_count": 0,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 0.0,
+   "items": []
+  },
+  {
+   "key": "2026-11-29",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 100.0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/11/29/art_722_206145.html#digest-2d4a24c157b1",
+     "display_title": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+     "source_url": "/art/2026/11/29/art_722_206145.html",
+     "source_page_title": "一周文物动态摘编（11.21-11.27）",
+     "digest_title": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+     "is_digest_item": true,
+     "evidence_snippet": "…“一带一路”联合实验室第四次合作推进工作会议在吉尔吉斯斯坦比什凯克举办。会上，中吉分别汇报“一带一路”联合实验室建设期一年来的成果，围绕吉尔吉斯斯坦楚河流域遗址保护研究野外试验场建设、碎叶城等遗址数字化采集、重点科研课题研究、高层次人才联合培养等内容进行探讨，并讨论修改了《吉尔吉斯斯坦历史文化遗迹保护准则》，就保护理念、技术方法和管理程序等核心内容达成共识。",
+     "matched_keywords": [
+      "数字化",
+      "数字化采集"
+     ],
+     "topics": [
+      "数字保护与数字采集"
+     ],
+     "d": "2026-11-29",
+     "u": "/art/2026/11/29/art_722_206145.html",
+     "t": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+     "l": "core"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-01",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 2,
+   "source_unique_count": 2,
+   "share": 50.0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/1/art_722_206209.html",
+     "display_title": "看展览 | 博物馆展讯速览",
+     "source_url": "/art/2026/12/1/art_722_206209.html",
+     "source_page_title": "看展览 | 博物馆展讯速览",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…馆 时间： 2026年11月10日至2027年4月11日 简介： 展览依托上海孙中山故居纪念馆馆藏珍贵历史文献、老照片等数字化素材，以“和平、奋斗、救中国”为主线，以“广州启程·为和平而来”“沪上停留·重申统一主张”“途径日本·平等联合的亚洲观”“由津抵京·生命最后的嘱托”为脉络，梳理孙中山先生北上的时代背景、行程轨迹、重要演说与历史影响，再现1924年孙中…",
+     "matched_keywords": [
+      "数字化",
+      "VR",
+      "沉浸式"
+     ],
+     "topics": [
+      "数字展览与沉浸式体验"
+     ],
+     "d": "2026-12-01",
+     "u": "/art/2026/12/1/art_722_206209.html",
+     "t": "看展览 | 博物馆展讯速览",
+     "l": "core"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-03",
+   "count": 0,
+   "content_item_count": 0,
+   "source_page_count": 0,
+   "unique_count": 0,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 0.0,
+   "items": []
+  },
+  {
+   "key": "2026-12-04",
+   "count": 0,
+   "content_item_count": 0,
+   "source_page_count": 0,
+   "unique_count": 0,
+   "source_count": 3,
+   "source_unique_count": 3,
+   "share": 0.0,
+   "items": []
+  },
+  {
+   "key": "2026-12-07",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 100.0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/7/art_722_206271.html#digest-7fc97611e3e5",
+     "display_title": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+     "source_url": "/art/2026/12/7/art_722_206271.html",
+     "source_page_title": "一周文物动态摘编（11.28-12.4）",
+     "digest_title": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+     "is_digest_item": true,
+     "evidence_snippet": "…日，知识产权强国建设第五批典型案例正式发布，山西省云冈研究院《以文物数据保护应用赋能文旅协同发展》入选。近年来，山西省云冈研究院依托高精度三维建模技术、高光谱技术等数字化技术，已完成云冈石窟本体85%文物资源数字化建档工作。此次入选填补了山西省“文物数据知识产权+文旅融合”的示范空白，是山西省云冈研究院深度落实国家文化数字化战略、知识产权强国战略取得的成果。",
+     "matched_keywords": [
+      "数字化",
+      "数字化技术"
+     ],
+     "topics": [
+      "数字保护与数字采集",
+      "AI、三维扫描与科技考古",
+      "数字档案、数据库与知识平台"
+     ],
+     "d": "2026-12-07",
+     "u": "/art/2026/12/7/art_722_206271.html",
+     "t": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+     "l": "core"
+    }
+   ]
   }
  ],
  "by_year": [
@@ -44434,13 +44824,13 @@
   },
   {
    "key": "2026",
-   "count": 64,
-   "content_item_count": 64,
-   "source_page_count": 33,
-   "unique_count": 33,
-   "source_count": 564,
-   "source_unique_count": 304,
-   "share": 10.86
+   "count": 67,
+   "content_item_count": 67,
+   "source_page_count": 36,
+   "unique_count": 36,
+   "source_count": 573,
+   "source_unique_count": 313,
+   "share": 11.5
   }
  ],
  "content_items": [
@@ -49538,9 +49928,105 @@
    "evidence_snippet": "…政策资金扶持，完善非国有产权救治保障措施；四是强化业务指导、帮扶，以项目为抓手培养专业人才。 也有与会者提出，革命文物的数字化不能和其他历史建筑的数字化在同一层面考虑，因为革命文物承载着更多的精神内核，其数字化单一参照历史建筑的数字化标准较为浪费；低级别革命文物产权问题不容回避，希望通过出台相应的指导性文件，如以产权流转、置换来提升基层工作的积极性；工作中存…",
    "topics": [],
    "is_digest_item": false
+  },
+  {
+   "content_item_id": "/art/2026/11/29/art_722_206145.html#digest-2d4a24c157b1",
+   "display_title": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+   "source_url": "/art/2026/11/29/art_722_206145.html",
+   "source_page_title": "一周文物动态摘编（11.21-11.27）",
+   "digest_title": "中国—吉尔吉斯斯坦文化遗产保护“一带一路”联合实验室建设取得重要成果",
+   "date": "2026-11-29",
+   "level": "core",
+   "matched_keywords": [
+    "数字化",
+    "数字化采集"
+   ],
+   "evidence_snippet": "…“一带一路”联合实验室第四次合作推进工作会议在吉尔吉斯斯坦比什凯克举办。会上，中吉分别汇报“一带一路”联合实验室建设期一年来的成果，围绕吉尔吉斯斯坦楚河流域遗址保护研究野外试验场建设、碎叶城等遗址数字化采集、重点科研课题研究、高层次人才联合培养等内容进行探讨，并讨论修改了《吉尔吉斯斯坦历史文化遗迹保护准则》，就保护理念、技术方法和管理程序等核心内容达成共识。",
+   "topics": [
+    "数字保护与数字采集"
+   ],
+   "is_digest_item": true
+  },
+  {
+   "content_item_id": "/art/2026/12/1/art_722_206209.html",
+   "display_title": "看展览 | 博物馆展讯速览",
+   "source_url": "/art/2026/12/1/art_722_206209.html",
+   "source_page_title": "看展览 | 博物馆展讯速览",
+   "digest_title": "",
+   "date": "2026-12-01",
+   "level": "core",
+   "matched_keywords": [
+    "数字化",
+    "VR",
+    "沉浸式"
+   ],
+   "evidence_snippet": "…馆 时间： 2026年11月10日至2027年4月11日 简介： 展览依托上海孙中山故居纪念馆馆藏珍贵历史文献、老照片等数字化素材，以“和平、奋斗、救中国”为主线，以“广州启程·为和平而来”“沪上停留·重申统一主张”“途径日本·平等联合的亚洲观”“由津抵京·生命最后的嘱托”为脉络，梳理孙中山先生北上的时代背景、行程轨迹、重要演说与历史影响，再现1924年孙中…",
+   "topics": [
+    "数字展览与沉浸式体验"
+   ],
+   "is_digest_item": false
+  },
+  {
+   "content_item_id": "/art/2026/12/7/art_722_206271.html#digest-7fc97611e3e5",
+   "display_title": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+   "source_url": "/art/2026/12/7/art_722_206271.html",
+   "source_page_title": "一周文物动态摘编（11.28-12.4）",
+   "digest_title": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+   "date": "2026-12-07",
+   "level": "core",
+   "matched_keywords": [
+    "数字化",
+    "数字化技术"
+   ],
+   "evidence_snippet": "…日，知识产权强国建设第五批典型案例正式发布，山西省云冈研究院《以文物数据保护应用赋能文旅协同发展》入选。近年来，山西省云冈研究院依托高精度三维建模技术、高光谱技术等数字化技术，已完成云冈石窟本体85%文物资源数字化建档工作。此次入选填补了山西省“文物数据知识产权+文旅融合”的示范空白，是山西省云冈研究院深度落实国家文化数字化战略、知识产权强国战略取得的成果。",
+   "topics": [
+    "数字保护与数字采集",
+    "AI、三维扫描与科技考古",
+    "数字档案、数据库与知识平台"
+   ],
+   "is_digest_item": true
   }
  ],
  "source_pages": [
+  {
+   "source_page_id": "/art/2026/12/7/art_722_206271.html",
+   "source_url": "/art/2026/12/7/art_722_206271.html",
+   "source_page_title": "一周文物动态摘编（11.28-12.4）",
+   "date": "2026-12-07",
+   "is_digest_page": true,
+   "content_item_ids": [
+    "/art/2026/12/7/art_722_206271.html#digest-7fc97611e3e5"
+   ],
+   "content_item_count": 1,
+   "digest_content_item_count": 1,
+   "standalone_content_item_count": 0
+  },
+  {
+   "source_page_id": "/art/2026/12/1/art_722_206209.html",
+   "source_url": "/art/2026/12/1/art_722_206209.html",
+   "source_page_title": "看展览 | 博物馆展讯速览",
+   "date": "2026-12-01",
+   "is_digest_page": false,
+   "content_item_ids": [
+    "/art/2026/12/1/art_722_206209.html"
+   ],
+   "content_item_count": 1,
+   "digest_content_item_count": 0,
+   "standalone_content_item_count": 1
+  },
+  {
+   "source_page_id": "/art/2026/11/29/art_722_206145.html",
+   "source_url": "/art/2026/11/29/art_722_206145.html",
+   "source_page_title": "一周文物动态摘编（11.21-11.27）",
+   "date": "2026-11-29",
+   "is_digest_page": true,
+   "content_item_ids": [
+    "/art/2026/11/29/art_722_206145.html#digest-2d4a24c157b1"
+   ],
+   "content_item_count": 1,
+   "digest_content_item_count": 1,
+   "standalone_content_item_count": 0
+  },
   {
    "source_page_id": "/art/2026/9/17/art_722_204867.html",
    "source_url": "/art/2026/9/17/art_722_204867.html",

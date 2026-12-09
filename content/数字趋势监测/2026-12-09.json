@@ -1,0 +1,71 @@
+{
+ "version": 1,
+ "date": "2026-12-09",
+ "checkedAt": "2026-12-09T21:45:28+08:00",
+ "scanMode": "incremental",
+ "scanWindow": {
+  "start": "2026-11-26",
+  "end": "2026-12-09"
+ },
+ "sourceColumn": 722,
+ "paginationPagesChecked": 1,
+ "sourcePagesChecked": 9,
+ "sourcePagesNew": 3,
+ "contentItemsNew": 3,
+ "duplicatesSkipped": 0,
+ "fetchFailed": 0,
+ "parseFailed": 0,
+ "status": "scan_success_with_update",
+ "note": "",
+ "ordinaryBodyChecks": [
+  {
+   "url": "/art/2026/12/4/art_722_206249.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 370,
+   "titleMatched": false,
+   "bodySha256": "a561f17b8a0015d7c1be53798b9aaf2b071f6b03238e16b0f5ea43362f17105c"
+  },
+  {
+   "url": "/art/2026/12/4/art_722_206246.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 1889,
+   "titleMatched": false,
+   "bodySha256": "b989e3f69f5a81454e9c2139b3ba3a3a6d18e29e5a30c49c60d0df3e3fc339b8"
+  },
+  {
+   "url": "/art/2026/12/4/art_722_206243.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 2207,
+   "titleMatched": false,
+   "bodySha256": "84d2496ecb722291c0c4a3156cef63b92ff723a0157278dc756a2f4a3195bbfc"
+  },
+  {
+   "url": "/art/2026/12/3/art_722_206227.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 2801,
+   "titleMatched": false,
+   "bodySha256": "11b8bd4b716f9594bc9389b0cd31f45813d99764265f960bb1aff294691cb8cc"
+  },
+  {
+   "url": "/art/2026/12/1/art_722_206209.html",
+   "status": "matched",
+   "bodyCharacters": 4108,
+   "titleMatched": false,
+   "bodySha256": "b98e08c876b432f73a56726742b77668476badf3330e2a3a84a1d356ea90137e"
+  },
+  {
+   "url": "/art/2026/12/1/art_722_206207.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 1464,
+   "titleMatched": false,
+   "bodySha256": "c8c027b2d510e81dde6cd76e8f63e5a1c0ab9431d109ed622fe6551dc82eb5da"
+  },
+  {
+   "url": "/art/2026/11/26/art_722_206098.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 395,
+   "titleMatched": false,
+   "bodySha256": "7a7778b3aca95c07e0d04028b5c18f026ebacade85f837733909eed0f8947379"
+  }
+ ]
+}

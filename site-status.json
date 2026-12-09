@@ -1,6 +1,6 @@
 {
-  "latestReport": "2026-09-18",
-  "monitoringDate": "2026-09-18",
+  "latestReport": "2026-12-09",
+  "monitoringDate": "2026-12-09",
   "operational": true,
   "completeSources": 3,
   "expectedSources": 6,
@@ -8,32 +8,32 @@
     {
       "sourceId": "ncha",
       "status": "no_update",
-      "checkedAt": "2026-09-18T11:54:53+08:00"
+      "checkedAt": "2026-12-09T21:45:07+08:00"
     },
     {
       "sourceId": "cultural-relics-news",
       "status": "no_update",
-      "checkedAt": "2026-09-18T11:55:14+08:00"
+      "checkedAt": "2026-12-09T21:45:09+08:00"
     },
     {
       "sourceId": "archaeology",
-      "status": "no_update",
-      "checkedAt": "2026-09-18T11:55:16+08:00"
+      "status": "success",
+      "checkedAt": "2026-12-09T21:45:09+08:00"
     },
     {
       "sourceId": "museum-association",
       "status": "partial",
-      "checkedAt": "2026-09-18T11:55:17+08:00"
+      "checkedAt": "2026-12-09T21:45:11+08:00"
     },
     {
       "sourceId": "xinhua-wenbo",
       "status": "partial",
-      "checkedAt": "2026-09-18T11:55:18+08:00"
+      "checkedAt": "2026-12-09T21:45:12+08:00"
     },
     {
       "sourceId": "cctv-wenbo",
       "status": "partial",
-      "checkedAt": "2026-09-18T11:55:53+08:00"
+      "checkedAt": "2026-12-09T21:45:38+08:00"
     }
   ]
 }
