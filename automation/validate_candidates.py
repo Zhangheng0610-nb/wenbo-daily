@@ -41,6 +41,7 @@ FINAL_EDITORIAL_POOL_REQUIRED_FROM = date(2026, 9, 2)
 def _resolved_path(root, reference):
     if not isinstance(reference, str) or not reference:
         return None
+    root = root.resolve()
     path = (root / reference).resolve()
     if root not in path.parents or not path.exists():
         return None

@@ -2286,8 +2286,12 @@ def parse_jobs(filepath):
             current_item = None
             continue
 
-        # Item header: ### N. Institution — Position  (or ### N. ⏰ ...)
-        item_match = re.match(r'###\s+(\d+)\.\s+(⏰\s*)?(.+?)\s*[—\-]\s*(.+)', stripped)
+        # Drop known editorial badges from the institution name.
+        # Application status is calculated from the dated fields below.
+        item_match = re.match(
+            r'###\s+(\d+)\.\s+(?:【(?:已截止|已结束/需核验|状态待核验)】\s*)?'
+            r'(⏰\s*)?(.+?)\s*[—\-]\s*(.+)', stripped
+        )
         if item_match:
             number = int(item_match.group(1))
             urgent = bool(item_match.group(2))
