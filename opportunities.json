@@ -1,7 +1,250 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T12:46:31.358384+08:00",
+  "generatedAt": "2026-12-19T12:53:26.704756+08:00",
   "items": [
+    {
+      "id": "job-d117cc62b6f253",
+      "kind": "jobs",
+      "institution": "上海市历史博物馆（上海革命历史博物馆）",
+      "position": "文博宣传 1名",
+      "deadline": "2026-12-15 至 2026-12-28 17:00（北京时间）",
+      "deadlineAt": "2026-12-28T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-d117cc62b6f253",
+        "signature": "1d448d78dc138f28cd381e9fe734273846f8f952c618e4f1d0847bc53dfe7237",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+        "method": "source_body_read",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "原文核对了明确的报名期限及投递方式。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-d117cc62b6f253"
+    },
+    {
+      "id": "job-de20090cffc20b",
+      "kind": "jobs",
+      "institution": "上海市历史博物馆（上海革命历史博物馆）",
+      "position": "展览设计与实施 1名",
+      "deadline": "2026-12-15 至 2026-12-28 17:00（北京时间）",
+      "deadlineAt": "2026-12-28T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-de20090cffc20b",
+        "signature": "be654d3724c7c0dc3ae54d0abc26aa7e2d0e2610136c4958f0b1417608f2e189",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+        "method": "source_body_read",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "原文核对了明确的报名期限及投递方式。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-de20090cffc20b"
+    },
+    {
+      "id": "job-8500920bcb7796",
+      "kind": "jobs",
+      "institution": "上海市历史博物馆（上海革命历史博物馆）",
+      "position": "信息科技与数字化 1名",
+      "deadline": "2026-12-15 至 2026-12-28 17:00（北京时间）",
+      "deadlineAt": "2026-12-28T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-8500920bcb7796",
+        "signature": "cf4b46275b48c10c3b2fbca07f0beb46580ebff8dc94662020258fef6492961e",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+        "method": "source_body_read",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "原文核对了明确的报名期限及投递方式。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-8500920bcb7796"
+    },
+    {
+      "id": "job-c6a48da6298c64",
+      "kind": "jobs",
+      "institution": "上海市历史博物馆（上海革命历史博物馆）",
+      "position": "纸质文物修复 1名",
+      "deadline": "2026-12-15 至 2026-12-28 17:00（北京时间）",
+      "deadlineAt": "2026-12-28T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-c6a48da6298c64",
+        "signature": "8672342d88a3c2d9f2fef19386ed544e68d41d457b7cc393e0b81973982ad120",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+        "method": "source_body_read",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "原文核对了明确的报名期限及投递方式。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-c6a48da6298c64"
+    },
+    {
+      "id": "job-3a92dfda7b887f",
+      "kind": "jobs",
+      "institution": "融美术馆",
+      "position": "助理策展人（学习）",
+      "deadline": "2026-12-31（公告未注明具体时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-3a92dfda7b887f",
+        "signature": "4967ecae8a343b710a76e60f31b5e9b8770dd04d9bac74a5531631450c4b869e",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+        "method": "source_body_read",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "原文核对了明确的报名期限及投递方式。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-3a92dfda7b887f"
+    },
+    {
+      "id": "job-758d14fd2f8a97",
+      "kind": "jobs",
+      "institution": "融美术馆",
+      "position": "藏品管理专员",
+      "deadline": "2026-12-31（公告未注明具体时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-758d14fd2f8a97",
+        "signature": "a9005e1f53f13a16d0d220a5e0fc6e6d734e9e0d8b0b273b98f1a29853f0aa01",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+        "method": "source_body_read",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "原文核对了明确的报名期限及投递方式。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-758d14fd2f8a97"
+    },
+    {
+      "id": "job-63de234195a580",
+      "kind": "jobs",
+      "institution": "融美术馆",
+      "position": "展览技术专员",
+      "deadline": "2026-12-31（公告未注明具体时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-63de234195a580",
+        "signature": "c11fd6dacd7dadbada9ef6215b243c37efa739fa160fbeeaadf197c9c194cc9e",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+        "method": "source_body_read",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "原文核对了明确的报名期限及投递方式。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-63de234195a580"
+    },
+    {
+      "id": "job-a2b9b20f7676a1",
+      "kind": "jobs",
+      "institution": "融美术馆",
+      "position": "内容编辑",
+      "deadline": "2026-12-31（公告未注明具体时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-a2b9b20f7676a1",
+        "signature": "778489ff207c7d4a6863e0f96a36a8aab5e03d878291e698b715a7b22434af1e",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+        "method": "source_body_read",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "原文核对了明确的报名期限及投递方式。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-a2b9b20f7676a1"
+    },
+    {
+      "id": "job-79c6d04f67911e",
+      "kind": "jobs",
+      "institution": "融美术馆",
+      "position": "市场推广",
+      "deadline": "2026-12-31（公告未注明具体时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-79c6d04f67911e",
+        "signature": "a15a9051baa3bfa23d96be5db79b811110dee0a372474c5549f6b4e89bccd57a",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+        "method": "source_body_read",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "原文核对了明确的报名期限及投递方式。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-79c6d04f67911e"
+    },
     {
       "id": "job-aa67e6b1ba43c9",
       "kind": "jobs",
@@ -867,31 +1110,125 @@
       "url": "jobs.html?status=all#job-0e5f1058a5cc6f"
     },
     {
-      "id": "job-98be1a548fa804",
+      "id": "job-3eb66e1faa2be8",
       "kind": "intern",
-      "institution": "📍 清华大学艺术博物馆",
-      "position": "展览项目实习生 8—10 名",
-      "deadline": "官方公告未注明统一截止日期；实习时间为2026年9月至12月，原则上不少于1个月、每周到岗不少于3天",
-      "deadlineAt": null,
+      "institution": "文物出版社有限公司",
+      "position": "影像编辑实习生 2名",
+      "deadline": "2026-12-25（公告未注明具体时刻）",
+      "deadlineAt": "2026-12-25T23:59:59+08:00",
       "opensAt": null,
-      "timeStatus": "check",
+      "timeStatus": "open",
       "evidence": {
-        "jobId": "job-98be1a548fa804",
-        "signature": "40ae902670fcbc09d37759584bc487b44d829ef0144d90288cdc37300a9cb2dc",
-        "checkedAt": "2026-09-18T12:03:18+08:00",
-        "reviewAfter": "2026-09-21T12:03:18+08:00",
+        "jobId": "job-3eb66e1faa2be8",
+        "signature": "ff139bef954e46cfbf2238a61036418c1b94bfcf0f8295aa1adf13d87717b5db",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
         "outcome": "supported",
-        "sourceUrl": "https://www.artmuseum.tsinghua.edu.cn/lxwm/zp/zpxz/202608/t20260831_20874.shtml",
+        "sourceUrl": "https://www.wenwu.com/newsinfo/11426258.html",
         "method": "source_body_read",
         "fields": [
           "deadline",
           "application"
         ],
-        "note": "已读取详情正文核对报名窗口与投递方式。未注明截止日期的岗位不承诺仍有空缺；来源正文存于 audit/recruitment-source-review-2026-09-18.json。",
-        "state": "stale",
-        "label": "核验记录已过复核期"
+        "note": "原文核对了明确的报名期限及投递方式。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
       },
-      "url": "intern.html?status=all#job-98be1a548fa804"
+      "url": "intern.html?status=all#job-3eb66e1faa2be8"
+    },
+    {
+      "id": "job-8c30a9a687e780",
+      "kind": "intern",
+      "institution": "托勒密博物馆",
+      "position": "博物馆实习计划（公教与行政／设计）",
+      "deadline": "2026-12-26（公告未注明具体时刻）",
+      "deadlineAt": "2026-12-26T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-8c30a9a687e780",
+        "signature": "754b09ea714c988168f88e3c1a755e49f644403980fd3f9ae7fc17bb5d28fba6",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.ptolemymuseum.org.hk/en/internship",
+        "method": "source_body_read",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "原文核对了明确的报名期限及投递方式。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-8c30a9a687e780"
+    },
+    {
+      "id": "job-032d0cd11cda4b",
+      "kind": "intern",
+      "institution": "杭州易美术馆",
+      "position": "策展实习／设计实习",
+      "deadline": "官网在列，未注明本轮截止或实时空缺（投递前确认）",
+      "deadlineAt": null,
+      "opensAt": null,
+      "timeStatus": "check",
+      "evidence": {
+        "jobId": "job-032d0cd11cda4b",
+        "signature": "6d30d44b6ec62b6e7ae3c701fb50a1fe41887c57b0e973912e9547b0d30903d4",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://yimuseum.com/about/detail/55",
+        "method": "source_body_read",
+        "fields": [
+          "application"
+        ],
+        "note": "机构官网列有投递方式，但未宣布本轮截止或各岗位实时空缺，不能按报名期内展示。",
+        "state": "incomplete",
+        "label": "报名核验依据不完整"
+      },
+      "url": "intern.html?status=all#job-032d0cd11cda4b"
+    },
+    {
+      "id": "job-157ad0e346500e",
+      "kind": "intern",
+      "institution": "上海外滩美术馆",
+      "position": "实习计划（策展研究、公共项目等）",
+      "deadline": "官网长期招募，未注明固定截止或各组实时空缺（投递前确认）",
+      "deadlineAt": null,
+      "opensAt": null,
+      "timeStatus": "check",
+      "evidence": {
+        "jobId": "job-157ad0e346500e",
+        "signature": "73d6f603e50ae289df371871b0ca97a375e146bc294390dd446a6145c197f6ad",
+        "checkedAt": "2026-12-19T12:53:26+08:00",
+        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.rockbundartmuseum.org/join-us",
+        "method": "source_body_read",
+        "fields": [
+          "application"
+        ],
+        "note": "机构官网列有投递方式，但未宣布本轮截止或各岗位实时空缺，不能按报名期内展示。",
+        "state": "incomplete",
+        "label": "报名核验依据不完整"
+      },
+      "url": "intern.html?status=all#job-157ad0e346500e"
+    },
+    {
+      "id": "job-3c91b6fc7bbad2",
+      "kind": "intern",
+      "institution": "📍 清华大学艺术博物馆",
+      "position": "展览项目实习生 8—10 名",
+      "deadline": "旧轮次实习期为2026年9月至12月，要求至少1个月；暂未核实新轮次",
+      "deadlineAt": null,
+      "opensAt": null,
+      "timeStatus": "check",
+      "evidence": {
+        "state": "missing",
+        "label": "报名信息尚无逐项核验记录"
+      },
+      "url": "intern.html?status=all#job-3c91b6fc7bbad2"
     },
     {
       "id": "job-03d4917849af6a",
@@ -921,11 +1258,11 @@
       "url": "intern.html?status=all#job-03d4917849af6a"
     },
     {
-      "id": "job-b9e6a4da997acc",
+      "id": "job-f101be4e00fd64",
       "kind": "intern",
       "institution": "📍 杭州博物馆（国家一级博物馆）",
       "position": "艺术设计 / 教育活动策划 / 文创开发 / 新媒体运营",
-      "deadline": "长期招募（需连续实习 ≥1 个月）",
+      "deadline": "旧公告，当前报名窗口待核实（要求连续至少1个月）",
       "deadlineAt": null,
       "opensAt": null,
       "timeStatus": "check",
@@ -933,14 +1270,14 @@
         "state": "missing",
         "label": "报名信息尚无逐项核验记录"
       },
-      "url": "intern.html?status=all#job-b9e6a4da997acc"
+      "url": "intern.html?status=all#job-f101be4e00fd64"
     },
     {
-      "id": "job-a826137822ef35",
+      "id": "job-35c8026ab3e2a8",
       "kind": "intern",
       "institution": "📍 宁波市天一阁博物院",
       "position": "博物馆讲解宣教（实习生）",
-      "deadline": "未明确（长期招募，至少 1 个月）",
+      "deadline": "旧招聘会条目，当前报名窗口待核实（至少1个月）",
       "deadlineAt": null,
       "opensAt": null,
       "timeStatus": "check",
@@ -948,14 +1285,14 @@
         "state": "missing",
         "label": "报名信息尚无逐项核验记录"
       },
-      "url": "intern.html?status=all#job-a826137822ef35"
+      "url": "intern.html?status=all#job-35c8026ab3e2a8"
     },
     {
-      "id": "job-d298c8834c4bfe",
+      "id": "job-453e945eaa33f0",
       "kind": "intern",
       "institution": "📍 上海震旦博物馆",
       "position": "公教活动及媒体实习生",
-      "deadline": "长期招募（需覆盖 7-9 月，至少 6 个月）",
+      "deadline": "旧公告，当前报名窗口待核实（原岗位需覆盖7至9月，至少6个月）",
       "deadlineAt": null,
       "opensAt": null,
       "timeStatus": "check",
@@ -963,14 +1300,14 @@
         "state": "missing",
         "label": "报名信息尚无逐项核验记录"
       },
-      "url": "intern.html?status=all#job-d298c8834c4bfe"
+      "url": "intern.html?status=all#job-453e945eaa33f0"
     },
     {
-      "id": "job-91d6d3f69bb72c",
+      "id": "job-f314bd838abfc7",
       "kind": "intern",
       "institution": "📍 上海电影博物馆",
       "position": "运营管理部实习生（现场管理）",
-      "deadline": "未明确截止（持续招募）",
+      "deadline": "旧公告，当前报名窗口待核实",
       "deadlineAt": null,
       "opensAt": null,
       "timeStatus": "check",
@@ -978,7 +1315,7 @@
         "state": "missing",
         "label": "报名信息尚无逐项核验记录"
       },
-      "url": "intern.html?status=all#job-91d6d3f69bb72c"
+      "url": "intern.html?status=all#job-f314bd838abfc7"
     },
     {
       "id": "job-2c4fce22c9f145",
@@ -1255,11 +1592,13 @@
     "job-8cdff02483b43c",
     "job-985e628e8bc99c",
     "job-0c4e1b024b290c",
-    "job-98be1a548fa804",
-    "job-b9e6a4da997acc",
-    "job-a826137822ef35",
-    "job-d298c8834c4bfe",
-    "job-91d6d3f69bb72c",
+    "job-032d0cd11cda4b",
+    "job-157ad0e346500e",
+    "job-3c91b6fc7bbad2",
+    "job-f101be4e00fd64",
+    "job-35c8026ab3e2a8",
+    "job-453e945eaa33f0",
+    "job-f314bd838abfc7",
     "job-2c4fce22c9f145",
     "job-1ae1d53e1b740b",
     "job-a049bd6977a04e",
@@ -1273,8 +1612,8 @@
     "job-d3f8f544020b5b"
   ],
   "counts": {
-    "total": 69,
-    "recentEvidence": 0,
-    "reviewNeeded": 37
+    "total": 82,
+    "recentEvidence": 11,
+    "reviewNeeded": 39
   }
 }

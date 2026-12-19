@@ -1,0 +1,152 @@
+{
+  "schema": "opportunity-editorial-supplement-v1",
+  "date": "2026-12-19",
+  "sourceScanPreserved": true,
+  "baseAudit": "content/招聘/发现/2026-12-19.json",
+  "reviewedAt": "2026-12-19T12:53:26+08:00",
+  "records": [
+    {
+      "board": "jobs",
+      "institution": "上海市历史博物馆（上海革命历史博物馆）",
+      "position": "文博宣传 1名",
+      "location": "上海",
+      "publishedDate": "2026-12-15",
+      "deadlineText": "2026-12-15 至 2026-12-28 17:00（北京时间）",
+      "application": "微信关注“东方文化人才”，从“人才考试”进入“公开招聘考试”在线报名；每人限报一个岗位。",
+      "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    },
+    {
+      "board": "jobs",
+      "institution": "上海市历史博物馆（上海革命历史博物馆）",
+      "position": "展览设计与实施 1名",
+      "location": "上海",
+      "publishedDate": "2026-12-15",
+      "deadlineText": "2026-12-15 至 2026-12-28 17:00（北京时间）",
+      "application": "微信关注“东方文化人才”，从“人才考试”进入“公开招聘考试”在线报名；每人限报一个岗位。",
+      "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    },
+    {
+      "board": "jobs",
+      "institution": "上海市历史博物馆（上海革命历史博物馆）",
+      "position": "信息科技与数字化 1名",
+      "location": "上海",
+      "publishedDate": "2026-12-15",
+      "deadlineText": "2026-12-15 至 2026-12-28 17:00（北京时间）",
+      "application": "微信关注“东方文化人才”，从“人才考试”进入“公开招聘考试”在线报名；每人限报一个岗位。",
+      "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    },
+    {
+      "board": "jobs",
+      "institution": "上海市历史博物馆（上海革命历史博物馆）",
+      "position": "纸质文物修复 1名",
+      "location": "上海",
+      "publishedDate": "2026-12-15",
+      "deadlineText": "2026-12-15 至 2026-12-28 17:00（北京时间）",
+      "application": "微信关注“东方文化人才”，从“人才考试”进入“公开招聘考试”在线报名；每人限报一个岗位。",
+      "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    },
+    {
+      "board": "jobs",
+      "institution": "融美术馆",
+      "position": "助理策展人（学习）",
+      "location": "广东深圳南山区",
+      "publishedDate": null,
+      "deadlineText": "2026-12-31（公告未注明具体时刻）",
+      "application": "简历发 hr@rongmuseumofart.org。",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    },
+    {
+      "board": "jobs",
+      "institution": "融美术馆",
+      "position": "藏品管理专员",
+      "location": "广东深圳南山区",
+      "publishedDate": null,
+      "deadlineText": "2026-12-31（公告未注明具体时刻）",
+      "application": "简历发 hr@rongmuseumofart.org。",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    },
+    {
+      "board": "jobs",
+      "institution": "融美术馆",
+      "position": "展览技术专员",
+      "location": "广东深圳南山区",
+      "publishedDate": null,
+      "deadlineText": "2026-12-31（公告未注明具体时刻）",
+      "application": "简历发 hr@rongmuseumofart.org。",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    },
+    {
+      "board": "jobs",
+      "institution": "融美术馆",
+      "position": "内容编辑",
+      "location": "广东深圳南山区",
+      "publishedDate": null,
+      "deadlineText": "2026-12-31（公告未注明具体时刻）",
+      "application": "简历发 hr@rongmuseumofart.org。另附2至3项代表样本，说明本人职责。",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    },
+    {
+      "board": "jobs",
+      "institution": "融美术馆",
+      "position": "市场推广",
+      "location": "广东深圳南山区",
+      "publishedDate": null,
+      "deadlineText": "2026-12-31（公告未注明具体时刻）",
+      "application": "简历发 hr@rongmuseumofart.org。另附3项案例，含至少一项付费投放和一项活动组织或现场执行。",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    },
+    {
+      "board": "intern",
+      "institution": "文物出版社有限公司",
+      "position": "影像编辑实习生 2名",
+      "location": "北京东城，东直门内北小街2号",
+      "publishedDate": "2026-12-10",
+      "deadlineText": "2026-12-25（公告未注明具体时刻）",
+      "application": "简历和后期作品（附件20MB以内）发 zb9606@126.com；主题：文物影像实习-姓名-学校。",
+      "sourceUrl": "https://www.wenwu.com/newsinfo/11426258.html",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    },
+    {
+      "board": "intern",
+      "institution": "托勒密博物馆",
+      "position": "博物馆实习计划（公教与行政／设计）",
+      "location": "香港葵芳，货柜码头路77至81号 Magnet Place 一座603室",
+      "publishedDate": null,
+      "deadlineText": "2026-12-26（公告未注明具体时刻）",
+      "application": "简历及作品集发 info@ptolemymuseum.org.hk，主题注明申请托勒密博物馆实习计划及公教与行政或设计方向。",
+      "sourceUrl": "https://www.ptolemymuseum.org.hk/en/internship",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    },
+    {
+      "board": "intern",
+      "institution": "杭州易美术馆",
+      "position": "策展实习／设计实习",
+      "location": "杭州拱墅，小河公园2号仓库",
+      "publishedDate": null,
+      "deadlineText": "官网在列，未注明本轮截止或实时空缺（投递前确认）",
+      "application": "简历发 info@yimuseum.com，标题“应聘职位+姓名”；设计方向附20MB以内PDF作品集。",
+      "sourceUrl": "https://yimuseum.com/about/detail/55",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    },
+    {
+      "board": "intern",
+      "institution": "上海外滩美术馆",
+      "position": "实习计划（策展研究、公共项目等）",
+      "location": "上海黄浦，外滩美术馆",
+      "publishedDate": null,
+      "deadlineText": "官网长期招募，未注明固定截止或各组实时空缺（投递前确认）",
+      "application": "简历、求职信及相应样例发 hr@rockbundartmuseum.org，主题为姓名和申请组别所对应的实习岗位。",
+      "sourceUrl": "https://www.rockbundartmuseum.org/join-us",
+      "verifiedAt": "2026-12-19T12:53:26+08:00"
+    }
+  ]
+}
