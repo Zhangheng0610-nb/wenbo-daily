@@ -425,6 +425,9 @@ RECRUITMENT_EMPLOYMENT_DOMAINS = (
 RECRUITMENT_OFFICIAL_INSTITUTION_DOMAINS = (
     # Official recruitment page and institutional footer verified 2026-09-06.
     "pgm.org.cn", "wuhouci.net.cn",
+    # First-party careers pages, separately checked 2026-12-19.
+    "rongmuseumofart.org.cn", "wenwu.com", "ptolemymuseum.org.hk",
+    "yimuseum.com", "rockbundartmuseum.org",
 )
 
 
