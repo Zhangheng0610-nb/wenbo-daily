@@ -3038,7 +3038,8 @@ def build_homepage(daily_reports, weekly_reports=None, monthly_reports=None, rec
             resources.append((
                 f'reports/{kind}-{digest["ref_date"]}.html',
                 label,
-                digest.get('date_range') or digest['ref_date'],
+                (digest.get('date_range') or digest['ref_date'])
+                + (' · 部分覆盖' if digest.get('coverageMode') == 'partial' else ''),
             ))
     for data, path, label in ((recruitment_data, 'jobs.html', '招聘'), (intern_data, 'intern.html', '实习')):
         open_count = sum(
@@ -3141,6 +3142,8 @@ def build_archive(daily_reports, weekly_reports=None, monthly_reports=None):
         date_range = str(report.get('date_range') or ref_date)
         item_count = len(report.get('items') or [])
         count_text = f'共 {item_count} 条要闻' if item_count else '综合编辑观察'
+        if report.get('coverageMode') == 'partial':
+            count_text += ' · 部分覆盖'
         return f'''
 <a class="archive-card" data-issue-date="{escape(ref_date, quote=True)}" href="reports/{kind}-{escape(ref_date, quote=True)}.html">
   <strong>{escape(date_range)}</strong>

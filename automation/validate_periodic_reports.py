@@ -46,12 +46,20 @@ def check_editorial(model, editorial, expected_type, expected_key, preview=False
         errors.append("editorial schema must be periodic-editorial-v1")
     if editorial.get("type") != expected_type or editorial.get("periodKey") != expected_key:
         errors.append("editorial period identity does not match model")
+    partial = model.get("coverageMode") == "partial"
+    if partial and (preview or model.get("metrics", {}).get("coverageComplete")):
+        errors.append("partial coverage cannot be complete or a local preview")
     expected_status = "preview" if preview else "final"
     if editorial.get("editorialStatus") != expected_status:
         errors.append(f"editorialStatus must be {expected_status}")
     if not editorial.get("oneLiner"):
         errors.append("editorial oneLiner is empty")
-    for key in editorial.get("oneLinerSupportItemKeys", []):
+    overview_support = editorial.get("oneLinerSupportItemKeys", [])
+    if partial and len(set(overview_support)) < 2:
+        errors.append("partial coverage overview needs at least two cited events")
+    if partial and any(key in rows and not rows[key].get("sources") for key in overview_support):
+        errors.append("partial coverage overview needs publishable evidence for its cited events")
+    for key in overview_support:
         if key not in rows:
             errors.append(f"oneLiner support item missing: {key}")
     expected_highlights = 3 if expected_type == "weekly" else 5
@@ -157,6 +165,8 @@ def check_model(model, editorial, expected_type, expected_key, html_path, previe
         text = html_path.read_text(encoding="utf-8")
         if "NaN" in text or "Infinity" in text:
             errors.append("HTML contains NaN/Infinity")
+        if model.get("coverageMode") == "partial" and ("部分覆盖：" not in text or "本地预览：" in text):
+            errors.append("public partial coverage must be visibly labeled; cannot be a local preview")
         if text.count("periodic-highlight") < len(model.get("highlights", [])):
             errors.append("HTML highlight cards do not match model")
     return errors
@@ -171,8 +181,14 @@ def validate(expected_type, expected_key, model_path, html_path):
     editorial = load_editorial(ROOT, expected_type, expected_key, preview=preview)
     errors = check_model(model, editorial, expected_type, expected_key, html_path, preview)
     daily = load_daily()
-    expected = build_periodic_model(daily, expected_type, expected_key, preview=model.get("preview", False))
-    for key in ("periodStart", "periodEnd", "metrics", "topicDistribution", "dailyCounts", "items"):
+    partial = model.get("coverageMode") == "partial"
+    try:
+        expected = build_periodic_model(daily, expected_type, expected_key, preview=preview, allow_partial=partial)
+    except ValueError as exc:
+        return errors + [str(exc)]
+    if partial and expected.get("metrics", {}).get("coveredDays") == 0:
+        errors.append("public partial coverage needs actual daily issues")
+    for key in ("periodStart", "periodEnd", "metrics", "coverageMode", "topicDistribution", "dailyCounts", "items"):
         if model.get(key) != expected.get(key):
             errors.append(f"model drift in {key}")
     return errors

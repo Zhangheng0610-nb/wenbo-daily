@@ -81,34 +81,18 @@ python automation/recruitment_discovery.py --date YYYY-MM-DD --last-successful-d
 
 ### 周报 2.0 / 月报 1.0 周期报告
 
-周报和月报共用 `automation/periodic_reports.py` 的周期数据模型与页面组件，但只消费已经生成的日报，不重新采集新闻，也不改变日报、地图或数字趋势口径。周报在周日运行：
+周报和月报只使用已经生成的日报和可回查的原文，不能为组成周/月报补造日报。每周日先完成当日日报，再回看本周一至周日；每月 1 日回看上一个完整自然月的日期范围，绝不把当月 1 日混入上月。本任务只制作本次到期的一期，不补做历史周/月报。
 
-```text
-python automation/generate_periodic_reports.py --weekly YYYY-MM-DD
-```
+1. 先用只读模式提取真实覆盖、项目键 `items[].key`、来源和比较口径：
 
-每月 1 日先确认上月每一天的日报都存在，再生成正式月报；脚本会在月份不完整时拒绝正式输出：
+   ```text
+   python automation/generate_periodic_reports.py --weekly YYYY-MM-DD --inspect
+   python automation/generate_periodic_reports.py --monthly YYYY-MM --inspect
+   ```
 
-```text
-python automation/generate_periodic_reports.py --monthly YYYY-MM
-```
-
-月末数据尚未齐全时，只能使用明确标记为本地预览的命令，预览不进入正式月报档案：
-
-```text
-python automation/generate_periodic_reports.py --monthly-preview YYYY-MM
-```
-
-周期报告的事件量、主题分布和时间节奏只统计实际存在的日报。候选账本从 2026-08-29 才建立，因此在历史周期不展示候选发现量或采用率 KPI。正式月报的时间范围严格使用上月 1 日至月末，不把当月 1 日日报混入上月。发布前运行：
-
-```text
-python automation/validate_periodic_reports.py --type weekly --key YYYY-MM-DD
-python automation/validate_periodic_reports.py --type monthly --key YYYY-MM
-```
-
-周/月报可以回链到日报条目和原始来源；报告中的综合判断属于本站样本内观察，至少需要两个独立事实支点，不能把单纯展览规模或传播热度写成行业趋势。
-
-周期报告采用“确定性数据层 + editorial layer”两层流程。Python 只计算周期事件量、覆盖日、范围、主题、节奏、比较基础数字、日报链接和证据；Codex 必须读取本周期数据和代表性日报，先生成 `content/报告/weekly-YYYY-MM-DD-editorial.json` 或 `content/报告/monthly-YYYY-MM-editorial.json`，再运行周期报告生成器。editorial layer 至少提供一句话、重点事项及逐条 `itemKey` 理由、主题板块观察、数字文博观察、比较说明和已公布的下期节点。每个引用必须属于本周期日报；趋势性判断至少绑定两个独立事件。正式周/月报缺少 editorial layer 时必须失败，不能退回固定模板。月末数据不完整时只能使用 `editorialStatus: preview` 的月报预览，正式月报必须使用完整自然月数据。
+2. 阅读代表性材料和对应日报，按已有同类 `*-editorial.json` 结构写本期编辑层：`editorialStatus: final` 供公开回顾，周报 3 项、月报 5 项重点，以本期真实 `itemKey` 写逐条意义、同期理由、板块观察、数字文博观察和比较说明。概括至少引用两个有原文的独立事件；跨期趋势不得由缺刊日期或样本差异推出。没有已公布节点时 `upcoming: []`，不编日期。无法核实足够独立事件或依据时，记下缺口，不发布这份周期稿，也不要阻断已通过验收的日报。
+3. 覆盖完整，运行 `--weekly YYYY-MM-DD` 或 `--monthly YYYY-MM`。已经到达周日或已经结束的自然月若有缺刊但证据足够，**必须显式加 `--allow-partial`**，发布标有“部分覆盖”的阶段回顾，并在总述与比较说明交代覆盖几天、不能代表完整周期。不要调用本地预览冒充公开稿；进行中月份仅可 `--monthly-preview YYYY-MM` 在本地预览，预览文件不进归档、不提交。完整月报默认仍拒绝缺刊。
+4. 完成编辑层后运行生成、`python build.py`、`python automation/validate_periodic_reports.py --type weekly --key YYYY-MM-DD` 或 `--type monthly --key YYYY-MM`，并执行日报及站点验证。只提交本次到期且校验通过的周/月报告；线上核对归档链接、实际覆盖标识和原文链接。日报未发布或周期证据不足，如实写在本次记录；不要整日停发或把缺口当作零新闻。
 
 日报筛选规则：
 

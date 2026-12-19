@@ -1,36 +1,29 @@
 #!/usr/bin/env python3
-"""Generate the shared periodic-report data models.
-
-Examples:
-  python automation/generate_periodic_reports.py --weekly 2026-08-30
-  python automation/generate_periodic_reports.py --monthly-preview 2026-08
-  python automation/generate_periodic_reports.py --monthly 2026-08
-
-Formal monthly generation refuses an incomplete month.  Use the explicit
-preview command while the final day is not yet available.
-"""
+"""Generate editorial weekly and monthly reports from existing daily issues."""
 from __future__ import annotations
 
 import argparse
 import json
 import re
 import sys
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from build import parse_digest, parse_md
-from automation.periodic_reports import apply_editorial, build_periodic_html, build_periodic_model, load_editorial
+from automation.periodic_reports import (
+    _period_bounds, apply_editorial, build_periodic_html, build_periodic_model, load_editorial,
+)
+from automation.validate_periodic_reports import check_editorial
 
 
 def load_daily_reports():
     reports = []
-    for path in sorted((ROOT / "content" / "日报").glob("*.md")):
-        first = path.read_text(encoding="utf-8").splitlines()[0] if path.exists() else ""
-        if "周报" in first or "月报" in first:
-            continue
+    for path in sorted((ROOT / "content" / "日报").glob("????-??-??.md")):
         data = parse_md(path)
         if data.get("date"):
             reports.append(data)
@@ -43,79 +36,85 @@ def save_json(model, path):
     return path
 
 
-def month_key(value):
-    if not re.fullmatch(r"\d{4}-\d{2}", value):
-        raise ValueError("月份必须是 YYYY-MM")
-    return value
+def _today():
+    return datetime.now(ZoneInfo("Asia/Shanghai")).date()
+
+
+def guard_period(period_type, key, today):
+    start, end = _period_bounds(period_type, key)
+    if period_type == "weekly" and (end.weekday() != 6 or end > today):
+        raise ValueError("周报只允许以已到达的北京时间周日为截止日")
+    if period_type == "monthly" and end >= today:
+        raise ValueError("公开月报只允许已结束的自然月；未结束月份只能本地预览")
+    return start, end
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--weekly", metavar="YYYY-MM-DD", help="生成周报模型")
-    ap.add_argument("--monthly", metavar="YYYY-MM", help="生成完整月报；缺日报时拒绝")
-    ap.add_argument("--monthly-preview", metavar="YYYY-MM", help="生成带不完整标识的本地月报预览")
+    modes = ap.add_mutually_exclusive_group(required=True)
+    modes.add_argument("--weekly", metavar="YYYY-MM-DD", help="生成周报模型")
+    modes.add_argument("--monthly", metavar="YYYY-MM", help="生成已结束月份的月报")
+    modes.add_argument("--monthly-preview", metavar="YYYY-MM", help="生成本地月报预览")
+    ap.add_argument("--allow-partial", action="store_true", help="显式允许已到截止日的周期发布部分覆盖回顾")
+    ap.add_argument("--inspect", action="store_true", help="仅输出模型供编写 editorial layer；不写任何文件")
     args = ap.parse_args(argv)
-    selected = [bool(args.weekly), bool(args.monthly), bool(args.monthly_preview)]
-    if sum(selected) != 1:
-        ap.error("三种模式只能选择一种")
+    preview = bool(args.monthly_preview)
+    if preview and args.allow_partial:
+        ap.error("本地月报预览不能用于公开部分覆盖回顾")
+    kind = "weekly" if args.weekly else "monthly"
+    key = args.weekly or args.monthly or args.monthly_preview
+    if kind == "monthly" and not re.fullmatch(r"\d{4}-\d{2}", key):
+        ap.error("月份必须是 YYYY-MM")
+    try:
+        if not preview:
+            guard_period(kind, key, _today())
+        source_path = ROOT / "content" / "日报" / (f"weekly-{key}.md" if kind == "weekly" else f"月报-{key}.md")
+        existing = parse_digest(source_path, kind) if kind == "weekly" and source_path.exists() else None
+        model = build_periodic_model(
+            load_daily_reports(), kind, key, existing=existing, preview=preview, allow_partial=args.allow_partial,
+        )
+    except ValueError as exc:
+        ap.error(str(exc))
 
-    daily = load_daily_reports()
+    if args.inspect:
+        print(json.dumps(model, ensure_ascii=False, indent=2))
+        return 0
+
+    metrics = model["metrics"]
+    if not preview:
+        if not metrics["coveredDays"]:
+            raise SystemExit("没有真实同期日报；停止生成公开周期报告")
+        if not metrics["coverageComplete"] and not args.allow_partial:
+            missing = metrics["expectedDays"] - metrics["coveredDays"]
+            raise SystemExit(f"拒绝生成完整周期报告：缺少 {missing} 天日报；如确需公开阶段回顾，请显式使用 --allow-partial")
+
+    editorial = load_editorial(ROOT, kind, key, preview=preview)
+    errors = check_editorial(model, editorial, kind, key, preview)
+    if errors:
+        raise SystemExit(f"周期编辑层未通过校验 content/报告/{kind}-{key}-editorial.json：\n" + "\n".join(errors))
+    model = apply_editorial(model, editorial)
     report_dir = ROOT / "content" / "报告"
-    output = []
-    if args.weekly:
-        key = args.weekly
-        model = build_periodic_model(daily, "weekly", key)
-        existing_path = ROOT / "content" / "日报" / f"weekly-{key}.md"
-        if existing_path.exists():
-            model = build_periodic_model(daily, "weekly", key, existing=parse_digest(existing_path, "weekly"))
-        editorial = load_editorial(ROOT, "weekly", key)
-        if not editorial:
-            raise SystemExit(f"缺少 editorial layer：content/报告/weekly-{key}-editorial.json")
-        model = apply_editorial(model, editorial)
-        output.append(save_json(model, report_dir / f"weekly-{key}.json"))
-        if not existing_path.exists():
-            existing_path.write_text(
-                f"# 📰 文博资讯周报 | {model['periodStart'][:4]}年{int(model['periodStart'][5:7])}月{int(model['periodStart'][8:10])}日 — "
-                f"{int(model['periodEnd'][5:7])}月{int(model['periodEnd'][8:10])}日\n\n"
-                "<!-- 周期报告组件：页面数据见 content/报告/ -->\n\n"
-                f"*本周报由周期报告组件生成 | 数据周期：{model['periodStart']}—{model['periodEnd']}*\n",
-                encoding="utf-8",
-            )
-            print(f"weekly source: {existing_path}")
-        print(f"weekly model: {output[-1]}")
-    elif args.monthly_preview:
-        key = month_key(args.monthly_preview)
-        model = build_periodic_model(daily, "monthly", key, preview=True)
-        editorial = load_editorial(ROOT, "monthly", key, preview=True)
-        if not editorial:
-            raise SystemExit(f"缺少 editorial layer：content/报告/monthly-{key}-editorial.json")
-        model = apply_editorial(model, editorial)
+    if preview:
         data_path = save_json(model, report_dir / f"monthly-{key}-preview.json")
         html_path = ROOT / "reports" / f"monthly-{key}-preview.html"
         html_path.write_text(build_periodic_html(model), encoding="utf-8")
         print(f"monthly preview model: {data_path}")
         print(f"monthly preview HTML: {html_path}")
         return 0
+    data_path = save_json(model, report_dir / f"{kind}-{key}.json")
+    if kind == "weekly":
+        start, end = model["periodStart"], model["periodEnd"]
+        title = f"# 📰 文博资讯周报 | {start[:4]}年{int(start[5:7])}月{int(start[8:10])}日 — {int(end[5:7])}月{int(end[8:10])}日"
     else:
-        key = month_key(args.monthly)
-        model = build_periodic_model(daily, "monthly", key)
-        if not model["metrics"]["coverageComplete"]:
-            missing = model["metrics"]["expectedDays"] - model["metrics"]["coveredDays"]
-            raise SystemExit(f"拒绝生成正式月报：仍缺少 {missing} 天日报；请使用 --monthly-preview")
-        editorial = load_editorial(ROOT, "monthly", key)
-        if not editorial:
-            raise SystemExit(f"缺少 editorial layer：content/报告/monthly-{key}-editorial.json")
-        model = apply_editorial(model, editorial)
-        output.append(save_json(model, report_dir / f"monthly-{key}.json"))
-        source_path = ROOT / "content" / "日报" / f"月报-{key}.md"
+        title = f"# 📚 文博资讯月报 | {key[:4]}年{int(key[5:])}月"
+    if kind == "monthly" or not source_path.exists():
         source_path.write_text(
-            f"# 📚 文博资讯月报 | {key[:4]}年{int(key[5:]):d}月\n\n"
-            "<!-- 周期报告组件：页面数据见 content/报告/ -->\n\n"
-            f"*本月报由周期报告组件生成 | 数据周期：{model['periodStart']}—{model['periodEnd']}*\n",
+            f"{title}\n\n<!-- 周期报告组件：页面数据见 content/报告/ -->\n\n"
+            f"*数据周期：{model['periodStart']}—{model['periodEnd']}*\n",
             encoding="utf-8",
         )
-        print(f"monthly model: {output[-1]}")
-        print(f"monthly source: {source_path}")
+    print(f"{kind} model: {data_path}")
+    print(f"{kind} source: {source_path}")
     return 0
 
 

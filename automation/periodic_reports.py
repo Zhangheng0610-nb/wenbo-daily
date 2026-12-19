@@ -158,7 +158,7 @@ def _comparison(current, previous):
     comparable = bool(current.get("coverageComplete") and previous.get("coverageComplete"))
     note = "数量变化仅作样本对照；小样本不自动推导行业趋势。"
     if not comparable:
-        note = "上一周期数据不完整，仅作已有样本参考，不与完整周期直接比较。"
+        note = "本期或上期日报覆盖不完整，不能把样本数量差异解释为行业趋势。"
     return {
         "available": True,
         "comparable": comparable,
@@ -218,10 +218,12 @@ def _evidence(rows):
     return result
 
 
-def build_periodic_model(daily_reports, period_type, period_key, *, existing=None, preview=False):
+def build_periodic_model(daily_reports, period_type, period_key, *, existing=None, preview=False, allow_partial=False):
     start, end = _period_bounds(period_type, period_key)
     expected_days = (end - start).days + 1
     available_dates = sorted({report.get("date") for report in daily_reports if start.isoformat() <= report.get("date", "") <= end.isoformat()})
+    if preview and allow_partial:
+        raise ValueError("local preview and public partial coverage are mutually exclusive")
     rows = _flatten_reports(daily_reports, start, end)
     metrics = _metrics(rows, expected_days, available_dates)
 
@@ -246,7 +248,8 @@ def build_periodic_model(daily_reports, period_type, period_key, *, existing=Non
             for i in range(expected_days)
             if (start + timedelta(days=i)).isoformat() not in set(available_dates)
         ]
-        quality_notes.append(f"当前为{'月报' if period_type == 'monthly' else '周报'}不完整预览：缺少 {', '.join(missing)} 的日报。")
+        status_label = "公开阶段回顾（部分覆盖）" if allow_partial else "不完整预览"
+        quality_notes.append(f"{status_label}：缺少 {', '.join(missing)} 的日报。未覆盖不代表没有新闻。")
     quality_notes.append("候选账本只从 2026-08-29 起建立；本周期不展示候选发现量或采用率作为整期指标。")
     if period_type == "monthly":
         quality_notes.append("摘编/日报中的事件按日报收录条目统计，不等同于整个行业发生量。")
@@ -267,7 +270,8 @@ def build_periodic_model(daily_reports, period_type, period_key, *, existing=Non
         "periodEnd": end.isoformat(),
         "date_range": period_label,
         "ref_date": end.isoformat() if period_type == "weekly" else f"{start.year}-{start.month:02d}-28",
-        "preview": bool(preview or not metrics["coverageComplete"]),
+        "preview": bool(preview or (not metrics["coverageComplete"] and not allow_partial)),
+        **({"coverageMode": "partial"} if allow_partial and not metrics["coverageComplete"] else {}),
         "overview": "",
         "oneLiner": "",
         "metrics": metrics,
@@ -392,6 +396,11 @@ def build_periodic_html(data):
     preview_banner = ''
     if preview:
         preview_banner = '<div class="periodic-quality"><strong>本地预览：</strong>当前周期数据尚未完整，页面只展示已经存在的日报，不作为正式整期结论。</div>'
+
+    elif data.get("coverageMode") == "partial":
+        preview_banner = ('<div class="periodic-quality"><strong>部分覆盖：</strong>'
+                          f'本期只回顾有日报的 {metrics["coveredDays"]}/{metrics["expectedDays"]} 天；'
+                          '没有日报的日期不代表没有新闻，不据此推断全期行业趋势。</div>')
 
     metric_cards = [
         (metrics.get("publishedEvents", 0), "本期收录事件", "日报条目"),
