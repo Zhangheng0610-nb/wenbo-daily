@@ -1,0 +1,57 @@
+{
+ "version": 1,
+ "date": "2026-12-19",
+ "checkedAt": "2026-12-19T12:34:40+08:00",
+ "scanMode": "incremental",
+ "scanWindow": {
+  "start": "2026-12-06",
+  "end": "2026-12-19"
+ },
+ "sourceColumn": 722,
+ "paginationPagesChecked": 1,
+ "sourcePagesChecked": 7,
+ "sourcePagesNew": 2,
+ "contentItemsNew": 2,
+ "duplicatesSkipped": 1,
+ "fetchFailed": 0,
+ "parseFailed": 0,
+ "status": "scan_success_with_update",
+ "note": "",
+ "ordinaryBodyChecks": [
+  {
+   "url": "/art/2026/12/18/art_722_206476.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 434,
+   "titleMatched": false,
+   "bodySha256": "de2a266d4afeaea63e39ab2af23bec9507e52920562edf9e2c2597d19b89b075"
+  },
+  {
+   "url": "/art/2026/12/17/art_722_206454.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 688,
+   "titleMatched": false,
+   "bodySha256": "2598a7a28fd0f2c93c0714cae294fd7e55d6cee54e86808b952f314aa6bcf11a"
+  },
+  {
+   "url": "/art/2026/12/15/art_722_206438.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 509,
+   "titleMatched": false,
+   "bodySha256": "02d719e75d2f247b6a7f61f83962f090aeab9f266551652be44db3282b38bcfc"
+  },
+  {
+   "url": "/art/2026/12/11/art_722_206356.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 2704,
+   "titleMatched": false,
+   "bodySha256": "9d17efe247798948db3ef81e7f79ff32d53293efcbb4d1be0a0accf35e15c188"
+  },
+  {
+   "url": "/art/2026/12/9/art_722_206326.html",
+   "status": "matched",
+   "bodyCharacters": 2541,
+   "titleMatched": false,
+   "bodySha256": "0e0be09c840ae29ef007bdc0d05a0d2765936383699f7a4ba9237ab68744d78d"
+  }
+ ]
+}

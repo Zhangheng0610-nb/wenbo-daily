@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "mode": "archive-backfill",
+  "coverage": [
+    {
+      "sourceId": "ncha",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 1,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "cultural-relics-news",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "archaeology",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "museum-association",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "xinhua-wenbo",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "cctv-wenbo",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    }
+  ],
+  "items": [
+    {
+      "recordId": "operational-20261213-ncha-0001-22206360html",
+      "date": "2026-12-13",
+      "title": "一周文物动态摘编（12.5-12.11）",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/13/art_722_206360.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-19T12:34:40+08:00",
+      "observationDate": "2026-12-19"
+    }
+  ]
+}

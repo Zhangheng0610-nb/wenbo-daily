@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-19",
   "scope": "published_reporting_latest_issue_minus_13_days",
   "countUnit": "editorial_event",
-  "items": []
+  "items": [
+    {
+      "eventId": "event-aa0af843b169",
+      "title": "湖北两馆公布元青花四爱图梅瓶联合检测结果",
+      "summary": "12月18日，湖北省博物馆公布与武汉博物馆合作的无损比对结果。两件梅瓶的CT图像都呈现分段模制后拼接的结构，青花料元素分布也接近。馆方据此将产地范围指向元末景德镇同一或相邻窑厂，并用数字展示呈现差异。",
+      "reportDate": "2026-12-19",
+      "publishedDate": "2026-12-18",
+      "reportUrl": "reports/2026-12-19.html#item2",
+      "sources": [
+        {
+          "title": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751218.shtml"
+        }
+      ],
+      "topics": [
+        "数字展览与沉浸式体验"
+      ],
+      "matchedKeywords": [
+        "数字展示"
+      ]
+    }
+  ]
 }

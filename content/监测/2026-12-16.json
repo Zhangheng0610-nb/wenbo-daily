@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "date": "2026-12-16",
+  "mode": "archive-backfill",
+  "coverage": [
+    {
+      "sourceId": "ncha",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "cultural-relics-news",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "archaeology",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 1,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "museum-association",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "xinhua-wenbo",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 4,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "cctv-wenbo",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    }
+  ],
+  "items": [
+    {
+      "recordId": "operational-20261216-archaeology-0012-6084695shtml",
+      "date": "2026-12-16",
+      "title": "“中埃早期文明比较”国际学术研讨会在埃及开罗举行",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xwzx/bszx/xshy/202612/t20261216_6084695.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "国际交流"
+      ],
+      "tags": [
+        "国际交流"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-19T12:34:40+08:00",
+      "observationDate": "2026-12-19"
+    },
+    {
+      "recordId": "operational-20261216-xinhua-wenbo-0016-0b80a63chtml",
+      "date": "2026-12-16",
+      "title": "北京市第十六届人大城市建设环境保护委员会原委员贺江川受贿案一审宣判",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/legal/20261216/71188e95f48340f2a4f2bbaf50b80a63/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "北京",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业",
+        "北京"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-19T12:34:40+08:00",
+      "observationDate": "2026-12-19"
+    },
+    {
+      "recordId": "operational-20261216-xinhua-wenbo-0014-8581597chtml",
+      "date": "2026-12-16",
+      "title": "千年古城 在烟火里续写文脉——石家庄正定古城旅游区何以获评“5A”？",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "http://www.he.xinhuanet.com/20261216/202615ef900a40959bdfd4f3b8581597/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "天津",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "文物保护",
+        "文化遗产",
+        "政策行业"
+      ],
+      "tags": [
+        "文物保护",
+        "文化遗产",
+        "政策行业",
+        "天津"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-19T12:34:40+08:00",
+      "observationDate": "2026-12-19"
+    },
+    {
+      "recordId": "operational-20261216-xinhua-wenbo-0013-6c7def1chtml",
+      "date": "2026-12-16",
+      "title": "江西省浮梁县人民法院发出全省首份世界文化遗产司法保护令",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "http://jx.news.cn/20261216/602fe31ba72846df854c340536c7def1/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "江西",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "文物保护",
+        "文化遗产",
+        "政策行业"
+      ],
+      "tags": [
+        "文物保护",
+        "文化遗产",
+        "政策行业",
+        "江西"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-19T12:34:40+08:00",
+      "observationDate": "2026-12-19"
+    },
+    {
+      "recordId": "operational-20261216-xinhua-wenbo-0015-47019cbchtml",
+      "date": "2026-12-16",
+      "title": "读城——一座国家历史文化名城的古今回响",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "http://www.js.xinhuanet.com/20261216/62d884b651074012b61ac267a47019cb/c.html"
+        }
+      ],
+      "scope": "national",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "national",
+      "locationConfidence": 0.85,
+      "themes": [
+        "文物保护",
+        "文化遗产",
+        "国际交流"
+      ],
+      "tags": [
+        "文物保护",
+        "文化遗产",
+        "国际交流"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "duplicateProvenance": {
+        "rule": "same_source_same_day_normalized_title",
+        "canonicalUrl": "http://www.js.xinhuanet.com/20261216/62d884b651074012b61ac267a47019cb/c.html",
+        "duplicateUrls": [
+          "http://js.news.cn/20261216/62d884b651074012b61ac267a47019cb/c.html"
+        ]
+      },
+      "observedAt": "2026-12-19T12:34:40+08:00",
+      "observationDate": "2026-12-19"
+    }
+  ]
+}

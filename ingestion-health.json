@@ -1,30 +1,30 @@
 {
   "schemaVersion": 2,
-  "latestReport": "2026-12-09",
+  "latestReport": "2026-12-19",
   "days": [
     {
-      "date": "2026-12-09",
-      "checkedAt": "2026-12-09T21:45:38+08:00",
-      "panelItems": 3,
+      "date": "2026-12-19",
+      "checkedAt": "2026-12-19T12:35:10+08:00",
+      "panelItems": 0,
       "panelChecks": 6,
       "usableDiscoverySources": 8,
       "discoverySources": 10,
       "queriesAttempted": 142,
       "queriesSucceeded": 142,
       "selected": 6,
-      "digitalCheckedAt": "2026-12-09T21:45:28+08:00",
+      "digitalCheckedAt": "2026-12-19T12:34:40+08:00",
       "digitalStatus": "scan_success_with_update",
-      "digitalNewItems": 3,
+      "digitalNewItems": 2,
       "publicationWindow": {
-        "start": "2026-12-03",
-        "end": "2026-12-09"
+        "start": "2026-12-13",
+        "end": "2026-12-19"
       },
-      "lateArrivalCount": 20
+      "lateArrivalCount": 23
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-18",
       "checkedAt": null,
-      "panelItems": 2,
+      "panelItems": 3,
       "panelChecks": 0,
       "usableDiscoverySources": 0,
       "discoverySources": 0,
@@ -38,23 +38,7 @@
       "lateArrivalCount": null
     },
     {
-      "date": "2026-12-07",
-      "checkedAt": null,
-      "panelItems": 4,
-      "panelChecks": 0,
-      "usableDiscoverySources": 0,
-      "discoverySources": 0,
-      "queriesAttempted": null,
-      "queriesSucceeded": null,
-      "selected": null,
-      "digitalCheckedAt": null,
-      "digitalStatus": null,
-      "digitalNewItems": null,
-      "publicationWindow": null,
-      "lateArrivalCount": null
-    },
-    {
-      "date": "2026-12-06",
+      "date": "2026-12-17",
       "checkedAt": null,
       "panelItems": 4,
       "panelChecks": 0,
@@ -70,9 +54,9 @@
       "lateArrivalCount": null
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-16",
       "checkedAt": null,
-      "panelItems": 0,
+      "panelItems": 5,
       "panelChecks": 0,
       "usableDiscoverySources": 0,
       "discoverySources": 0,
@@ -86,7 +70,7 @@
       "lateArrivalCount": null
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-15",
       "checkedAt": null,
       "panelItems": 7,
       "panelChecks": 0,
@@ -102,9 +86,25 @@
       "lateArrivalCount": null
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-14",
       "checkedAt": null,
       "panelItems": 3,
+      "panelChecks": 0,
+      "usableDiscoverySources": 0,
+      "discoverySources": 0,
+      "queriesAttempted": null,
+      "queriesSucceeded": null,
+      "selected": null,
+      "digitalCheckedAt": null,
+      "digitalStatus": null,
+      "digitalNewItems": null,
+      "publicationWindow": null,
+      "lateArrivalCount": null
+    },
+    {
+      "date": "2026-12-13",
+      "checkedAt": null,
+      "panelItems": 1,
       "panelChecks": 0,
       "usableDiscoverySources": 0,
       "discoverySources": 0,
@@ -122,15 +122,15 @@
     "panel": [
       {
         "sourceId": "ncha",
-        "checkedAt": "2026-12-09T21:45:07+08:00",
+        "checkedAt": "2026-12-19T12:34:40+08:00",
         "status": "no_update",
         "scanStatus": "checked",
-        "rawCount": 5,
+        "rawCount": 4,
         "note": ""
       },
       {
         "sourceId": "cultural-relics-news",
-        "checkedAt": "2026-12-09T21:45:09+08:00",
+        "checkedAt": "2026-12-19T12:34:42+08:00",
         "status": "no_update",
         "scanStatus": "checked",
         "rawCount": 0,
@@ -138,31 +138,31 @@
       },
       {
         "sourceId": "archaeology",
-        "checkedAt": "2026-12-09T21:45:09+08:00",
-        "status": "success",
+        "checkedAt": "2026-12-19T12:34:42+08:00",
+        "status": "no_update",
         "scanStatus": "checked",
-        "rawCount": 5,
+        "rawCount": 9,
         "note": ""
       },
       {
         "sourceId": "museum-association",
-        "checkedAt": "2026-12-09T21:45:11+08:00",
+        "checkedAt": "2026-12-19T12:34:44+08:00",
         "status": "partial",
         "scanStatus": "partial",
-        "rawCount": 2,
+        "rawCount": 0,
         "note": "中国博物馆协会公开资讯、行业资讯、公告和展览档案已回溯。"
       },
       {
         "sourceId": "xinhua-wenbo",
-        "checkedAt": "2026-12-09T21:45:12+08:00",
+        "checkedAt": "2026-12-19T12:34:45+08:00",
         "status": "partial",
         "scanStatus": "partial",
-        "rawCount": 262,
+        "rawCount": 263,
         "note": "新华网文博与文化频道公开页可回溯部分栏目，完整历史索引仍待补齐。"
       },
       {
         "sourceId": "cctv-wenbo",
-        "checkedAt": "2026-12-09T21:45:38+08:00",
+        "checkedAt": "2026-12-19T12:35:10+08:00",
         "status": "partial",
         "scanStatus": "partial",
         "rawCount": 0,
@@ -170,9 +170,9 @@
       }
     ],
     "digital": {
-      "checkedAt": "2026-12-09T21:45:28+08:00",
+      "checkedAt": "2026-12-19T12:34:40+08:00",
       "status": "scan_success_with_update",
-      "contentItemsNew": 3,
+      "contentItemsNew": 2,
       "fetchFailed": 0,
       "parseFailed": 0,
       "note": ""

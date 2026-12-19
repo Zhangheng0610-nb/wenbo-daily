@@ -1,50 +1,50 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-19",
  "source": "国家文物局官网「文物新闻」栏目",
  "range": {
   "start": "2021-01-01",
-  "end": "2026-12-09"
+  "end": "2026-12-19"
  },
  "stats": {
-  "total": 282,
+  "total": 284,
   "title_hit": 26,
-  "digest_extra": 651,
+  "digest_extra": 652,
   "levels": {
-   "core": 225,
+   "core": 227,
    "ext": 12,
    "tech": 45
   },
-  "digest_articles": 515,
-  "unique_source_pages": 164,
-  "source_article_total": 13798,
-  "source_unique_pages": 4800,
-  "overall_share": 3.42,
+  "digest_articles": 516,
+  "unique_source_pages": 166,
+  "source_article_total": 13804,
+  "source_unique_pages": 4806,
+  "overall_share": 3.45,
   "topic_unique_counts": {
-   "数字保护与数字采集": 84,
-   "AI、三维扫描与科技考古": 77,
-   "数字展览与沉浸式体验": 83,
+   "数字保护与数字采集": 86,
+   "AI、三维扫描与科技考古": 78,
+   "数字展览与沉浸式体验": 84,
    "数字博物馆与公共服务": 30,
    "数字档案、数据库与知识平台": 50,
    "数字传播与国际交流": 13
   },
-  "classified_article_count": 233,
+  "classified_article_count": 235,
   "unclassified_article_count": 49,
-  "matched_record_count": 282,
-  "content_item_count": 282,
-  "digest_content_item_count": 247,
-  "standalone_content_item_count": 35,
-  "digital_source_pages": 164,
-  "digest_source_pages": 129,
-  "standalone_source_pages": 35,
+  "matched_record_count": 284,
+  "content_item_count": 284,
+  "digest_content_item_count": 248,
+  "standalone_content_item_count": 36,
+  "digital_source_pages": 166,
+  "digest_source_pages": 130,
+  "standalone_source_pages": 36,
   "topic_content_item_counts": {
-   "数字保护与数字采集": 84,
-   "AI、三维扫描与科技考古": 77,
-   "数字展览与沉浸式体验": 83,
+   "数字保护与数字采集": 86,
+   "AI、三维扫描与科技考古": 78,
+   "数字展览与沉浸式体验": 84,
    "数字博物馆与公共服务": 30,
    "数字档案、数据库与知识平台": 50,
    "数字传播与国际交流": 13
   },
-  "classified_content_item_count": 233,
+  "classified_content_item_count": 235,
   "unclassified_content_item_count": 49
  },
  "quality": {
@@ -53,10 +53,10 @@
   "note": "关键词只负责纳入趋势库；页面按六类行业方向展示。主数据 articles 按原文URL聚合，保留关键词、方向与摘编命中片段；unique_count按原文URL去重，share按国家文物局全部文物新闻原文URL计算。",
   "topic_taxonomy": "六类行业方向和趋势按 content_items 统计；source_pages 仅用于来源页和 page-level 占比；同一摘编父页的不同条目不会继承彼此方向。",
   "incremental_update_mode": "recent source-page scan",
-  "last_incremental_scan_at": "2026-12-09T21:45:28+08:00",
+  "last_incremental_scan_at": "2026-12-19T12:34:40+08:00",
   "last_incremental_scan_window": {
-   "start": "2026-11-26",
-   "end": "2026-12-09"
+   "start": "2026-12-06",
+   "end": "2026-12-19"
   }
  },
  "topic_info": [
@@ -5291,6 +5291,56 @@
    "from_digest": true,
    "digest_title": "云冈研究院案例入选知识产权强国建设第五批典型案例",
    "evidence_snippet": "…日，知识产权强国建设第五批典型案例正式发布，山西省云冈研究院《以文物数据保护应用赋能文旅协同发展》入选。近年来，山西省云冈研究院依托高精度三维建模技术、高光谱技术等数字化技术，已完成云冈石窟本体85%文物资源数字化建档工作。此次入选填补了山西省“文物数据知识产权+文旅融合”的示范空白，是山西省云冈研究院深度落实国家文化数字化战略、知识产权强国战略取得的成果。",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/12/9/art_722_206326.html",
+   "display_title": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+   "source_url": "/art/2026/12/9/art_722_206326.html",
+   "source_page_title": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+   "is_digest_item": false,
+   "t": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+   "d": "2026-12-09",
+   "u": "/art/2026/12/9/art_722_206326.html",
+   "l": "core",
+   "w": "数字化",
+   "topics": [
+    "数字保护与数字采集"
+   ],
+   "matched_keywords": [
+    "数字化",
+    "数字化采集"
+   ],
+   "from_digest": false,
+   "digest_title": "",
+   "evidence_snippet": "…基本功扎实，习惯从艺术审美出发，很容易把修复等同于艺术创作。付有旭反复叮嘱他们，敬畏之心是一切的前提。方案可以推翻重来，数字化采集也可以反复尝试，可文物修复经不起任何失败，一旦造成不可逆的损伤，丢失的历史信息再也寻不回来。“我们是消除病害的‘大夫’，不是艺术家。”正因如此，他在带教中总是先立观念、再谈手艺。“先让他们认可文物价值，从内心敬畏文物，再慢慢改变把…",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/12/13/art_722_206360.html#digest-b37100f209f4",
+   "display_title": "2026北京文博创意设计大赛年度总决赛举办",
+   "source_url": "/art/2026/12/13/art_722_206360.html",
+   "source_page_title": "一周文物动态摘编（12.5-12.11）",
+   "is_digest_item": true,
+   "t": "2026北京文博创意设计大赛年度总决赛举办",
+   "d": "2026-12-13",
+   "u": "/art/2026/12/13/art_722_206360.html",
+   "l": "core",
+   "w": "数字孪生",
+   "topics": [
+    "数字保护与数字采集",
+    "AI、三维扫描与科技考古",
+    "数字展览与沉浸式体验"
+   ],
+   "matched_keywords": [
+    "数字孪生",
+    "数字科技",
+    "VR",
+    "AR"
+   ],
+   "from_digest": true,
+   "digest_title": "2026北京文博创意设计大赛年度总决赛举办",
+   "evidence_snippet": "…日战争纪念馆、中共北京市延庆区委宣传部协办的2026北京文博创意设计大赛年度总决赛，在中国农业博物馆（全国农业展览馆）举办。本届大赛以“文博·创意·生活”为主题，首次设立“北京博物”“世界遗产在北京”两大市级文创品牌赛道，数字科技赛道鼓励AIGC、VR/AR、数字孪生等技术应用。大赛征集4000余个参赛项目、超2万件作品，以创意让馆藏文物走出展柜、走进生活。",
    "admission_reason": "strong-body"
   }
  ],
@@ -11791,13 +11841,13 @@
   },
   {
    "key": "2026-12",
-   "count": 2,
-   "content_item_count": 2,
-   "source_page_count": 2,
-   "unique_count": 2,
-   "source_count": 7,
-   "source_unique_count": 7,
-   "share": 28.57,
+   "count": 4,
+   "content_item_count": 4,
+   "source_page_count": 4,
+   "unique_count": 4,
+   "source_count": 13,
+   "source_unique_count": 13,
+   "share": 30.77,
    "items": [
     {
      "content_item_id": "/art/2026/12/1/art_722_206209.html",
@@ -11840,6 +11890,50 @@
      "d": "2026-12-07",
      "u": "/art/2026/12/7/art_722_206271.html",
      "t": "云冈研究院案例入选知识产权强国建设第五批典型案例",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/9/art_722_206326.html",
+     "display_title": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+     "source_url": "/art/2026/12/9/art_722_206326.html",
+     "source_page_title": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…基本功扎实，习惯从艺术审美出发，很容易把修复等同于艺术创作。付有旭反复叮嘱他们，敬畏之心是一切的前提。方案可以推翻重来，数字化采集也可以反复尝试，可文物修复经不起任何失败，一旦造成不可逆的损伤，丢失的历史信息再也寻不回来。“我们是消除病害的‘大夫’，不是艺术家。”正因如此，他在带教中总是先立观念、再谈手艺。“先让他们认可文物价值，从内心敬畏文物，再慢慢改变把…",
+     "matched_keywords": [
+      "数字化",
+      "数字化采集"
+     ],
+     "topics": [
+      "数字保护与数字采集"
+     ],
+     "d": "2026-12-09",
+     "u": "/art/2026/12/9/art_722_206326.html",
+     "t": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/13/art_722_206360.html#digest-b37100f209f4",
+     "display_title": "2026北京文博创意设计大赛年度总决赛举办",
+     "source_url": "/art/2026/12/13/art_722_206360.html",
+     "source_page_title": "一周文物动态摘编（12.5-12.11）",
+     "digest_title": "2026北京文博创意设计大赛年度总决赛举办",
+     "is_digest_item": true,
+     "evidence_snippet": "…日战争纪念馆、中共北京市延庆区委宣传部协办的2026北京文博创意设计大赛年度总决赛，在中国农业博物馆（全国农业展览馆）举办。本届大赛以“文博·创意·生活”为主题，首次设立“北京博物”“世界遗产在北京”两大市级文创品牌赛道，数字科技赛道鼓励AIGC、VR/AR、数字孪生等技术应用。大赛征集4000余个参赛项目、超2万件作品，以创意让馆藏文物走出展柜、走进生活。",
+     "matched_keywords": [
+      "数字孪生",
+      "数字科技",
+      "VR",
+      "AR"
+     ],
+     "topics": [
+      "数字保护与数字采集",
+      "AI、三维扫描与科技考古",
+      "数字展览与沉浸式体验"
+     ],
+     "d": "2026-12-13",
+     "u": "/art/2026/12/13/art_722_206360.html",
+     "t": "2026北京文博创意设计大赛年度总决赛举办",
      "l": "core"
     }
    ]
@@ -20994,13 +21088,13 @@
   },
   {
    "key": "2026-W50",
-   "count": 1,
-   "content_item_count": 1,
-   "source_page_count": 1,
-   "unique_count": 1,
-   "source_count": 1,
-   "source_unique_count": 1,
-   "share": 100.0,
+   "count": 3,
+   "content_item_count": 3,
+   "source_page_count": 3,
+   "unique_count": 3,
+   "source_count": 4,
+   "source_unique_count": 4,
+   "share": 75.0,
    "items": [
     {
      "content_item_id": "/art/2026/12/7/art_722_206271.html#digest-7fc97611e3e5",
@@ -21023,8 +21117,63 @@
      "u": "/art/2026/12/7/art_722_206271.html",
      "t": "云冈研究院案例入选知识产权强国建设第五批典型案例",
      "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/9/art_722_206326.html",
+     "display_title": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+     "source_url": "/art/2026/12/9/art_722_206326.html",
+     "source_page_title": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…基本功扎实，习惯从艺术审美出发，很容易把修复等同于艺术创作。付有旭反复叮嘱他们，敬畏之心是一切的前提。方案可以推翻重来，数字化采集也可以反复尝试，可文物修复经不起任何失败，一旦造成不可逆的损伤，丢失的历史信息再也寻不回来。“我们是消除病害的‘大夫’，不是艺术家。”正因如此，他在带教中总是先立观念、再谈手艺。“先让他们认可文物价值，从内心敬畏文物，再慢慢改变把…",
+     "matched_keywords": [
+      "数字化",
+      "数字化采集"
+     ],
+     "topics": [
+      "数字保护与数字采集"
+     ],
+     "d": "2026-12-09",
+     "u": "/art/2026/12/9/art_722_206326.html",
+     "t": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/13/art_722_206360.html#digest-b37100f209f4",
+     "display_title": "2026北京文博创意设计大赛年度总决赛举办",
+     "source_url": "/art/2026/12/13/art_722_206360.html",
+     "source_page_title": "一周文物动态摘编（12.5-12.11）",
+     "digest_title": "2026北京文博创意设计大赛年度总决赛举办",
+     "is_digest_item": true,
+     "evidence_snippet": "…日战争纪念馆、中共北京市延庆区委宣传部协办的2026北京文博创意设计大赛年度总决赛，在中国农业博物馆（全国农业展览馆）举办。本届大赛以“文博·创意·生活”为主题，首次设立“北京博物”“世界遗产在北京”两大市级文创品牌赛道，数字科技赛道鼓励AIGC、VR/AR、数字孪生等技术应用。大赛征集4000余个参赛项目、超2万件作品，以创意让馆藏文物走出展柜、走进生活。",
+     "matched_keywords": [
+      "数字孪生",
+      "数字科技",
+      "VR",
+      "AR"
+     ],
+     "topics": [
+      "数字保护与数字采集",
+      "AI、三维扫描与科技考古",
+      "数字展览与沉浸式体验"
+     ],
+     "d": "2026-12-13",
+     "u": "/art/2026/12/13/art_722_206360.html",
+     "t": "2026北京文博创意设计大赛年度总决赛举办",
+     "l": "core"
     }
    ]
+  },
+  {
+   "key": "2026-W51",
+   "count": 0,
+   "content_item_count": 0,
+   "source_page_count": 0,
+   "unique_count": 0,
+   "source_count": 3,
+   "source_unique_count": 3,
+   "share": 0.0,
+   "items": []
   }
  ],
  "by_day": [
@@ -44769,6 +44918,118 @@
      "l": "core"
     }
    ]
+  },
+  {
+   "key": "2026-12-09",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 100.0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/9/art_722_206326.html",
+     "display_title": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+     "source_url": "/art/2026/12/9/art_722_206326.html",
+     "source_page_title": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…基本功扎实，习惯从艺术审美出发，很容易把修复等同于艺术创作。付有旭反复叮嘱他们，敬畏之心是一切的前提。方案可以推翻重来，数字化采集也可以反复尝试，可文物修复经不起任何失败，一旦造成不可逆的损伤，丢失的历史信息再也寻不回来。“我们是消除病害的‘大夫’，不是艺术家。”正因如此，他在带教中总是先立观念、再谈手艺。“先让他们认可文物价值，从内心敬畏文物，再慢慢改变把…",
+     "matched_keywords": [
+      "数字化",
+      "数字化采集"
+     ],
+     "topics": [
+      "数字保护与数字采集"
+     ],
+     "d": "2026-12-09",
+     "u": "/art/2026/12/9/art_722_206326.html",
+     "t": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+     "l": "core"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-11",
+   "count": 0,
+   "content_item_count": 0,
+   "source_page_count": 0,
+   "unique_count": 0,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 0.0,
+   "items": []
+  },
+  {
+   "key": "2026-12-13",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 100.0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/13/art_722_206360.html#digest-b37100f209f4",
+     "display_title": "2026北京文博创意设计大赛年度总决赛举办",
+     "source_url": "/art/2026/12/13/art_722_206360.html",
+     "source_page_title": "一周文物动态摘编（12.5-12.11）",
+     "digest_title": "2026北京文博创意设计大赛年度总决赛举办",
+     "is_digest_item": true,
+     "evidence_snippet": "…日战争纪念馆、中共北京市延庆区委宣传部协办的2026北京文博创意设计大赛年度总决赛，在中国农业博物馆（全国农业展览馆）举办。本届大赛以“文博·创意·生活”为主题，首次设立“北京博物”“世界遗产在北京”两大市级文创品牌赛道，数字科技赛道鼓励AIGC、VR/AR、数字孪生等技术应用。大赛征集4000余个参赛项目、超2万件作品，以创意让馆藏文物走出展柜、走进生活。",
+     "matched_keywords": [
+      "数字孪生",
+      "数字科技",
+      "VR",
+      "AR"
+     ],
+     "topics": [
+      "数字保护与数字采集",
+      "AI、三维扫描与科技考古",
+      "数字展览与沉浸式体验"
+     ],
+     "d": "2026-12-13",
+     "u": "/art/2026/12/13/art_722_206360.html",
+     "t": "2026北京文博创意设计大赛年度总决赛举办",
+     "l": "core"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-15",
+   "count": 0,
+   "content_item_count": 0,
+   "source_page_count": 0,
+   "unique_count": 0,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 0.0,
+   "items": []
+  },
+  {
+   "key": "2026-12-17",
+   "count": 0,
+   "content_item_count": 0,
+   "source_page_count": 0,
+   "unique_count": 0,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 0.0,
+   "items": []
+  },
+  {
+   "key": "2026-12-18",
+   "count": 0,
+   "content_item_count": 0,
+   "source_page_count": 0,
+   "unique_count": 0,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 0.0,
+   "items": []
   }
  ],
  "by_year": [
@@ -44824,13 +45085,13 @@
   },
   {
    "key": "2026",
-   "count": 67,
-   "content_item_count": 67,
-   "source_page_count": 36,
-   "unique_count": 36,
-   "source_count": 573,
-   "source_unique_count": 313,
-   "share": 11.5
+   "count": 69,
+   "content_item_count": 69,
+   "source_page_count": 38,
+   "unique_count": 38,
+   "source_count": 579,
+   "source_unique_count": 319,
+   "share": 11.91
   }
  ],
  "content_items": [
@@ -49985,9 +50246,75 @@
     "数字档案、数据库与知识平台"
    ],
    "is_digest_item": true
+  },
+  {
+   "content_item_id": "/art/2026/12/9/art_722_206326.html",
+   "display_title": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+   "source_url": "/art/2026/12/9/art_722_206326.html",
+   "source_page_title": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+   "digest_title": "",
+   "date": "2026-12-09",
+   "level": "core",
+   "matched_keywords": [
+    "数字化",
+    "数字化采集"
+   ],
+   "evidence_snippet": "…基本功扎实，习惯从艺术审美出发，很容易把修复等同于艺术创作。付有旭反复叮嘱他们，敬畏之心是一切的前提。方案可以推翻重来，数字化采集也可以反复尝试，可文物修复经不起任何失败，一旦造成不可逆的损伤，丢失的历史信息再也寻不回来。“我们是消除病害的‘大夫’，不是艺术家。”正因如此，他在带教中总是先立观念、再谈手艺。“先让他们认可文物价值，从内心敬畏文物，再慢慢改变把…",
+   "topics": [
+    "数字保护与数字采集"
+   ],
+   "is_digest_item": false
+  },
+  {
+   "content_item_id": "/art/2026/12/13/art_722_206360.html#digest-b37100f209f4",
+   "display_title": "2026北京文博创意设计大赛年度总决赛举办",
+   "source_url": "/art/2026/12/13/art_722_206360.html",
+   "source_page_title": "一周文物动态摘编（12.5-12.11）",
+   "digest_title": "2026北京文博创意设计大赛年度总决赛举办",
+   "date": "2026-12-13",
+   "level": "core",
+   "matched_keywords": [
+    "数字孪生",
+    "数字科技",
+    "VR",
+    "AR"
+   ],
+   "evidence_snippet": "…日战争纪念馆、中共北京市延庆区委宣传部协办的2026北京文博创意设计大赛年度总决赛，在中国农业博物馆（全国农业展览馆）举办。本届大赛以“文博·创意·生活”为主题，首次设立“北京博物”“世界遗产在北京”两大市级文创品牌赛道，数字科技赛道鼓励AIGC、VR/AR、数字孪生等技术应用。大赛征集4000余个参赛项目、超2万件作品，以创意让馆藏文物走出展柜、走进生活。",
+   "topics": [
+    "数字保护与数字采集",
+    "AI、三维扫描与科技考古",
+    "数字展览与沉浸式体验"
+   ],
+   "is_digest_item": true
   }
  ],
  "source_pages": [
+  {
+   "source_page_id": "/art/2026/12/13/art_722_206360.html",
+   "source_url": "/art/2026/12/13/art_722_206360.html",
+   "source_page_title": "一周文物动态摘编（12.5-12.11）",
+   "date": "2026-12-13",
+   "is_digest_page": true,
+   "content_item_ids": [
+    "/art/2026/12/13/art_722_206360.html#digest-b37100f209f4"
+   ],
+   "content_item_count": 1,
+   "digest_content_item_count": 1,
+   "standalone_content_item_count": 0
+  },
+  {
+   "source_page_id": "/art/2026/12/9/art_722_206326.html",
+   "source_url": "/art/2026/12/9/art_722_206326.html",
+   "source_page_title": "寒暑经年  守神专一——记2025年度“全国文物大工匠”、敦煌研究院付有旭",
+   "date": "2026-12-09",
+   "is_digest_page": false,
+   "content_item_ids": [
+    "/art/2026/12/9/art_722_206326.html"
+   ],
+   "content_item_count": 1,
+   "digest_content_item_count": 0,
+   "standalone_content_item_count": 1
+  },
   {
    "source_page_id": "/art/2026/12/7/art_722_206271.html",
    "source_url": "/art/2026/12/7/art_722_206271.html",
