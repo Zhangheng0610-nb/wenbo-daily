@@ -1,6 +1,6 @@
 'use strict';
 (() => {
-  const freshness = document.querySelector('[data-report-date]');
+  const freshness = document.querySelector('.freshness[data-report-date]');
   if (freshness) {
     const parts = new Intl.DateTimeFormat('en', {timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
     const get = type => parts.find(p=>p.type===type).value;

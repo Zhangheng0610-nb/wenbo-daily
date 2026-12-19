@@ -33,163 +33,184 @@
   }
 }
 </script>
-<style>
-  :root { --bg:#f5f0eb; --card:#fff; --text:#2c2416; --muted:#8b7355; --accent:#8b4513; --tag-bg:#f0e6d3; --border:#e0d5c1; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#1a1815; --card:#252320; --text:#e8e0d0; --muted:#9b8b7a; --accent:#d4a76a; --tag-bg:#2a2520; --border:#3a3530; } }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  html { scroll-behavior:smooth; }
-  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; padding:16px; max-width:720px; margin:0 auto; }
-  header { text-align:center; padding:32px 0 20px; border-bottom:2px solid var(--accent); margin-bottom:24px; }
-  header h1 { font-size:1.6em; letter-spacing:.05em; }
-  header p.sub { color:var(--muted); font-size:.9em; margin-top:4px; }
-  .quick-nav { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:-4px 0 18px; }
-  .quick-nav a { display:inline-block; padding:5px 11px; border:1px solid var(--border); border-radius:999px; background:var(--card); color:var(--text); text-decoration:none; font-size:.8em; transition:border-color .15s,color .15s,background .15s; }
-  .quick-nav a:hover { border-color:var(--accent); color:var(--accent); background:var(--tag-bg); }
-  .quick-nav a.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
-  .search-wrap { display:flex; gap:8px; margin-bottom:24px; }
-  .search-wrap input { flex:1; min-width:0; padding:12px 16px; font-size:.95em; border:1px solid var(--border); border-radius:24px; background:var(--card); color:var(--text); outline:none; -webkit-appearance:none; }
-  .search-wrap input:focus { border-color:var(--accent); }
-  .search-wrap input::placeholder { color:var(--muted); opacity:.7; }
-  .search-submit { flex:0 0 auto; min-width:68px; padding:0 16px; border:1px solid var(--accent); border-radius:24px; background:var(--accent); color:#fff; font:inherit; font-size:.88em; cursor:pointer; }
-  .section-header { font-size:1.05em; color:var(--accent); margin:28px 0 12px; padding-bottom:8px; border-bottom:2px solid var(--border); display:flex; align-items:center; gap:8px; }
-  .hero { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
-  .hero-heading { display:flex; justify-content:space-between; gap:12px; align-items:baseline; flex-wrap:wrap; }
-  .hero-title { color:var(--accent); font-size:1.25em; }
-  .badge { display:inline-block; background:var(--accent); color:#fff; font-size:.72em; padding:2px 8px; border-radius:10px; }
-  .hero-list { margin:12px 0 10px 1.2em; }
-  .hero-list li { padding:3px 0; }
-  .hero-list a { color:var(--text); text-decoration:none; }
-  .hero-list a:hover { color:var(--accent); }
-  .hero-meta, .hero-more, .muted { color:var(--muted); font-size:.86em; }
-  .hero-more { display:block; margin-top:2px; }
-  .hero-link { display:inline-block; margin-top:10px; color:var(--accent); font-weight:600; text-decoration:none; }
-  .compact-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
-  .compact-card { min-width:0; display:flex; flex-direction:column; gap:3px; padding:16px; border:1px solid var(--border); border-radius:10px; background:var(--card); color:var(--text); text-decoration:none; box-shadow:0 1px 3px rgba(0,0,0,.04); transition:border-color .15s,transform .15s; }
-  .compact-card:hover { border-color:var(--accent); transform:translateY(-1px); }
-  .compact-card.unavailable { color:var(--muted); }
-  .compact-kicker { color:var(--accent); font-size:.82em; }
-  .compact-card strong { font-size:1.05em; font-weight:650; }
-  .compact-meta { color:var(--muted); font-size:.8em; overflow-wrap:anywhere; }
-  .compact-date-full, .compact-date-short { white-space:nowrap; }
-  .compact-date-short, .compact-meta-short { display:none; }
-  .archive-summary { margin-top:28px; padding:16px 18px; border:1px solid var(--border); border-radius:10px; background:var(--card); }
-  .archive-summary h2 { color:var(--accent); font-size:1.05em; margin-bottom:5px; }
-  .archive-stats { color:var(--muted); font-size:.86em; }
-  .archive-link { display:inline-block; margin-top:7px; color:var(--accent); font-weight:600; text-decoration:none; }
-  footer { text-align:center; padding:32px 0 20px; color:var(--muted); font-size:.8em; border-top:1px solid var(--border); margin-top:24px; }
-  footer a { color:var(--accent); }
-  a:focus-visible, button:focus-visible, input:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
-  @media (max-width:520px) {
-    body { padding:12px; }
-    header { padding-top:24px; }
-    header h1 { font-size:1.4em; }
-    .quick-nav { justify-content:flex-start; }
-    .compact-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
-    .compact-card { gap:2px; padding:11px 12px; border-radius:9px; min-height:92px; line-height:1.38; }
-    .compact-kicker { font-size:.74em; line-height:1.35; }
-    .compact-card strong { font-size:.9em; line-height:1.35; }
-    .compact-meta { font-size:.72em; line-height:1.38; }
-    .compact-date-full, .compact-meta-full { display:none; }
-    .compact-date-short, .compact-meta-short { display:inline; }
-    .hero { padding:16px; }
-  }
-</style>
 <link rel="stylesheet" href="assets/product.css?v=b912b90d9111"><script src="assets/product.js" defer></script><script src="assets/reader.js" defer></script><link rel="alternate" type="application/rss+xml" title="每日文博资讯" href="feed.xml">
-</head>
-<body class="product-page"><div class="product-bar" data-product-shell><a class="skip-link" href="#product-main">跳到正文</a><a class="product-brand" href="index.html">文博<span>DAILY</span></a><nav aria-label="全站导航"><a href="index.html" aria-current="page">资讯</a><a href="command-center/">行业观察</a><a href="jobs.html">机会</a><a href="archive.html">档案</a><a href="search.html">搜索</a><a href="reading.html">收藏</a></nav></div>
-<header class="news-masthead">
-  <div><p class="masthead-kicker">博物馆 / 考古 / 文化遗产</p><h1>文博日报</h1></div>
-  <a class="masthead-archive" href="archive.html">往期日报 ↗</a>
-</header>
-<main tabindex="-1" id="product-main">
-<nav class="quick-nav" aria-label="主要栏目">
-  <a class="primary" href="reports/2026-12-09.html">今日精选</a>
-  <a href="archive.html">日报档案</a>
-  <a href="command-center/">🛰️ 数字驾驶舱</a>
-  <a href="intern.html">实习</a>
-  <a href="jobs.html">招聘</a>
-</nav>
-<form class="search-wrap" action="search.html" method="get" role="search">
-  <input type="search" name="q" placeholder="搜索新闻、机构与地点" autocomplete="off" aria-label="搜索新闻" required>
-  <button class="search-submit" type="submit">搜索</button>
-</form>
-<aside class="freshness" data-report-date="2026-12-09"><strong>最近发布：2026-12-09</strong><span data-freshness-message>固定信源 2026-12-09 巡检 3/6</span><a href="data-health.html">查看采集与更新记录</a><a href="feed.xml">RSS 订阅</a></aside><section class="hero" aria-labelledby="today-heading">
-  <div class="hero-heading">
-    <h2 id="today-heading" class="hero-title">最新精选 · 2026-12-09</h2>
-    <span class="badge">最新</span>
+<link rel="stylesheet" href="assets/catalogue.css?v=70f730e87ef8"><link rel="stylesheet" href="assets/home.css?v=4593dd64bb57"></head>
+<body class="product-page home-page catalogue-page"><header class="site-header" data-product-shell>
+  <div class="site-header__inner">
+    <a class="skip-link" href="#product-main">跳到正文</a>
+    <a class="site-brand" href="index.html">
+      <h1 class="site-brand__name">文博日报</h1>
+      <span class="site-brand__subtitle">博物馆 · 考古 · 文化遗产</span>
+    </a>
+    <nav class="site-nav" aria-label="主要栏目"><a href="index.html" aria-current="page">资讯</a><a href="command-center/">行业观察</a><a href="jobs.html">机会</a><a href="archive.html">档案</a><a href="reading.html">收藏</a></nav>
+    <a class="site-header__search" href="search.html"><span aria-hidden="true"></span>搜索</a>
+    <details class="site-menu">
+      <summary>栏目</summary>
+      <nav aria-label="移动端栏目"><a href="index.html" aria-current="page">资讯</a><a href="command-center/">行业观察</a><a href="jobs.html">机会</a><a href="archive.html">档案</a><a href="reading.html">收藏</a></nav>
+    </details>
   </div>
-  <div class="hero-meta">共 6 条 · 国内 4 · 区域/国际 2</div>
-  <div class="edition-grid"><article class="edition-story edition-lead">
-  <div class="edition-label"><span>文博动向</span><span>01</span></div>
+</header>
+<main class="home-main" tabindex="-1" id="product-main">
+  <section class="home-issue" aria-labelledby="today-heading">
+    <div class="home-issue__header">
+      <div class="home-issue__identity">
+        <h2 id="today-heading">本期新闻</h2>
+        <p class="home-issue__meta"><time datetime="2026-12-09">2026.12.09</time><span>周三</span><span class="home-issue__count">6 条</span></p>
+      </div>
+      <a class="home-issue__link" href="reports/2026-12-09.html">阅读整期<span aria-hidden="true">→</span></a>
+    </div>
+    <div class="home-stories"><article class="home-story">
   <h3><a href="reports/2026-12-09.html#item1">宁波公布云湖、嘉溪两处史前海岸贝丘遗址</a></h3>
-  <p class="edition-excerpt"></p>
-  <div class="edition-footer"><span class="edition-source"></span>
-  <a class="edition-read" href="reports/2026-12-09.html#item1" aria-label="阅读与点评：宁波公布云湖、嘉溪两处史前海岸贝丘遗址">阅读全文 <span aria-hidden="true">↗</span></a></div>
-</article><article class="edition-story">
-  <div class="edition-label"><span>文博动向</span><span>02</span></div>
+  <p class="home-story__summary">12月4日，宁波在新闻发布会上公布云湖、嘉溪两处史前海岸贝丘遗址。云湖将当地已知海岸贝丘的年代推至距今约一万年；嘉溪提供了比较井头山与河姆渡之间沿海生活的新材料。</p>
+  <p class="home-story__meta"><span class="home-story__topic">考古发现</span><span class="home-story__source">来源 宁波市政府新闻发布会</span></p>
+</article>
+<article class="home-story">
   <h3><a href="reports/2026-12-09.html#item2">秦始皇帝陵博物院开展铜鼓专题展</a></h3>
-  <p class="edition-excerpt"></p>
-  <div class="edition-footer"><span class="edition-source"></span>
-  <a class="edition-read" href="reports/2026-12-09.html#item2" aria-label="阅读与点评：秦始皇帝陵博物院开展铜鼓专题展">阅读全文 <span aria-hidden="true">↗</span></a></div>
-</article><article class="edition-story">
-  <div class="edition-label"><span>文博动向</span><span>03</span></div>
+  <p class="home-story__summary">12月8日，“鼓韵华章 山海和鸣”在秦始皇帝陵博物院开展，展期三个月。展览汇集多家文博单位的100余件（组）藏品，用铜鼓串联西南及周边地区的文化交往。</p>
+  <p class="home-story__meta"><span class="home-story__topic">博物馆展览</span><span class="home-story__source">来源 新华网</span></p>
+</article>
+<article class="home-story">
   <h3><a href="reports/2026-12-09.html#item3">峨眉山和乐山大佛发布三十年双遗产保护报告</a></h3>
-  <p class="edition-excerpt"></p>
-  <div class="edition-footer"><span class="edition-source"></span>
-  <a class="edition-read" href="reports/2026-12-09.html#item3" aria-label="阅读与点评：峨眉山和乐山大佛发布三十年双遗产保护报告">阅读全文 <span aria-hidden="true">↗</span></a></div>
-</article><article class="edition-story">
-  <div class="edition-label"><span>文博动向</span><span>04</span></div>
+  <p class="home-story__summary">12月6日，峨眉山—乐山大佛世界遗产保护与可持续发展国际研讨会开幕。会上发布涵盖1996至2026年的保护发展报告，由峨眉山、乐山大佛两地管理机构联合编制，梳理监测预警、保护管…</p>
+  <p class="home-story__meta"><span class="home-story__topic">文化遗产保护</span><span class="home-story__source">来源 中国新闻网</span></p>
+</article>
+<article class="home-story">
   <h3><a href="reports/2026-12-09.html#item4">四川博物院推出中小博物馆馆藏联展</a></h3>
-  <p class="edition-excerpt"></p>
-  <div class="edition-footer"><span class="edition-source"></span>
-  <a class="edition-read" href="reports/2026-12-09.html#item4" aria-label="阅读与点评：四川博物院推出中小博物馆馆藏联展">阅读全文 <span aria-hidden="true">↗</span></a></div>
-</article><article class="edition-story">
-  <div class="edition-label"><span>文博动向</span><span>05</span></div>
+  <p class="home-story__summary">12月8日，“巴蜀瑰宝”四川中小博物馆文物精品联展在四川博物院面向公众展出。联展汇集179件（套）文物，其中一级文物75件（套），计划展至2027年3月31日，后续还将在四川省…</p>
+  <p class="home-story__meta"><span class="home-story__topic">博物馆展览</span><span class="home-story__source">来源 中国新闻网</span></p>
+</article>
+<article class="home-story">
   <h3><a href="reports/2026-12-09.html#item5">史密森学会任命非裔美国人历史与文化国家博物馆馆长</a></h3>
-  <p class="edition-excerpt"></p>
-  <div class="edition-footer"><span class="edition-source"></span>
-  <a class="edition-read" href="reports/2026-12-09.html#item5" aria-label="阅读与点评：史密森学会任命非裔美国人历史与文化国家博物馆馆长">阅读全文 <span aria-hidden="true">↗</span></a></div>
-</article><article class="edition-story">
-  <div class="edition-label"><span>文博动向</span><span>06</span></div>
+  <p class="home-story__summary">12月3日，史密森学会公布 Shanita Brackett 出任非裔美国人历史与文化国家博物馆馆长，任命自12月14日起生效。馆方公告将她在史密森体系内的经验和对本馆使命的理…</p>
+  <p class="home-story__meta"><span class="home-story__topic">博物馆治理</span><span class="home-story__source">来源 史密森学会馆方公告</span></p>
+</article>
+<article class="home-story">
   <h3><a href="reports/2026-12-09.html#item6">加拿大人权博物馆公布首席执行官交接安排</a></h3>
-  <p class="edition-excerpt"></p>
-  <div class="edition-footer"><span class="edition-source"></span>
-  <a class="edition-read" href="reports/2026-12-09.html#item6" aria-label="阅读与点评：加拿大人权博物馆公布首席执行官交接安排">阅读全文 <span aria-hidden="true">↗</span></a></div>
+  <p class="home-story__summary">12月3日，加拿大人权博物馆声明，首席执行官 Isha Khan 将于2026年底离任，馆方将在随后数周至数月内寻找继任者。声明同时表示，遴选期间博物馆将继续日常工作。</p>
+  <p class="home-story__meta"><span class="home-story__topic">博物馆治理</span><span class="home-story__source">来源 加拿大人权博物馆官网</span></p>
 </article></div>
-  <a class="hero-link" href="reports/2026-12-09.html">连续阅读本期日报 →</a>
+  </section>
+  <section class="reader-feed" data-latest="2026-12-09" data-page-size="4" aria-labelledby="followup-heading">
+  <div class="reader-heading"><h2 id="followup-heading">往期新闻</h2><a href="archive.html">浏览往期日报 <span aria-hidden="true">→</span></a></div>
+  <details class="home-reader-filters" hidden>
+    <summary>筛选往期新闻</summary>
+    <div class="reader-controls">
+      <label class="reader-period">范围<select id="reader-period"><option value="earlier">此前新闻</option><option value="all">近两周全部</option></select></label>
+      <label class="reader-keyword">关键词<input id="reader-query" type="search" placeholder="机构、地点或事件"></label>
+      <label class="reader-filter">主题<select id="reader-topic"><option value="">全部</option><option value="考古">考古</option><option value="博物馆">博物馆</option><option value="文物保护">文物保护</option><option value="政策">政策</option><option value="数字">数字化</option></select></label>
+      <button id="reader-reset" type="button">清除筛选</button>
+    </div>
+    <p id="reader-result" role="status"></p>
+  </details>
+  <div class="home-recent-list"><article class="reader-entry" data-report-date="2026-12-09" data-topics="考古发现" hidden>
+  <h3><a href="reports/2026-12-09.html#item1">宁波公布云湖、嘉溪两处史前海岸贝丘遗址</a></h3>
+  <p class="reader-excerpt">12月4日，宁波在新闻发布会上公布云湖、嘉溪两处史前海岸贝丘遗址。云湖将当地已知海岸贝丘的年代推至距今约一万年；嘉溪提供了比较井头山与河姆渡之间沿海生活的新材料。</p>
+  <p class="reader-meta"><time datetime="2026-12-09">2026-12-09</time> · 考古发现 · 宁波市政府新闻发布会</p>
+  <div class="home-recent-actions">
+    <button class="save-entry" type="button" data-save-id="event-7fdddc0ff1a1" data-save-url="reports/2026-12-09.html#item1" data-save-title="宁波公布云湖、嘉溪两处史前海岸贝丘遗址" aria-pressed="false">收藏</button>
+    <details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-12-09.html#item1">2026-12-09 · 日报记录</a> · 原文 2026-12-04</p><p><a href="https://www.cnnb.com.cn/nbzfxwfbh/system/2026/12/04/030841128.shtml" target="_blank" rel="noopener noreferrer">宁波市政府新闻发布会</a></p></details>
+  </div>
+</article><article class="reader-entry" data-report-date="2026-12-09" data-topics="博物馆展览" hidden>
+  <h3><a href="reports/2026-12-09.html#item2">秦始皇帝陵博物院开展铜鼓专题展</a></h3>
+  <p class="reader-excerpt">12月8日，“鼓韵华章 山海和鸣”在秦始皇帝陵博物院开展，展期三个月。展览汇集多家文博单位的100余件（组）藏品，用铜鼓串联西南及周边地区的文化交往。</p>
+  <p class="reader-meta"><time datetime="2026-12-09">2026-12-09</time> · 博物馆展览 · 新华网</p>
+  <div class="home-recent-actions">
+    <button class="save-entry" type="button" data-save-id="event-ca61b397cb0a" data-save-url="reports/2026-12-09.html#item2" data-save-title="秦始皇帝陵博物院开展铜鼓专题展" aria-pressed="false">收藏</button>
+    <details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-12-09.html#item2">2026-12-09 · 日报记录</a> · 原文 2026-12-08</p><p><a href="https://www.xinhuanet.com/photo/20261208/67dafbdee85946fdbbd965c302ce6082/c.html" target="_blank" rel="noopener noreferrer">新华网</a></p></details>
+  </div>
+</article><article class="reader-entry" data-report-date="2026-12-09" data-topics="文化遗产保护" hidden>
+  <h3><a href="reports/2026-12-09.html#item3">峨眉山和乐山大佛发布三十年双遗产保护报告</a></h3>
+  <p class="reader-excerpt">12月6日，峨眉山—乐山大佛世界遗产保护与可持续发展国际研讨会开幕。会上发布涵盖1996至2026年的保护发展报告，由峨眉山、乐山大佛两地管理机构联合编制，梳理监测预警、保护管理和社区共建等方面的工作…</p>
+  <p class="reader-meta"><time datetime="2026-12-09">2026-12-09</time> · 文化遗产保护 · 中国新闻网</p>
+  <div class="home-recent-actions">
+    <button class="save-entry" type="button" data-save-id="event-7bea3a30fed9" data-save-url="reports/2026-12-09.html#item3" data-save-title="峨眉山和乐山大佛发布三十年双遗产保护报告" aria-pressed="false">收藏</button>
+    <details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-12-09.html#item3">2026-12-09 · 日报记录</a> · 原文 2026-12-06</p><p><a href="https://www.chinanews.com/cul/2026/12-06/10743813.shtml" target="_blank" rel="noopener noreferrer">中国新闻网</a></p></details>
+  </div>
+</article><article class="reader-entry" data-report-date="2026-12-09" data-topics="博物馆展览" hidden>
+  <h3><a href="reports/2026-12-09.html#item4">四川博物院推出中小博物馆馆藏联展</a></h3>
+  <p class="reader-excerpt">12月8日，“巴蜀瑰宝”四川中小博物馆文物精品联展在四川博物院面向公众展出。联展汇集179件（套）文物，其中一级文物75件（套），计划展至2027年3月31日，后续还将在四川省内巡展。</p>
+  <p class="reader-meta"><time datetime="2026-12-09">2026-12-09</time> · 博物馆展览 · 中国新闻网</p>
+  <div class="home-recent-actions">
+    <button class="save-entry" type="button" data-save-id="event-286b7ff13fb4" data-save-url="reports/2026-12-09.html#item4" data-save-title="四川博物院推出中小博物馆馆藏联展" aria-pressed="false">收藏</button>
+    <details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-12-09.html#item4">2026-12-09 · 日报记录</a> · 原文 2026-12-08</p><p><a href="https://www.chinanews.com.cn/cul/2026/12-08/10744983.shtml" target="_blank" rel="noopener noreferrer">中国新闻网</a></p></details>
+  </div>
+</article><article class="reader-entry" data-report-date="2026-12-09" data-topics="博物馆治理" hidden>
+  <h3><a href="reports/2026-12-09.html#item5">史密森学会任命非裔美国人历史与文化国家博物馆馆长</a></h3>
+  <p class="reader-excerpt">12月3日，史密森学会公布 Shanita Brackett 出任非裔美国人历史与文化国家博物馆馆长，任命自12月14日起生效。馆方公告将她在史密森体系内的经验和对本馆使命的理解作为任命背景。</p>
+  <p class="reader-meta"><time datetime="2026-12-09">2026-12-09</time> · 博物馆治理 · 史密森学会馆方公告</p>
+  <div class="home-recent-actions">
+    <button class="save-entry" type="button" data-save-id="event-98fd9ee3f5ee" data-save-url="reports/2026-12-09.html#item5" data-save-title="史密森学会任命非裔美国人历史与文化国家博物馆馆长" aria-pressed="false">收藏</button>
+    <details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-12-09.html#item5">2026-12-09 · 日报记录</a> · 原文 2026-12-03</p><p><a href="https://nmaahc.si.edu/about/news/shanita-brackett-named-director-smithsonians-national-museum-african-american-history?form=FUNKKCZRWSJ&amp;s_src=H0000PWBUTTON" target="_blank" rel="noopener noreferrer">史密森学会馆方公告</a></p></details>
+  </div>
+</article><article class="reader-entry" data-report-date="2026-12-09" data-topics="博物馆治理" hidden>
+  <h3><a href="reports/2026-12-09.html#item6">加拿大人权博物馆公布首席执行官交接安排</a></h3>
+  <p class="reader-excerpt">12月3日，加拿大人权博物馆声明，首席执行官 Isha Khan 将于2026年底离任，馆方将在随后数周至数月内寻找继任者。声明同时表示，遴选期间博物馆将继续日常工作。</p>
+  <p class="reader-meta"><time datetime="2026-12-09">2026-12-09</time> · 博物馆治理 · 加拿大人权博物馆官网</p>
+  <div class="home-recent-actions">
+    <button class="save-entry" type="button" data-save-id="event-fc234f894cb3" data-save-url="reports/2026-12-09.html#item6" data-save-title="加拿大人权博物馆公布首席执行官交接安排" aria-pressed="false">收藏</button>
+    <details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-12-09.html#item6">2026-12-09 · 日报记录</a> · 原文 2026-12-03</p><p><a href="https://humanrights.ca/news/statement-resignation-isha-khan" target="_blank" rel="noopener noreferrer">加拿大人权博物馆官网</a></p></details>
+  </div>
+</article><article class="reader-entry" data-report-date="2026-09-18" data-topics="政策行业" data-archive="true">
+  <h3><a href="reports/2026-09-18.html#item1">北京启动博物馆条例草案立法协商，聚焦统筹协调与规范运营</a></h3>
+  <p class="reader-excerpt">9月15日，北京市政协召开《北京市博物馆条例（草案）》立法协商工作动员部署暨情况通报会，司法、文物、文旅、规划、财政及执法部门通报相关情况。协商将围绕博物馆统筹协调、均衡发展、规范运营等问题听取各界意…</p>
+  <p class="reader-meta"><time datetime="2026-09-18">2026-09-18</time> · 政策行业 · 北京市政协</p>
+  <div class="home-recent-actions">
+    <button class="save-entry" type="button" data-save-id="event-b7f60a5fc25d" data-save-url="reports/2026-09-18.html#item1" data-save-title="北京启动博物馆条例草案立法协商，聚焦统筹协调与规范运营" aria-pressed="false">收藏</button>
+    <details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-09-18.html#item1">2026-09-18 · 日报记录</a> · 原文 2026-09-16</p><p><a href="https://www.bjzx.gov.cn/zxgz/zxyw/202609/t20260916_55806.html" target="_blank" rel="noopener noreferrer">北京市政协</a></p></details>
+  </div>
+</article><article class="reader-entry" data-report-date="2026-09-18" data-topics="博物馆展览" data-archive="true">
+  <h3><a href="reports/2026-09-18.html#item2">湖南省博物馆“众神吴哥”展开展，呈现高棉造像与石刻艺术</a></h3>
+  <p class="reader-excerpt">9月17日，“众神吴哥——高棉帝国的千年瑰宝”在湖南省博物馆开展。柬埔寨国家博物馆、吴哥保护库房及中国多家博物馆提供150余件（套）藏品，涵盖宗教造像、建筑构件、金属器等。展览以“溯源”“鼎盛”“对望…</p>
+  <p class="reader-meta"><time datetime="2026-09-18">2026-09-18</time> · 博物馆展览 · 中国新闻网</p>
+  <div class="home-recent-actions">
+    <button class="save-entry" type="button" data-save-id="event-128d081e8c9f" data-save-url="reports/2026-09-18.html#item2" data-save-title="湖南省博物馆“众神吴哥”展开展，呈现高棉造像与石刻艺术" aria-pressed="false">收藏</button>
+    <details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-09-18.html#item2">2026-09-18 · 日报记录</a> · 原文 2026-09-17</p><p><a href="https://www.chinanews.com.cn/cul/2026/09-17/10698502.shtml" target="_blank" rel="noopener noreferrer">中国新闻网</a></p></details>
+  </div>
+</article><article class="reader-entry" data-report-date="2026-09-18" data-topics="国际交流" data-archive="true">
+  <h3><a href="reports/2026-09-18.html#item3">延庆长城管理处与马丘比丘区政府签署友好合作备忘录</a></h3>
+  <p class="reader-excerpt">9月13日，2026八达岭长城文化论坛在北京延庆举办，延庆区长城管理处与秘鲁马丘比丘区政府签署友好合作备忘录，拟在遗产宣传、技术攻关和文化交流等领域深化合作。论坛同时讨论长城关联遗存的系统保护，展示用…</p>
+  <p class="reader-meta"><time datetime="2026-09-18">2026-09-18</time> · 国际交流 · 科技日报</p>
+  <div class="home-recent-actions">
+    <button class="save-entry" type="button" data-save-id="event-93883938aa54" data-save-url="reports/2026-09-18.html#item3" data-save-title="延庆长城管理处与马丘比丘区政府签署友好合作备忘录" aria-pressed="false">收藏</button>
+    <details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-09-18.html#item3">2026-09-18 · 日报记录</a> · 原文 2026-09-13</p><p><a href="https://www.stdaily.com/web/gdxw/2026-09/13/content_580300.html" target="_blank" rel="noopener noreferrer">科技日报</a></p></details>
+  </div>
+</article><article class="reader-entry" data-report-date="2026-09-18" data-topics="数字文博" data-archive="true">
+  <h3><a href="reports/2026-09-18.html#item4">UNESCO与ICOM公布博物馆AI调查：应用领先于内部治理</a></h3>
+  <p class="reader-excerpt">UNESCO与国际博物馆协会（ICOM）首次全球博物馆AI使用调查结果于9月17日在利雅得全球人工智能伦理论坛公布。调查覆盖90个国家的400多家博物馆：57%的受访馆已使用AI，55%没有内部AI政…</p>
+  <p class="reader-meta"><time datetime="2026-09-18">2026-09-18</time> · 数字文博 · UNESCO</p>
+  <div class="home-recent-actions">
+    <button class="save-entry" type="button" data-save-id="event-dbf67ad4df3b" data-save-url="reports/2026-09-18.html#item4" data-save-title="UNESCO与ICOM公布博物馆AI调查：应用领先于内部治理" aria-pressed="false">收藏</button>
+    <details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-09-18.html#item4">2026-09-18 · 新进展</a> · 原文 2026-09-16</p><p><a href="https://www.unesco.org/en/articles/unesco-icom-global-survey-finds-museums-embracing-ai-governance-and-capacity-lag-behind" target="_blank" rel="noopener noreferrer">UNESCO</a></p></details>
+  </div>
+</article><article class="reader-entry" data-report-date="2026-09-18" data-topics="政策行业" data-archive="true" hidden>
+  <h3><a href="reports/2026-09-18.html#item5">宾州州立博物馆任命新馆长，负责闭馆改造期间运营与战略规划</a></h3>
+  <p class="reader-excerpt">9月16日，宾夕法尼亚州历史与博物馆委员会宣布任命Lauren Stark为州立博物馆馆长，负责日常运营、观众服务和战略规划。该馆正因7973万美元改造项目闭馆。Stark此前在委员会负责战略项目，并…</p>
+  <p class="reader-meta"><time datetime="2026-09-18">2026-09-18</time> · 政策行业 · 宾夕法尼亚州历史与博物馆委员会</p>
+  <div class="home-recent-actions">
+    <button class="save-entry" type="button" data-save-id="event-44f8f9f6a0a4" data-save-url="reports/2026-09-18.html#item5" data-save-title="宾州州立博物馆任命新馆长，负责闭馆改造期间运营与战略规划" aria-pressed="false">收藏</button>
+    <details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-09-18.html#item5">2026-09-18 · 日报记录</a> · 原文 2026-09-16</p><p><a href="https://www.pa.gov/agencies/phmc/newsroom/phmc-appoints-lauren-stark-director-of-the-state-museum-of-penns" target="_blank" rel="noopener noreferrer">宾夕法尼亚州历史与博物馆委员会</a></p></details>
+  </div>
+</article></div>
+  <p class="reader-meta" id="reader-empty" hidden>暂无可浏览的往期新闻。</p>
+  <button id="reader-more" type="button" hidden>查看更多</button>
 </section>
-<section class="reader-feed" data-latest="2026-12-09" aria-labelledby="followup-heading"><div class="reader-heading"><h2 id="followup-heading">近期新闻</h2><a href="reading.html">我的收藏</a></div><p class="reader-meta">近两周新闻，按最近收录排序。</p><div class="reader-controls"><label class="reader-period">范围<select id="reader-period"><option value="earlier">此前新闻</option><option value="all">近两周全部</option></select></label><label class="reader-keyword">关键词<input id="reader-query" type="search" placeholder="机构、地点或事件" aria-label="筛选近两周新闻"></label><label class="reader-filter">主题 <select id="reader-topic"><option value="">全部</option><option value="考古">考古</option><option value="博物馆">博物馆</option><option value="文物保护">文物保护</option><option value="政策">政策</option><option value="数字">数字化</option></select></label><button id="reader-reset" type="button">清除筛选</button></div><p id="reader-result" role="status" aria-live="polite"></p><article class="reader-entry" data-report-date="2026-12-09" data-topics="考古发现"><p class="reader-meta">2026-12-09 收录 · 原文 2026-12-04</p><h3><a href="reports/2026-12-09.html#item1">宁波公布云湖、嘉溪两处史前海岸贝丘遗址</a></h3><p class="reader-excerpt">12月4日，宁波在新闻发布会上公布云湖、嘉溪两处史前海岸贝丘遗址。云湖将当地已知海岸贝丘的年代推至距今约一万年；嘉溪提供了比较井头山与河姆渡之间沿海生活的新材料。</p><p class="reader-meta">考古发现</p><button class="save-entry" data-save-id="event-7fdddc0ff1a1" data-save-url="reports/2026-12-09.html#item1" data-save-title="宁波公布云湖、嘉溪两处史前海岸贝丘遗址" aria-pressed="false">收藏</button><details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-12-09.html#item1">2026-12-09 · 日报记录</a></p><p><a href="https://www.cnnb.com.cn/nbzfxwfbh/system/2026/12/04/030841128.shtml" target="_blank" rel="noopener noreferrer">宁波市政府新闻发布会</a></p></details></article><article class="reader-entry" data-report-date="2026-12-09" data-topics="博物馆展览"><p class="reader-meta">2026-12-09 收录 · 原文 2026-12-08</p><h3><a href="reports/2026-12-09.html#item2">秦始皇帝陵博物院开展铜鼓专题展</a></h3><p class="reader-excerpt">12月8日，“鼓韵华章 山海和鸣”在秦始皇帝陵博物院开展，展期三个月。展览汇集多家文博单位的100余件（组）藏品，用铜鼓串联西南及周边地区的文化交往。</p><p class="reader-meta">博物馆展览</p><button class="save-entry" data-save-id="event-ca61b397cb0a" data-save-url="reports/2026-12-09.html#item2" data-save-title="秦始皇帝陵博物院开展铜鼓专题展" aria-pressed="false">收藏</button><details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-12-09.html#item2">2026-12-09 · 日报记录</a></p><p><a href="https://www.xinhuanet.com/photo/20261208/67dafbdee85946fdbbd965c302ce6082/c.html" target="_blank" rel="noopener noreferrer">新华网</a></p></details></article><article class="reader-entry" data-report-date="2026-12-09" data-topics="文化遗产保护"><p class="reader-meta">2026-12-09 收录 · 原文 2026-12-06</p><h3><a href="reports/2026-12-09.html#item3">峨眉山和乐山大佛发布三十年双遗产保护报告</a></h3><p class="reader-excerpt">12月6日，峨眉山—乐山大佛世界遗产保护与可持续发展国际研讨会开幕。会上发布涵盖1996至2026年的保护发展报告，由峨眉山、乐山大佛两地管理机构联合编制，梳理监测预警、保护管理和社区共建等方面的工作</p><p class="reader-meta">文化遗产保护</p><button class="save-entry" data-save-id="event-7bea3a30fed9" data-save-url="reports/2026-12-09.html#item3" data-save-title="峨眉山和乐山大佛发布三十年双遗产保护报告" aria-pressed="false">收藏</button><details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-12-09.html#item3">2026-12-09 · 日报记录</a></p><p><a href="https://www.chinanews.com/cul/2026/12-06/10743813.shtml" target="_blank" rel="noopener noreferrer">中国新闻网</a></p></details></article><article class="reader-entry" data-report-date="2026-12-09" data-topics="博物馆展览"><p class="reader-meta">2026-12-09 收录 · 原文 2026-12-08</p><h3><a href="reports/2026-12-09.html#item4">四川博物院推出中小博物馆馆藏联展</a></h3><p class="reader-excerpt">12月8日，“巴蜀瑰宝”四川中小博物馆文物精品联展在四川博物院面向公众展出。联展汇集179件（套）文物，其中一级文物75件（套），计划展至2027年3月31日，后续还将在四川省内巡展。</p><p class="reader-meta">博物馆展览</p><button class="save-entry" data-save-id="event-286b7ff13fb4" data-save-url="reports/2026-12-09.html#item4" data-save-title="四川博物院推出中小博物馆馆藏联展" aria-pressed="false">收藏</button><details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-12-09.html#item4">2026-12-09 · 日报记录</a></p><p><a href="https://www.chinanews.com.cn/cul/2026/12-08/10744983.shtml" target="_blank" rel="noopener noreferrer">中国新闻网</a></p></details></article><article class="reader-entry" data-report-date="2026-12-09" data-topics="博物馆治理"><p class="reader-meta">2026-12-09 收录 · 原文 2026-12-03</p><h3><a href="reports/2026-12-09.html#item5">史密森学会任命非裔美国人历史与文化国家博物馆馆长</a></h3><p class="reader-excerpt">12月3日，史密森学会公布 Shanita Brackett 出任非裔美国人历史与文化国家博物馆馆长，任命自12月14日起生效。馆方公告将她在史密森体系内的经验和对本馆使命的理解作为任命背景。</p><p class="reader-meta">博物馆治理</p><button class="save-entry" data-save-id="event-98fd9ee3f5ee" data-save-url="reports/2026-12-09.html#item5" data-save-title="史密森学会任命非裔美国人历史与文化国家博物馆馆长" aria-pressed="false">收藏</button><details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-12-09.html#item5">2026-12-09 · 日报记录</a></p><p><a href="https://nmaahc.si.edu/about/news/shanita-brackett-named-director-smithsonians-national-museum-african-american-history?form=FUNKKCZRWSJ&amp;s_src=H0000PWBUTTON" target="_blank" rel="noopener noreferrer">史密森学会馆方公告</a></p></details></article><article class="reader-entry" data-report-date="2026-12-09" data-topics="博物馆治理"><p class="reader-meta">2026-12-09 收录 · 原文 2026-12-03</p><h3><a href="reports/2026-12-09.html#item6">加拿大人权博物馆公布首席执行官交接安排</a></h3><p class="reader-excerpt">12月3日，加拿大人权博物馆声明，首席执行官 Isha Khan 将于2026年底离任，馆方将在随后数周至数月内寻找继任者。声明同时表示，遴选期间博物馆将继续日常工作。</p><p class="reader-meta">博物馆治理</p><button class="save-entry" data-save-id="event-fc234f894cb3" data-save-url="reports/2026-12-09.html#item6" data-save-title="加拿大人权博物馆公布首席执行官交接安排" aria-pressed="false">收藏</button><details class="event-history"><summary>原文与收录记录</summary><p><a href="reports/2026-12-09.html#item6">2026-12-09 · 日报记录</a></p><p><a href="https://humanrights.ca/news/statement-resignation-isha-khan" target="_blank" rel="noopener noreferrer">加拿大人权博物馆官网</a></p></details></article><button id="reader-more" type="button" hidden>查看更多</button><p><a href="search.html">检索更多主题与历史进展 →</a></p></section><section aria-labelledby="recent-heading">
-  <div class="section-header" id="recent-heading">专题与机会</div>
-  <div class="compact-grid">
-<a class="compact-card" href="reports/weekly-2026-09-13.html">
-  <span class="compact-kicker">📰 最新周报</span>
-  <strong><span class="compact-date-full">2026-09-07 — 2026-09-13</span><span class="compact-date-short">09.07 — 09.13</span></strong>
-  <span class="compact-meta">36 条要闻 · 本周重点与变化</span>
-</a>
-<a class="compact-card" href="reports/monthly-2026-08-28.html">
-  <span class="compact-kicker">📊 最新月报</span>
-  <strong><span class="compact-date-full">2026-08-01 — 2026-08-31</span><span class="compact-date-short">08.01 — 08.31</span></strong>
-  <span class="compact-meta">256 条要闻 · 月度趋势与观察</span>
-</a>
-<a class="compact-card" href="intern.html?status=open">
-  <span class="compact-kicker">🌱 实习机会</span>
-  <strong>0 条报名期内</strong>
-  <span class="compact-meta"><span class="compact-meta-full">2026-09-18 · 文博实习</span><span class="compact-meta-short">09-18 更新 · 文博实习</span></span>
-</a>
-<a class="compact-card" href="jobs.html?status=open">
-  <span class="compact-kicker">💼 招聘信息</span>
-  <strong>3 条报名期内</strong>
-  <span class="compact-meta"><span class="compact-meta-full">2026-09-18 · 文博招聘</span><span class="compact-meta-short">09-18 更新 · 文博招聘</span></span>
-</a></div>
-</section>
-<section class="archive-summary" aria-labelledby="archive-heading">
-  <h2 id="archive-heading">历史档案</h2>
-  <div class="archive-stats">日报 71 天 · 周报 10 期 · 月报 2 期</div>
-  <a class="archive-link" href="archive.html">浏览全部档案 →</a>
-</section>
+  <section class="home-resources" aria-labelledby="resources-heading">
+    <h2 id="resources-heading">专题与机会</h2>
+    <div class="home-resource-links"><a href="reports/weekly-2026-09-13.html"><strong>周报</strong><span>2026-09-07 — 2026-09-13</span></a>
+<a href="reports/monthly-2026-08-28.html"><strong>月报</strong><span>2026-08-01 — 2026-08-31</span></a>
+<a href="jobs.html?status=open"><strong>招聘</strong><span>3 条报名期内</span></a>
+<a href="intern.html?status=open"><strong>实习</strong><span>0 条报名期内</span></a></div>
+  </section>
 </main>
-<footer>
-  <p>由 <a href="https://github.com/Zhangheng0610-nb/wenbo-daily" target="_blank">每日文博资讯</a> 自动生成 ｜ <a href="command-center/">数字驾驶舱</a> ｜ 每日早 7:13（北京时间）更新 ｜ <a href="sources.html">信源与方法</a> ｜ <a href="about.html">关于本站</a></p>
+<footer class="home-footer">
+  <div class="home-footer__inner">
+    <aside class="freshness" data-report-date="2026-12-09"><strong>最近发布：2026-12-09</strong><span data-freshness-message>固定信源 2026-12-09 巡检 3/6</span><a href="data-health.html">查看采集与更新记录</a></aside>
+    <nav aria-label="关于文博日报">
+      <a href="sources.html">信源与方法</a>
+      <a href="about.html">关于本站</a>
+      <a href="feed.xml">RSS 订阅</a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>

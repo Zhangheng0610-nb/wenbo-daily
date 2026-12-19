@@ -1,0 +1,195 @@
+/* The archive is a chronological directory: keep each issue in source order. */
+.archive-page #product-main .back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 14px 0 0;
+  color: var(--accent);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.archive-page #product-main .back:hover,
+.archive-page #product-main .archive-controls a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.archive-page #product-main .archive-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 14px 0 18px;
+  border-bottom: 1px solid var(--catalogue-rule);
+  color: var(--text);
+  font-size: 14px;
+}
+
+.archive-page #product-main .archive-controls label {
+  font-weight: 650;
+}
+
+.archive-page #product-main .archive-controls select {
+  min-width: 140px;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+}
+
+.archive-page #product-main .archive-controls a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-left: auto;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.archive-page #product-main #archive-result {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.archive-page #product-main .archive-group {
+  margin: 30px 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.archive-page #product-main .archive-group h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0;
+  padding: 0 0 10px;
+  border-bottom: 1px solid var(--catalogue-rule);
+  color: var(--text);
+  font-family: var(--catalogue-serif);
+  font-size: clamp(23px, 2.5vw, 30px);
+  line-height: 1.3;
+}
+
+.archive-page #product-main .archive-group h2 span {
+  color: var(--muted);
+  font-family: system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.archive-page #product-main .archive-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  min-height: 52px;
+  margin: 0;
+  padding: 13px 0;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.archive-page #product-main .archive-card strong {
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.archive-page #product-main .archive-card:hover strong {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.archive-page #product-main .archive-muted {
+  color: var(--muted);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.archive-page #product-main .archive-card .badge {
+  padding: 2px 7px;
+  border-radius: 2px;
+  background: var(--catalogue-tint);
+  color: var(--accent);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.archive-page #product-main .older-group {
+  margin: 0;
+}
+
+.archive-page #product-main .older-group summary {
+  min-height: 48px;
+  padding: 10px 0;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+  color: var(--accent);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.archive-page #product-main .older-group summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.archive-page #product-main .empty {
+  color: var(--muted);
+}
+
+.archive-page .collapse-floating {
+  right: max(16px, calc((100vw - 1200px) / 2 + 24px));
+  bottom: 18px;
+  border: 1px solid var(--catalogue-action);
+  border-radius: 2px;
+  background: var(--catalogue-action);
+  color: var(--catalogue-action-text);
+  box-shadow: none;
+}
+
+.archive-page :is(a, button, select, summary):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.archive-page #product-main :is(.archive-card, .archive-group, .older-group)[hidden],
+.archive-page .collapse-floating[hidden] {
+  display: none;
+}
+
+@media (max-width: 520px) {
+  .archive-page #product-main .archive-controls a {
+    margin-left: 0;
+  }
+
+  .archive-page #product-main .archive-card {
+    gap: 3px 10px;
+  }
+
+  .archive-page #product-main .archive-muted {
+    flex-basis: 100%;
+    margin: 0;
+  }
+
+  .archive-page .collapse-floating {
+    right: 12px;
+    bottom: 14px;
+  }
+}

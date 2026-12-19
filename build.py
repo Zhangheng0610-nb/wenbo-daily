@@ -1913,14 +1913,13 @@ def build_report_html(data, prev_report=None, next_report=None):
 </head>
 <body>
 
+<main>
 <header>
   <h1>每日文博资讯</h1>
   <p class="meta">{data['date']} · {data['weekday']} ｜ 共 {total} 条（国内 {data['domestic_count']} + 国际/区域 {data['international_count']}）</p>
   <p class="daily-home"><a href="../index.html">← 全部新闻</a></p>
 
 </header>
-
-<main>
 
 <div class="daily-layout">
 <aside class="daily-index" aria-label="本期导航">{toc_html}</aside>
@@ -2398,6 +2397,10 @@ def build_jobs_html(data, page_type='jobs'):
     is_intern = (page_type == 'intern')
     page_title = '实习与志愿服务' if is_intern else '文博招聘'
     page_url = 'intern.html' if is_intern else 'jobs.html'
+    opportunity_tabs = ' '.join(
+        f'<a href="{path}"' + (' aria-current="page"' if path == page_url else '') + f'>{label}</a>'
+        for path, label in (('jobs.html', '正式招聘'), ('intern.html', '实习与志愿服务'))
+    )
 
     # Build sections
     sections_html = ''
@@ -2450,28 +2453,28 @@ def build_jobs_html(data, page_type='jobs'):
             items_html += f'''
         <div id="{stable_id}" class="job-item{row_class}" data-evidence-state="{evidence['state']}" data-checked-at="{evidence.get('checkedAt', '')}" data-review-after="{evidence.get('reviewAfter', '')}" data-deadline-at="{deadline_attr}" data-opens-at="{item.get('opens_at') or ''}" data-static-status="{static_status}">
           <div class="job-header">
+            <h3 class="job-title">{item['institution']} — {item['position']}</h3>
             <span class="job-number">#{item['number']}</span>
-            <span class="job-title">{item['institution']} — {item['position']}</span>
             {status_badge.replace('status-badge ', 'status-badge job-status ', 1)}
             {urgent_badge}
           </div>
           <div class="job-meta">
-            <span>🎓 {item['education'] or '见公告'}</span>
-            <span>📍 {item['location'] or '见公告'}</span>
-            <span class="job-deadline">📅 {item['deadline'] or '见公告'}</span>
-            {('<span>💰 ' + item['note'] + '</span>') if item.get('note') else ''}
+            <span>学历 {item['education'] or '见公告'}</span>
+            <span>地点 {item['location'] or '见公告'}</span>
+            <span class="job-deadline">报名 {item['deadline'] or '见公告'}</span>
+            {('<span>' + item['note'] + '</span>') if item.get('note') else ''}
           </div>
           {evidence_markup}
           <div class="job-details">{extra}</div>
           <div class="job-link">
-            {'<a href="' + item['link_url'] + '" target="_blank" rel="noopener">🔗 ' + item['link_text'] + '</a>' + link_badge if item['link_url'] else '<span style="color:var(--muted);font-size:.85em">📧 ' + (item.get("link_text") or "见公告") + '</span>'}
+            {'<a href="' + item['link_url'] + '" target="_blank" rel="noopener">' + item['link_text'] + '</a>' + link_badge if item['link_url'] else '<span class="source-note">' + (item.get("link_text") or "见公告") + '</span>'}
             {more_links}
           </div>
         </div>'''
 
         sections_html += f'''
     <div class="job-section">
-      <h2 class="section">{sec['icon']} {sec['category']} <span class="count-badge">{len(sec['items'])} 岗</span></h2>
+      <h2 class="section">{sec['category']} <span class="count-badge">{len(sec['items'])} 岗</span></h2>
       {items_html}
     </div>'''
 
@@ -2575,7 +2578,7 @@ def build_jobs_html(data, page_type='jobs'):
 <header>
   <h1>{page_title}</h1>
   <p class="meta">{data['update_date']} 更新 ｜ 共 {total} 条{'实习与服务机会' if is_intern else '招聘记录'} ｜ 报名期内 <span id="job-open-count">{active_count}</span> ｜ 已截止 <span id="job-closed-count">{closed_count}</span></p>
-  <nav class="opportunity-tabs" aria-label="机会类型"><a href="jobs.html">正式招聘</a><a href="intern.html">实习与志愿服务</a></nav>
+  <nav class="opportunity-tabs" aria-label="机会类型">{opportunity_tabs}</nav>
 </header>
 
 {sections_html}
@@ -2979,202 +2982,75 @@ def build_digest_html(data, daily_reports=None):
 
 # ───────────────── 首页构建 ─────────────────
 
-# ───────────────── 精简首页与独立档案页 ─────────────────
-
-def _report_items_in_order(report):
-    """Return daily items in the order used by the report's Markdown/TOC."""
-    items = report.get('toc_items') or []
-    if items:
-        return items
-    fallback = []
-    for section in ('domestic', 'international'):
-        fallback.extend(report.get(section) or [])
-    return fallback
-
-
-def _homepage_compact_date_markup(date_range):
-    """Keep full report dates on desktop and use a compact, readable mobile form."""
-    text = str(date_range or '')
-    match = re.fullmatch(
-        r'(\d{4})-(\d{2})-(\d{2})\s+—\s+(\d{4})-(\d{2})-(\d{2})',
-        text,
+def _homepage_story(item, report_href):
+    href = escape(f"{report_href}#{item['id']}", quote=True)
+    title = escape(_daily_display_title(item))
+    tags = item.get('tags') or []
+    topic = tags[0] if tags else (
+        '国际与区域' if item.get('section') == 'international' else '国内要闻'
     )
-    if not match:
-        return escape(text)
-    short_text = f'{match.group(2)}.{match.group(3)} — {match.group(5)}.{match.group(6)}'
-    return (
-        f'<span class="compact-date-full">{escape(text)}</span>'
-        f'<span class="compact-date-short">{escape(short_text)}</span>'
-    )
+    body = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', item.get('body') or '')
+    body = ' '.join(re.sub(r'[*_`]', '', body).split())
+    if len(body) > 88:
+        body = body[:88].rstrip('，、；：') + '…'
+    summary = f'<p class="home-story__summary">{escape(body)}</p>' if body else ''
 
-
-def _homepage_compact_update_markup(update_date, description):
-    """Use a shorter mobile update label without removing its date meaning."""
-    full_text = f'{update_date} · {description}'
-    match = re.search(r'(\d{4})-(\d{2})-(\d{2})', str(update_date or ''))
-    if not match:
-        return escape(full_text)
-    short_text = f'{match.group(2)}-{match.group(3)} 更新 · {description}'
-    return (
-        '<span class="compact-meta-full">'
-        f'{escape(full_text)}'
-        '</span>'
-        '<span class="compact-meta-short">'
-        f'{escape(short_text)}'
-        '</span>'
-    )
-
-
-def _homepage_compact_card(report, href, kicker, description):
-    """Build a small homepage card without copying report body text."""
-    date_range = str(report.get('date_range') or report.get('date') or '')
-    item_count = len(report.get('items') or [])
-    count_text = f'{item_count} 条要闻' if item_count else '编辑观察'
-    return f'''
-<a class="compact-card" href="{escape(href, quote=True)}">
-  <span class="compact-kicker">{escape(kicker)}</span>
-  <strong>{_homepage_compact_date_markup(date_range)}</strong>
-  <span class="compact-meta">{escape(count_text)} · {escape(description)}</span>
-</a>'''
+    sources = dict.fromkeys(source['name'] for source in item.get('sources', ()) if source.get('name'))
+    source_text = ' · '.join(sources)
+    source = f'<span class="home-story__source">来源 {escape(source_text)}</span>' if source_text else ''
+    return f'''<article class="home-story">
+  <h3><a href="{href}">{title}</a></h3>
+  {summary}
+  <p class="home-story__meta"><span class="home-story__topic">{escape(topic)}</span>{source}</p>
+</article>'''
 
 
 def build_homepage(daily_reports, weekly_reports=None, monthly_reports=None, recruitment_data=None, intern_data=None):
-    """Build the concise homepage; historical report lists live on archive.html."""
+    """Build the text-led homepage, with the newest issue first."""
     daily_reports = sorted(daily_reports or [], key=lambda r: r['date'], reverse=True)
-    weekly_reports = sorted(weekly_reports or [], key=lambda r: r['ref_date'], reverse=True)
-    monthly_reports = sorted(monthly_reports or [], key=lambda r: r['ref_date'], reverse=True)
-
-    latest_daily = daily_reports[0] if daily_reports else None
-    latest_date = str(latest_daily.get('date') or '') if latest_daily else ''
-    latest_href = f'reports/{latest_date}.html' if latest_daily else 'archive.html'
-    latest_domestic = latest_daily.get('domestic_count', 0) if latest_daily else 0
-    latest_regional = latest_daily.get('international_count', 0) if latest_daily else 0
-    latest_total = latest_domestic + latest_regional
-    hero_items = _report_items_in_order(latest_daily) if latest_daily else []
-    hero_links = []
-    for index, item in enumerate(hero_items):
-        item_id = escape(str(item.get('id', '')), quote=True)
-        item_title = escape(_daily_display_title(item))
-        href = f'reports/{escape(latest_date, quote=True)}.html#{item_id}'
-        # Excerpts come from the published report, never generated marketing copy.
-        plain_body = re.sub(r'[*_`]', '', str(item.get('body') or ''))
-        limit = 110 if index == 0 else 80
-        excerpt = escape(plain_body[:limit]) + ('…' if len(plain_body) > limit else '')
-        sources = ' / '.join(dict.fromkeys(str(source.get('name', '')) for source in item.get('sources', [])))
-        topic = ' · '.join(item.get('tags', [])[:2]) or '文博动向'
-        hero_links.append(f'''<article class="edition-story{' edition-lead' if index == 0 else ''}">
-  <div class="edition-label"><span>{escape(topic)}</span><span>{index + 1:02d}</span></div>
-  <h3><a href="{href}">{item_title}</a></h3>
-  <p class="edition-excerpt">{excerpt}</p>
-  <div class="edition-footer"><span class="edition-source">{escape(sources)}</span>
-  <a class="edition-read" href="{href}" aria-label="阅读与点评：{item_title}">阅读全文 <span aria-hidden="true">↗</span></a></div>
-</article>''')
-    hero_list = ''.join(hero_links) or '<p class="muted">暂无已发布日报</p>'
-
-    has_jobs = bool(recruitment_data and recruitment_data.get('sections'))
-    has_intern = bool(intern_data and intern_data.get('sections'))
-    total_jobs = sum(item.get('status') == 'open' for section in recruitment_data['sections'] for item in section['items']) if has_jobs else 0
-    total_intern = sum(item.get('status') == 'open' for section in intern_data['sections'] for item in section['items']) if has_intern else 0
-    jobs_update = str((recruitment_data or {}).get('update_date') or '暂无更新')
-    intern_update = str((intern_data or {}).get('update_date') or '暂无更新')
-
-    compact_cards = []
-    if weekly_reports:
-        report = weekly_reports[0]
-        compact_cards.append(_homepage_compact_card(
-            report, f"reports/weekly-{report['ref_date']}.html", '📰 最新周报', '本周重点与变化'))
+    latest = daily_reports[0] if daily_reports else None
+    if latest:
+        report_date = escape(latest['date'], quote=True)
+        display_date = report_date.replace('-', '.')
+        weekday = escape(latest.get('weekday') or '')
+        report_href = f'reports/{latest["date"]}.html'
+        items = (latest.get('ordered_items') or
+                 (latest.get('domestic', []) + latest.get('international', [])) or
+                 latest.get('toc_items', []))
+        weekday_markup = f'<span>{weekday}</span>' if weekday else ''
+        issue_meta = (
+            f'<p class="home-issue__meta"><time datetime="{report_date}">{display_date}</time>'
+            f'{weekday_markup}<span class="home-issue__count">{len(items)} 条</span></p>'
+        )
+        issue_link = f'<a class="home-issue__link" href="{escape(report_href, quote=True)}">阅读整期<span aria-hidden="true">→</span></a>'
+        stories = '\n'.join(_homepage_story(item, report_href) for item in items)
     else:
-        compact_cards.append('''
-<div class="compact-card unavailable">
-  <span class="compact-kicker">📰 最新周报</span>
-  <strong>暂未发布</strong>
-  <span class="compact-meta">周报每周更新</span>
-</div>''')
-    if monthly_reports:
-        report = monthly_reports[0]
-        compact_cards.append(_homepage_compact_card(
-            report, f"reports/monthly-{report['ref_date']}.html", '📊 最新月报', '月度趋势与观察'))
-    else:
-        compact_cards.append('''
-<div class="compact-card unavailable">
-  <span class="compact-kicker">📊 最新月报</span>
-  <strong>暂未发布</strong>
-  <span class="compact-meta">月报每月更新</span>
-</div>''')
-    compact_cards.append(f'''
-<a class="compact-card" href="intern.html?status=open">
-  <span class="compact-kicker">🌱 实习机会</span>
-  <strong>{total_intern} 条报名期内</strong>
-  <span class="compact-meta">{_homepage_compact_update_markup(intern_update, '文博实习')}</span>
-</a>''')
-    compact_cards.append(f'''
-<a class="compact-card" href="jobs.html?status=open">
-  <span class="compact-kicker">💼 招聘信息</span>
-  <strong>{total_jobs} 条报名期内</strong>
-  <span class="compact-meta">{_homepage_compact_update_markup(jobs_update, '文博招聘')}</span>
-</a>''')
+        issue_meta = issue_link = stories = ''
+    issue_content = (
+        f'<div class="home-stories">{stories}</div>' if stories
+        else '<p class="home-issue__empty">暂无已发布新闻。</p>'
+    )
 
-    index_css = """<style>
-  :root { --bg:#f5f0eb; --card:#fff; --text:#2c2416; --muted:#8b7355; --accent:#8b4513; --tag-bg:#f0e6d3; --border:#e0d5c1; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#1a1815; --card:#252320; --text:#e8e0d0; --muted:#9b8b7a; --accent:#d4a76a; --tag-bg:#2a2520; --border:#3a3530; } }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  html { scroll-behavior:smooth; }
-  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; padding:16px; max-width:720px; margin:0 auto; }
-  header { text-align:center; padding:32px 0 20px; border-bottom:2px solid var(--accent); margin-bottom:24px; }
-  header h1 { font-size:1.6em; letter-spacing:.05em; }
-  header p.sub { color:var(--muted); font-size:.9em; margin-top:4px; }
-  .quick-nav { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:-4px 0 18px; }
-  .quick-nav a { display:inline-block; padding:5px 11px; border:1px solid var(--border); border-radius:999px; background:var(--card); color:var(--text); text-decoration:none; font-size:.8em; transition:border-color .15s,color .15s,background .15s; }
-  .quick-nav a:hover { border-color:var(--accent); color:var(--accent); background:var(--tag-bg); }
-  .quick-nav a.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
-  .search-wrap { display:flex; gap:8px; margin-bottom:24px; }
-  .search-wrap input { flex:1; min-width:0; padding:12px 16px; font-size:.95em; border:1px solid var(--border); border-radius:24px; background:var(--card); color:var(--text); outline:none; -webkit-appearance:none; }
-  .search-wrap input:focus { border-color:var(--accent); }
-  .search-wrap input::placeholder { color:var(--muted); opacity:.7; }
-  .search-submit { flex:0 0 auto; min-width:68px; padding:0 16px; border:1px solid var(--accent); border-radius:24px; background:var(--accent); color:#fff; font:inherit; font-size:.88em; cursor:pointer; }
-  .section-header { font-size:1.05em; color:var(--accent); margin:28px 0 12px; padding-bottom:8px; border-bottom:2px solid var(--border); display:flex; align-items:center; gap:8px; }
-  .hero { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
-  .hero-heading { display:flex; justify-content:space-between; gap:12px; align-items:baseline; flex-wrap:wrap; }
-  .hero-title { color:var(--accent); font-size:1.25em; }
-  .badge { display:inline-block; background:var(--accent); color:#fff; font-size:.72em; padding:2px 8px; border-radius:10px; }
-  .hero-list { margin:12px 0 10px 1.2em; }
-  .hero-list li { padding:3px 0; }
-  .hero-list a { color:var(--text); text-decoration:none; }
-  .hero-list a:hover { color:var(--accent); }
-  .hero-meta, .hero-more, .muted { color:var(--muted); font-size:.86em; }
-  .hero-more { display:block; margin-top:2px; }
-  .hero-link { display:inline-block; margin-top:10px; color:var(--accent); font-weight:600; text-decoration:none; }
-  .compact-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
-  .compact-card { min-width:0; display:flex; flex-direction:column; gap:3px; padding:16px; border:1px solid var(--border); border-radius:10px; background:var(--card); color:var(--text); text-decoration:none; box-shadow:0 1px 3px rgba(0,0,0,.04); transition:border-color .15s,transform .15s; }
-  .compact-card:hover { border-color:var(--accent); transform:translateY(-1px); }
-  .compact-card.unavailable { color:var(--muted); }
-  .compact-kicker { color:var(--accent); font-size:.82em; }
-  .compact-card strong { font-size:1.05em; font-weight:650; }
-  .compact-meta { color:var(--muted); font-size:.8em; overflow-wrap:anywhere; }
-  .compact-date-full, .compact-date-short { white-space:nowrap; }
-  .compact-date-short, .compact-meta-short { display:none; }
-  .archive-summary { margin-top:28px; padding:16px 18px; border:1px solid var(--border); border-radius:10px; background:var(--card); }
-  .archive-summary h2 { color:var(--accent); font-size:1.05em; margin-bottom:5px; }
-  .archive-stats { color:var(--muted); font-size:.86em; }
-  .archive-link { display:inline-block; margin-top:7px; color:var(--accent); font-weight:600; text-decoration:none; }
-  footer { text-align:center; padding:32px 0 20px; color:var(--muted); font-size:.8em; border-top:1px solid var(--border); margin-top:24px; }
-  footer a { color:var(--accent); }
-  a:focus-visible, button:focus-visible, input:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
-  @media (max-width:520px) {
-    body { padding:12px; }
-    header { padding-top:24px; }
-    header h1 { font-size:1.4em; }
-    .quick-nav { justify-content:flex-start; }
-    .compact-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
-    .compact-card { gap:2px; padding:11px 12px; border-radius:9px; min-height:92px; line-height:1.38; }
-    .compact-kicker { font-size:.74em; line-height:1.35; }
-    .compact-card strong { font-size:.9em; line-height:1.35; }
-    .compact-meta { font-size:.72em; line-height:1.38; }
-    .compact-date-full, .compact-meta-full { display:none; }
-    .compact-date-short, .compact-meta-short { display:inline; }
-    .hero { padding:16px; }
-  }
-</style>"""
+    resources = []
+    for reports, kind, label in ((weekly_reports, 'weekly', '周报'), (monthly_reports, 'monthly', '月报')):
+        if reports:
+            digest = max(reports, key=lambda r: r['ref_date'])
+            resources.append((
+                f'reports/{kind}-{digest["ref_date"]}.html',
+                label,
+                digest.get('date_range') or digest['ref_date'],
+            ))
+    for data, path, label in ((recruitment_data, 'jobs.html', '招聘'), (intern_data, 'intern.html', '实习')):
+        open_count = sum(
+            item.get('status') == 'open'
+            for section in (data or {}).get('sections', ())
+            for item in section['items']
+        )
+        resources.append((path + '?status=open', label, f'{open_count} 条报名期内'))
+    resource_links = '\n'.join(
+        f'<a href="{escape(path, quote=True)}"><strong>{escape(label)}</strong><span>{escape(detail)}</span></a>'
+        for path, label, detail in resources
+    )
 
     return f'''<!DOCTYPE html>
 <html lang="zh-CN">
@@ -3211,46 +3087,34 @@ def build_homepage(daily_reports, weekly_reports=None, monthly_reports=None, rec
   }}
 }}
 </script>
-{index_css}
 </head>
-<body>
-<header class="news-masthead">
-  <div><p class="masthead-kicker">博物馆 / 考古 / 文化遗产</p><h1>文博日报</h1></div>
-  <a class="masthead-archive" href="archive.html">往期日报 ↗</a>
-</header>
-<main>
-<nav class="quick-nav" aria-label="主要栏目">
-  <a class="primary" href="{escape(latest_href, quote=True)}">今日精选</a>
-  <a href="archive.html">日报档案</a>
-  <a href="command-center/">🛰️ 数字驾驶舱</a>
-  <a href="intern.html">实习</a>
-  <a href="jobs.html">招聘</a>
-</nav>
-<form class="search-wrap" action="search.html" method="get" role="search">
-  <input type="search" name="q" placeholder="搜索新闻、机构与地点" autocomplete="off" aria-label="搜索新闻" required>
-  <button class="search-submit" type="submit">搜索</button>
-</form>
-<section class="hero" aria-labelledby="today-heading">
-  <div class="hero-heading">
-    <h2 id="today-heading" class="hero-title">今日精选 · {escape(latest_date or '—')}</h2>
-    <span class="badge">最新</span>
-  </div>
-  <div class="hero-meta">共 {latest_total} 条 · 国内 {latest_domestic} · 区域/国际 {latest_regional}</div>
-  <div class="edition-grid">{hero_list}</div>
-  <a class="hero-link" href="{escape(latest_href, quote=True)}">连续阅读本期日报 →</a>
-</section>
-<section aria-labelledby="recent-heading">
-  <div class="section-header" id="recent-heading">专题与机会</div>
-  <div class="compact-grid">{''.join(compact_cards)}</div>
-</section>
-<section class="archive-summary" aria-labelledby="archive-heading">
-  <h2 id="archive-heading">历史档案</h2>
-  <div class="archive-stats">日报 {len(daily_reports)} 天 · 周报 {len(weekly_reports)} 期 · 月报 {len(monthly_reports)} 期</div>
-  <a class="archive-link" href="archive.html">浏览全部档案 →</a>
-</section>
+<body class="product-page home-page">
+<main class="home-main">
+  <section class="home-issue" aria-labelledby="today-heading">
+    <div class="home-issue__header">
+      <div class="home-issue__identity">
+        <h2 id="today-heading">本期新闻</h2>
+        {issue_meta}
+      </div>
+      {issue_link}
+    </div>
+    {issue_content}
+  </section>
+  <!-- homepage:recent-news -->
+  <section class="home-resources" aria-labelledby="resources-heading">
+    <h2 id="resources-heading">专题与机会</h2>
+    <div class="home-resource-links">{resource_links}</div>
+  </section>
 </main>
-<footer>
-  <p>由 <a href="https://github.com/Zhangheng0610-nb/wenbo-daily" target="_blank">每日文博资讯</a> 自动生成 ｜ <a href="command-center/">数字驾驶舱</a> ｜ 每日早 7:13（北京时间）更新 ｜ <a href="sources.html">信源与方法</a> ｜ <a href="about.html">关于本站</a></p>
+<footer class="home-footer">
+  <div class="home-footer__inner">
+    <!-- homepage:freshness -->
+    <nav aria-label="关于文博日报">
+      <a href="sources.html">信源与方法</a>
+      <a href="about.html">关于本站</a>
+      <a href="feed.xml">RSS 订阅</a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>'''
@@ -3268,18 +3132,18 @@ def build_archive(daily_reports, weekly_reports=None, monthly_reports=None):
         badge = ' <span class="badge">最新</span>' if latest else ''
         return f'''
 <a class="archive-card" data-issue-date="{escape(report_date, quote=True)}" href="reports/{escape(report_date, quote=True)}.html">
-  <strong>📅 {escape(report_date)}</strong>{badge}
+  <strong>{escape(report_date)}</strong>{badge}
   <span class="archive-muted">{escape(str(report.get('weekday', '')))} · 共 {total} 条 · 国内 {report.get('domestic_count', 0)} · 区域/国际 {report.get('international_count', 0)}</span>
 </a>'''
 
-    def periodic_card(report, kind, icon):
+    def periodic_card(report, kind):
         ref_date = str(report.get('ref_date', ''))
         date_range = str(report.get('date_range') or ref_date)
         item_count = len(report.get('items') or [])
         count_text = f'共 {item_count} 条要闻' if item_count else '综合编辑观察'
         return f'''
 <a class="archive-card" data-issue-date="{escape(ref_date, quote=True)}" href="reports/{kind}-{escape(ref_date, quote=True)}.html">
-  <strong>{icon} {escape(date_range)}</strong>
+  <strong>{escape(date_range)}</strong>
   <span class="archive-muted">{escape(count_text)}</span>
 </a>'''
 
@@ -3300,8 +3164,8 @@ def build_archive(daily_reports, weekly_reports=None, monthly_reports=None):
     months = sorted({str(r['date'])[:7] for r in daily_reports} | {str(r['ref_date'])[:7] for r in weekly_reports + monthly_reports}, reverse=True)
     month_options = ''.join(f'<option value="{escape(month, quote=True)}">{escape(month)}</option>' for month in months)
     daily_cards = [daily_card(report, i == 0) for i, report in enumerate(daily_reports)]
-    weekly_cards = [periodic_card(report, 'weekly', '📰') for report in weekly_reports]
-    monthly_cards = [periodic_card(report, 'monthly', '📊') for report in monthly_reports]
+    weekly_cards = [periodic_card(report, 'weekly') for report in weekly_reports]
+    monthly_cards = [periodic_card(report, 'monthly') for report in monthly_reports]
     archive_css = """<style>
   :root { --bg:#f5f0eb; --card:#fff; --text:#2c2416; --muted:#8b7355; --accent:#8b4513; --tag-bg:#f0e6d3; --border:#e0d5c1; }
   @media (prefers-color-scheme: dark) { :root { --bg:#1a1815; --card:#252320; --text:#e8e0d0; --muted:#9b8b7a; --accent:#d4a76a; --tag-bg:#2a2520; --border:#3a3530; } }
@@ -3339,11 +3203,11 @@ def build_archive(daily_reports, weekly_reports=None, monthly_reports=None):
 {archive_css}
 </head>
 <body>
+<main>
 <header>
   <h1>往期日报与专题</h1>
   <p>浏览全部日报、周报和月报历史记录</p>
 </header>
-<main>
   <a class="back" href="index.html">← 返回首页</a>
   <div class="archive-controls"><label for="archive-month">期号月份</label><select id="archive-month"><option value="">全部月份</option>{month_options}</select><a href="search.html">按关键词查新闻 ↗</a><p id="archive-result" role="status" aria-live="polite"></p></div>
   {archive_group('日报', daily_cards, 7, '暂无日报记录')}

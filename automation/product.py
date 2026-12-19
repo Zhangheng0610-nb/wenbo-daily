@@ -9,6 +9,11 @@ import xml.etree.ElementTree as ET
 
 ORIGIN = 'https://zhangheng666.top'
 NAV = [('index.html', '资讯'), ('command-center/', '行业观察'), ('jobs.html', '机会'), ('archive.html', '档案'), ('search.html', '搜索'), ('reading.html', '收藏')]
+CATALOGUE_PAGES = {
+    'jobs.html': ('opportunities-page', 'opportunities.css'),
+    'intern.html': ('opportunities-page', 'opportunities.css'),
+    'archive.html': ('archive-page', 'archive.css'),
+}
 
 
 def job_id(item):
@@ -33,8 +38,43 @@ def safe_url(value):
     return ''
 
 
+def catalogue_header(prefix, path, active):
+    links = ''.join(
+        f'<a href="{prefix}{url}"'
+        + (f' aria-current="{"page" if path == url else "location"}"' if url == active else '')
+        + f'>{label}</a>'
+        for url, label in NAV if url != 'search.html'
+    )
+    name_tag = 'h1' if path == 'index.html' else 'span'
+    return f'''<header class="site-header" data-product-shell>
+  <div class="site-header__inner">
+    <a class="skip-link" href="#product-main">跳到正文</a>
+    <a class="site-brand" href="{prefix}index.html">
+      <{name_tag} class="site-brand__name">文博日报</{name_tag}>
+      <span class="site-brand__subtitle">博物馆 · 考古 · 文化遗产</span>
+    </a>
+    <nav class="site-nav" aria-label="主要栏目">{links}</nav>
+    <a class="site-header__search" href="{prefix}search.html"><span aria-hidden="true"></span>搜索</a>
+    <details class="site-menu">
+      <summary>栏目</summary>
+      <nav aria-label="移动端栏目">{links}</nav>
+    </details>
+  </div>
+</header>'''
+
+
 def decorate(html, path):
-    asset_version = hashlib.sha256((Path(__file__).resolve().parents[1] / 'assets/product.css').read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:12]
+    assets = Path(__file__).resolve().parents[1] / 'assets'
+
+    def css_version(name):
+        return hashlib.sha256((assets / name).read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:12]
+
+    asset_version = css_version('product.css')
+    catalogue = CATALOGUE_PAGES.get(path)
+    if path.startswith('reports/'):
+        catalogue = ('report-page', 'report.css')
+    elif path == 'index.html' and '<main class="home-main"' in html:
+        catalogue = ('home-page', 'home.css')
     prefix = '../' * (len(Path(path).parts) - 1)
     active = 'archive.html' if path.startswith('reports/') else path
     if path == 'intern.html':
@@ -43,11 +83,27 @@ def decorate(html, path):
         active = 'command-center/'
     if path == 'command-center/index.html':
         active = 'command-center/'
-    links = ''.join(f'<a href="{prefix}{url}"' + (' aria-current="page"' if active == url else '') + f'>{label}</a>' for url, label in NAV)
-    nav = f'<div class="product-bar" data-product-shell><a class="skip-link" href="#product-main">跳到正文</a><a class="product-brand" href="{prefix}index.html">文博<span>DAILY</span></a><nav aria-label="全站导航">{links}</nav></div>'
+
+    if catalogue:
+        page_class, page_css = catalogue
+        html = _catalogue_body(html, page_class)
+        style_links = []
+        for name in ('catalogue.css', page_css):
+            href = f'{prefix}assets/{name}'
+            html = re.sub(r'<link rel="stylesheet" href="' + re.escape(href) + r'(?:\?v=[0-9a-f]+)?">', '', html)
+            style_links.append(f'<link rel="stylesheet" href="{href}?v={css_version(name)}">')
+        nav = catalogue_header(prefix, path, active)
+    else:
+        links = ''.join(f'<a href="{prefix}{url}"' + (' aria-current="page"' if active == url else '') + f'>{label}</a>' for url, label in NAV)
+        nav = f'<div class="product-bar" data-product-shell><a class="skip-link" href="#product-main">跳到正文</a><a class="product-brand" href="{prefix}index.html">文博<span>DAILY</span></a><nav aria-label="全站导航">{links}</nav></div>'
+
     if 'data-product-shell' in html:
         html = re.sub(r'(href="(?:\.\./)*assets/product\.css)(?:\?v=[0-9a-f]+)?(")',
                       lambda match: match[1] + '?v=' + asset_version + match[2], html)
+        if catalogue:
+            html = re.sub(r'<(header|div)\b[^>]*\bdata-product-shell[^>]*>.*?</\1>',
+                          lambda _: nav, html, count=1, flags=re.S)
+            return html.replace('</head>', ''.join(style_links) + '</head>', 1)
         return re.sub(r'<nav aria-label="全站导航">.*?</nav>',
                       lambda match: '<nav aria-label="全站导航">' + links + '</nav>', html, count=1, flags=re.S)
     head = f'<link rel="stylesheet" href="{prefix}assets/product.css?v={asset_version}"><script src="{prefix}assets/product.js" defer></script><script src="{prefix}assets/reader.js" defer></script><link rel="alternate" type="application/rss+xml" title="每日文博资讯" href="{prefix}feed.xml">'
@@ -57,7 +113,7 @@ def decorate(html, path):
     if 'name="description"' not in html:
         title = re.search(r'<title>(.*?)</title>', html, re.S)
         head += '<meta name="description" content="' + escape(re.sub('<[^>]+>', '', title[1]) if title else '文博资讯与行业机会', quote=True) + '">'
-    html = html.replace('</head>', head + '\n</head>', 1)
+    html = html.replace('</head>', head + '\n' + (''.join(style_links) if catalogue else '') + '</head>', 1)
     html = re.sub(r'<body([^>]*)>', lambda m: '<body' + m[1] + '>' + nav, html, count=1)
     # An existing main retains its layout and receives the skip target.
     if '<main' in html:
@@ -67,6 +123,24 @@ def decorate(html, path):
         html = html.replace('<footer>', '</main><footer>', 1) if '<footer>' in html else html.replace('</body>', '</main></body>')
     html = html.replace('<body>', '<body class="product-page">', 1)
     return html
+
+
+def _catalogue_body(html, page_class):
+    def add_classes(body):
+        attributes = body[1]
+        match = re.search(r'\bclass=(["\'])(.*?)\1', attributes)
+        classes = match[2].split() if match else []
+        for name in ('product-page', 'catalogue-page', page_class):
+            if name not in classes:
+                classes.append(name)
+        class_attr = 'class="' + ' '.join(classes) + '"'
+        if match:
+            attributes = attributes[:match.start()] + class_attr + attributes[match.end():]
+        else:
+            attributes += ' ' + class_attr
+        return '<body' + attributes + '>'
+
+    return re.sub(r'<body\b([^>]*)>', add_classes, html, count=1)
 
 
 def finish_site(root, reports):
@@ -90,9 +164,14 @@ def finish_site(root, reports):
         relative = page.relative_to(root).as_posix()
         html = page.read_text(encoding='utf-8')
         if relative == 'index.html':
-            evidence = f'<aside class="freshness" data-report-date="{latest}"><strong>最近发布：{latest}</strong><span data-freshness-message>固定信源 {latest} 巡检 {complete}/6' + ('' if live else ' · 当日检查未记录') + f'</span><a href="data-health.html">查看采集与更新记录</a><a href="feed.xml">RSS 订阅</a></aside>'
-            html = html.replace('<section class="hero"', evidence + '<section class="hero"', 1)
-            html = html.replace('今日精选 ·', '最新精选 ·').replace('阅读今日日报', '阅读最新日报')
+            evidence = (
+                f'<aside class="freshness" data-report-date="{latest}">'
+                f'<strong>最近发布：{latest}</strong>'
+                f'<span data-freshness-message>固定信源 {latest} 巡检 {complete}/6'
+                + ('' if live else ' · 当日检查未记录')
+                + '</span><a href="data-health.html">查看采集与更新记录</a></aside>'
+            ) if latest else ''
+            html = html.replace('<!-- homepage:freshness -->', evidence, 1)
         page.write_text(decorate(html, relative), encoding='utf-8')
     rss = ET.Element('rss', version='2.0')
     channel = ET.SubElement(rss, 'channel')
