@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T12:53:26.704756+08:00",
+  "generatedAt": "2026-12-20T08:51:58.039573+08:00",
   "items": [
     {
       "id": "job-d117cc62b6f253",
@@ -109,6 +109,33 @@
         "label": "报名窗口与入口已核对"
       },
       "url": "jobs.html?status=all#job-c6a48da6298c64"
+    },
+    {
+      "id": "job-f7cff97724bfbe",
+      "kind": "jobs",
+      "institution": "石寨山考古遗址公园",
+      "position": "讲解员 2名",
+      "deadline": "计划至2026-12-31（额满即止，公告未注明线上截止时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-f7cff97724bfbe",
+        "signature": "adac905a981177fad64452cccac228b41d90e3c76abe2aadb5a8c30c92a1eb11",
+        "checkedAt": "2026-12-20T08:19:10+08:00",
+        "reviewAfter": "2026-12-23T08:19:10+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/27/3648/470269983222784",
+        "method": "recruitment_detail_and_application_form",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "粉笔岗位详情列明计划12月31日停止报名、额满即止、现场投递点与电子邮箱。已读取同页附带的石寨山讲解员报名表。当前剩余名额须向招聘方核对。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-f7cff97724bfbe"
     },
     {
       "id": "job-3a92dfda7b887f",
@@ -1612,8 +1639,8 @@
     "job-d3f8f544020b5b"
   ],
   "counts": {
-    "total": 82,
-    "recentEvidence": 11,
+    "total": 83,
+    "recentEvidence": 12,
     "reviewNeeded": 39
   }
 }

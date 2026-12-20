@@ -100,7 +100,113 @@
       "scanStatus": "partial"
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "recordId": "operational-20261219-ncha-0023-22206489html",
+      "date": "2026-12-19",
+      "title": "技艺、态度、传承 永志于心——记2025年度“全国文物大工匠”、山东省文物考古研...",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/19/art_722_206489.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "山东",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "考古"
+      ],
+      "tags": [
+        "考古",
+        "山东"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-20T07:17:03+08:00",
+      "observationDate": "2026-12-20"
+    },
+    {
+      "recordId": "operational-20261219-xinhua-wenbo-0025-376fee6chtml",
+      "date": "2026-12-19",
+      "title": "上海博物馆举办迄今规模最大八大山人艺术展",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/20261219/33bcb0c33149444f8a4c09e00376fee6/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "上海",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "展览",
+        "博物馆",
+        "政策行业"
+      ],
+      "tags": [
+        "展览",
+        "博物馆",
+        "政策行业",
+        "上海"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "duplicateProvenance": {
+        "rule": "same_source_same_day_normalized_title",
+        "canonicalUrl": "https://www.news.cn/20261219/33bcb0c33149444f8a4c09e00376fee6/c.html",
+        "duplicateUrls": [
+          "https://www.xinhuanet.com/20261219/33bcb0c33149444f8a4c09e00376fee6/c.html"
+        ]
+      },
+      "observedAt": "2026-12-20T07:17:03+08:00",
+      "observationDate": "2026-12-20"
+    },
+    {
+      "recordId": "operational-20261219-xinhua-wenbo-0024-0f7bd4achtml",
+      "date": "2026-12-19",
+      "title": "光明乳业携手上海博物馆全国首发八大山人联名产品",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "http://jjckb.xinhuanet.com/20261219/4492da001d2c4ee88f2a2bf7e0f7bd4a/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "上海",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "博物馆",
+        "国际交流",
+        "政策行业"
+      ],
+      "tags": [
+        "博物馆",
+        "国际交流",
+        "政策行业",
+        "上海"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-20T07:17:03+08:00",
+      "observationDate": "2026-12-20"
+    }
+  ],
   "runType": "live",
   "scanAudit": {
     "scanner": "automation/backfill_monitoring.py",

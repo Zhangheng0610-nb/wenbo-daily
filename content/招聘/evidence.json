@@ -488,6 +488,20 @@
         "application"
       ],
       "note": "机构官网列有投递方式，但未宣布本轮截止或各岗位实时空缺，不能按报名期内展示。"
+    },
+    {
+      "jobId": "job-f7cff97724bfbe",
+      "signature": "adac905a981177fad64452cccac228b41d90e3c76abe2aadb5a8c30c92a1eb11",
+      "checkedAt": "2026-12-20T08:19:10+08:00",
+      "reviewAfter": "2026-12-23T08:19:10+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/27/3648/470269983222784",
+      "method": "recruitment_detail_and_application_form",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "粉笔岗位详情列明计划12月31日停止报名、额满即止、现场投递点与电子邮箱。已读取同页附带的石寨山讲解员报名表。当前剩余名额须向招聘方核对。"
     }
   ]
 }

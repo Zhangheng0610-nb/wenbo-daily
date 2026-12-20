@@ -1,0 +1,862 @@
+{
+  "layout": "periodic-v2",
+  "type": "weekly",
+  "title": "文博行业周报",
+  "label": "周报",
+  "periodKey": "2026-12-20",
+  "periodStart": "2026-12-14",
+  "periodEnd": "2026-12-20",
+  "date_range": "2026-12-14 — 2026-12-20",
+  "ref_date": "2026-12-20",
+  "preview": false,
+  "coverageMode": "partial",
+  "overview": "12月14日至20日，本站有两天日报、13条事件。长城专项督察与国图牵头的古籍修复项目，分别涉及沿线遗产管护与馆藏抢救。两天的报道只能用来回看这些具体举措。",
+  "oneLiner": "12月14日至20日，本站有两天日报、13条事件。长城专项督察与国图牵头的古籍修复项目，分别涉及沿线遗产管护与馆藏抢救。两天的报道只能用来回看这些具体举措。",
+  "metrics": {
+    "publishedEvents": 13,
+    "coveredDays": 2,
+    "expectedDays": 7,
+    "coverageComplete": false,
+    "domestic": 9,
+    "regional": 0,
+    "international": 4,
+    "digital": 0
+  },
+  "topicDistribution": [
+    {
+      "topic": "政策与治理",
+      "label": "政策、制度与行业治理",
+      "count": 1
+    },
+    {
+      "topic": "考古与文物保护",
+      "label": "考古、保护与研究",
+      "count": 2
+    },
+    {
+      "topic": "博物馆与公共文化",
+      "label": "博物馆、展览与公共文化",
+      "count": 3
+    },
+    {
+      "topic": "国际与区域",
+      "label": "国际合作与区域交流",
+      "count": 4
+    },
+    {
+      "topic": "其他行业动态",
+      "label": "其他行业动态",
+      "count": 3
+    }
+  ],
+  "dailyCounts": [
+    {
+      "date": "2026-12-14",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-15",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-16",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-17",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-19",
+      "count": 6,
+      "report": "reports/2026-12-19.html"
+    },
+    {
+      "date": "2026-12-20",
+      "count": 7,
+      "report": "reports/2026-12-20.html"
+    }
+  ],
+  "highlights": [
+    {
+      "key": "2026-12-20#item3",
+      "title": "国家文物局部署长城保护管理专项督察",
+      "summary": "12月15日，全国文物执法督察和安全监管工作会议暨长城保护管理专项督察部署会在陕西榆林召开。",
+      "topic": "政策与治理",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item3",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "政策行业"
+      ],
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/17/art_722_206454.html"
+        }
+      ],
+      "whyImportant": "全域覆盖意味着现场展示条件较好的点段只占检查对象的一部分。督察同时覆盖本体和历史风貌，后续可据公开的问题清单核查属地管护责任与处置进度。",
+      "periodRelevance": "12月15日，国家文物局在榆林部署长城保护管理专项督察。",
+      "impactLevel": "high",
+      "supportItemKeys": [
+        "2026-12-20#item3"
+      ]
+    },
+    {
+      "key": "2026-12-19#item3",
+      "title": "国图启动新一轮古籍抢救性修复",
+      "summary": "12月17日，中国文物保护基金会、国家图书馆等启动新一轮科技助力古籍修复项目。",
+      "topic": "考古与文物保护",
+      "scope": "domestic",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item3",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "文物保护"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751105.shtml"
+        }
+      ],
+      "whyImportant": "国图《赵城金藏》、潮州开元寺《乾隆版大藏经》和浙江图书馆文澜阁《四库全书》纳入同一批项目。三家机构保存的版本、纸张和装帧条件各异，项目进展应具体看各馆如何记录病害与修复步骤。",
+      "periodRelevance": "12月17日，新一轮科技助力古籍修复项目启动。",
+      "impactLevel": "high",
+      "supportItemKeys": [
+        "2026-12-19#item3"
+      ]
+    },
+    {
+      "key": "2026-12-20#item1",
+      "title": "上海博物馆开放八大山人书画艺术大展",
+      "summary": "12月19日，上海博物馆八大山人诞辰四百周年书画艺术大展向公众开放。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item1",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "展览"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/20261219/33bcb0c33149444f8a4c09e00376fee6/c.html"
+        }
+      ],
+      "whyImportant": "本馆藏品与海内外机构所藏作品集中呈现，为对读作品的师承、交游与流传提供机会。观众可以沿艺术渊源、作品及后世影响三条线索理解研究型展览如何组织材料。",
+      "periodRelevance": "12月19日，上海博物馆向公众开放八大山人书画艺术大展。",
+      "impactLevel": "high",
+      "supportItemKeys": [
+        "2026-12-20#item1"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "key": "2026-12-19#item1",
+      "title": "山西公布汾阳西门外遗址发掘资料",
+      "summary": "山西省考古研究院12月18日公布汾阳西门外遗址发掘资料。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item1",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "考古发现"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751207.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-19#item2",
+      "title": "湖北两馆公布元青花四爱图梅瓶联合检测结果",
+      "summary": "12月18日，湖北省博物馆公布与武汉博物馆合作的无损比对结果。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item2",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "文物研究"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751218.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-19#item3",
+      "title": "国图启动新一轮古籍抢救性修复",
+      "summary": "12月17日，中国文物保护基金会、国家图书馆等启动新一轮科技助力古籍修复项目。",
+      "topic": "考古与文物保护",
+      "scope": "domestic",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item3",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "文物保护"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751105.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-19#item4",
+      "title": "内蒙古公布20处新登记长城遗迹",
+      "summary": "新华社12月15日从内蒙古自治区文物考古研究院获悉，鄂尔多斯市、呼和浩特市南部片区本年度新登记20处长城遗迹，包括7段墙体或壕堑和13座烽火台。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item4",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "考古发现"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www1.xinhuanet.com/politics/20261215/8be7e2736a2344ee8fab96fcb73ad2bc/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-19#item5",
+      "title": "沙法联合考古公布法拉桑群岛最新发掘成果",
+      "summary": "沙特遗产委员会12月14日公布，沙法考古队结束法拉桑群岛两处遗址的第七季发掘，发现石灰岩铺地、内外有灰浆的石砌水渠，以及阿克苏姆时期的宗教建筑基础。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item5",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "考古发现"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-19#item6",
+      "title": "史密森学会公布代理秘书长人选",
+      "summary": "史密森学会12月17日公告，国家航空航天博物馆馆长克里斯托弗·布朗将于2027年1月14日出任代理秘书长，接续即将退休的隆尼·邦奇三世。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item6",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "博物馆治理"
+      ],
+      "sources": [
+        {
+          "name": "史密森学会",
+          "url": "https://www.si.edu/newsdesk/releases/smithsonian-chancellor-names-christopher-u-browne-acting-secretary"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20#item1",
+      "title": "上海博物馆开放八大山人书画艺术大展",
+      "summary": "12月19日，上海博物馆八大山人诞辰四百周年书画艺术大展向公众开放。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item1",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "展览"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/20261219/33bcb0c33149444f8a4c09e00376fee6/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20#item2",
+      "title": "深圳设计博物馆挂牌并集中开放五展",
+      "summary": "深圳设计博物馆12月18日在深圳湾文化广场挂牌，南馆五个展览于19日起开放。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item2",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "博物馆"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751602.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20#item3",
+      "title": "国家文物局部署长城保护管理专项督察",
+      "summary": "12月15日，全国文物执法督察和安全监管工作会议暨长城保护管理专项督察部署会在陕西榆林召开。",
+      "topic": "政策与治理",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item3",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "政策行业"
+      ],
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/17/art_722_206454.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20#item4",
+      "title": "山东揭晓年度五大考古新发现",
+      "summary": "12月14日，山东公布年度五大考古新发现，郯城黑龙潭、泰安大汶口、滕州岗上、长岛东村和济南裴家营西北五处遗址入选。",
+      "topic": "考古与文物保护",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item4",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "考古"
+      ],
+      "sources": [
+        {
+          "name": "烟台市人民政府网",
+          "url": "https://www.yantai.gov.cn/col/col11748/art/2026/art_18f64bccabed40e4836fb4e7bb67136d.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20#item5",
+      "title": "香港故宫文化博物馆任命李仲谋为馆长",
+      "summary": "西九文化区管理局12月15日宣布任命李仲谋为香港故宫文化博物馆馆长，2027年1月5日生效。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item5",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "博物馆"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-20#item6",
+      "title": "河北佛教造像展在墨西哥国家人类学博物馆开放",
+      "summary": "12月17日，墨西哥国家人类学博物馆开放河北佛教造像展。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item6",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "国际交流"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-20#item7",
+      "title": "英国巴罗码头博物馆重开仍待资金落实",
+      "summary": "英国巴罗码头博物馆11月因供暖维护闭馆。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item7",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "博物馆治理"
+      ],
+      "sources": []
+    }
+  ],
+  "sections": [
+    {
+      "topic": "政策与治理",
+      "title": "政策、制度与行业治理",
+      "summary": "国家文物局要求长城专项督察全域覆盖，并同时排查本体、历史风貌和管理责任。",
+      "items": [
+        {
+          "key": "2026-12-20#item3",
+          "title": "国家文物局部署长城保护管理专项督察",
+          "summary": "12月15日，全国文物执法督察和安全监管工作会议暨长城保护管理专项督察部署会在陕西榆林召开。",
+          "topic": "政策与治理",
+          "scope": "domestic",
+          "date": "2026-12-20",
+          "report": "reports/2026-12-20.html#item3",
+          "reportLabel": "2026-12-20 日报",
+          "tags": [
+            "政策行业"
+          ],
+          "sources": [
+            {
+              "name": "国家文物局",
+              "url": "http://www.ncha.gov.cn/art/2026/12/17/art_722_206454.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "考古与文物保护",
+      "title": "考古、保护与研究",
+      "summary": "山东五项考古发现包含沭河下游晚更新世材料。国图牵头的项目把跨馆古籍抢救列入本轮工作。两项公开消息分别提供了现场材料和修复对象，便于跟踪各自的后续记录。",
+      "items": [
+        {
+          "key": "2026-12-20#item4",
+          "title": "山东揭晓年度五大考古新发现",
+          "summary": "12月14日，山东公布年度五大考古新发现，郯城黑龙潭、泰安大汶口、滕州岗上、长岛东村和济南裴家营西北五处遗址入选。",
+          "topic": "考古与文物保护",
+          "scope": "domestic",
+          "date": "2026-12-20",
+          "report": "reports/2026-12-20.html#item4",
+          "reportLabel": "2026-12-20 日报",
+          "tags": [
+            "考古"
+          ],
+          "sources": [
+            {
+              "name": "烟台市人民政府网",
+              "url": "https://www.yantai.gov.cn/col/col11748/art/2026/art_18f64bccabed40e4836fb4e7bb67136d.html"
+            }
+          ]
+        },
+        {
+          "key": "2026-12-19#item3",
+          "title": "国图启动新一轮古籍抢救性修复",
+          "summary": "12月17日，中国文物保护基金会、国家图书馆等启动新一轮科技助力古籍修复项目。",
+          "topic": "考古与文物保护",
+          "scope": "domestic",
+          "date": "2026-12-19",
+          "report": "reports/2026-12-19.html#item3",
+          "reportLabel": "2026-12-19 日报",
+          "tags": [
+            "文物保护"
+          ],
+          "sources": [
+            {
+              "name": "中国新闻网",
+              "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751105.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "博物馆与公共文化",
+      "title": "博物馆、展览与公共文化",
+      "summary": "上博调集多家机构藏品梳理八大山人艺术史。深圳设计博物馆把自主策划的馆藏展列入挂牌后的首批开放展览，两馆使用自身收藏的路径各有侧重。",
+      "items": [
+        {
+          "key": "2026-12-20#item1",
+          "title": "上海博物馆开放八大山人书画艺术大展",
+          "summary": "12月19日，上海博物馆八大山人诞辰四百周年书画艺术大展向公众开放。",
+          "topic": "博物馆与公共文化",
+          "scope": "domestic",
+          "date": "2026-12-20",
+          "report": "reports/2026-12-20.html#item1",
+          "reportLabel": "2026-12-20 日报",
+          "tags": [
+            "展览"
+          ],
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/20261219/33bcb0c33149444f8a4c09e00376fee6/c.html"
+            }
+          ]
+        },
+        {
+          "key": "2026-12-20#item2",
+          "title": "深圳设计博物馆挂牌并集中开放五展",
+          "summary": "深圳设计博物馆12月18日在深圳湾文化广场挂牌，南馆五个展览于19日起开放。",
+          "topic": "博物馆与公共文化",
+          "scope": "domestic",
+          "date": "2026-12-20",
+          "report": "reports/2026-12-20.html#item2",
+          "reportLabel": "2026-12-20 日报",
+          "tags": [
+            "博物馆"
+          ],
+          "sources": [
+            {
+              "name": "中国新闻网",
+              "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751602.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "国际与区域",
+      "title": "国际合作与区域交流",
+      "summary": "史密森学会已明确代理秘书长及交接日期，正式继任安排仍待理事会遴选。",
+      "items": [
+        {
+          "key": "2026-12-19#item6",
+          "title": "史密森学会公布代理秘书长人选",
+          "summary": "史密森学会12月17日公告，国家航空航天博物馆馆长克里斯托弗·布朗将于2027年1月14日出任代理秘书长，接续即将退休的隆尼·邦奇三世。",
+          "topic": "国际与区域",
+          "scope": "international",
+          "date": "2026-12-19",
+          "report": "reports/2026-12-19.html#item6",
+          "reportLabel": "2026-12-19 日报",
+          "tags": [
+            "博物馆治理"
+          ],
+          "sources": [
+            {
+              "name": "史密森学会",
+              "url": "https://www.si.edu/newsdesk/releases/smithsonian-chancellor-names-christopher-u-browne-acting-secretary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "其他行业动态",
+      "title": "其他行业动态",
+      "summary": "",
+      "items": [
+        {
+          "key": "2026-12-19#item1",
+          "title": "山西公布汾阳西门外遗址发掘资料",
+          "summary": "山西省考古研究院12月18日公布汾阳西门外遗址发掘资料。",
+          "topic": "其他行业动态",
+          "scope": "domestic",
+          "date": "2026-12-19",
+          "report": "reports/2026-12-19.html#item1",
+          "reportLabel": "2026-12-19 日报",
+          "tags": [
+            "考古发现"
+          ],
+          "sources": [
+            {
+              "name": "中国新闻网",
+              "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751207.shtml"
+            }
+          ]
+        },
+        {
+          "key": "2026-12-19#item2",
+          "title": "湖北两馆公布元青花四爱图梅瓶联合检测结果",
+          "summary": "12月18日，湖北省博物馆公布与武汉博物馆合作的无损比对结果。",
+          "topic": "其他行业动态",
+          "scope": "domestic",
+          "date": "2026-12-19",
+          "report": "reports/2026-12-19.html#item2",
+          "reportLabel": "2026-12-19 日报",
+          "tags": [
+            "文物研究"
+          ],
+          "sources": [
+            {
+              "name": "中国新闻网",
+              "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751218.shtml"
+            }
+          ]
+        },
+        {
+          "key": "2026-12-19#item4",
+          "title": "内蒙古公布20处新登记长城遗迹",
+          "summary": "新华社12月15日从内蒙古自治区文物考古研究院获悉，鄂尔多斯市、呼和浩特市南部片区本年度新登记20处长城遗迹，包括7段墙体或壕堑和13座烽火台。",
+          "topic": "其他行业动态",
+          "scope": "domestic",
+          "date": "2026-12-19",
+          "report": "reports/2026-12-19.html#item4",
+          "reportLabel": "2026-12-19 日报",
+          "tags": [
+            "考古发现"
+          ],
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www1.xinhuanet.com/politics/20261215/8be7e2736a2344ee8fab96fcb73ad2bc/c.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weeklyRollup": [],
+  "comparison": {
+    "available": true,
+    "comparable": false,
+    "previousCoveredDays": 1,
+    "previousExpectedDays": 7,
+    "current": {
+      "publishedEvents": 13,
+      "digital": 0,
+      "domestic": 9,
+      "regional": 0,
+      "international": 4
+    },
+    "previous": {
+      "publishedEvents": 6,
+      "digital": 0,
+      "domestic": 4,
+      "regional": 0,
+      "international": 2
+    },
+    "note": "本周七天中只覆盖12月19日和20日，前五天没有本站日报可供汇总。13条是两期的发稿量，无法用来判断行业动向的周度变化。"
+  },
+  "digitalObservation": {
+    "count": 0,
+    "items": [
+      {
+        "key": "2026-12-19#item2",
+        "title": "湖北两馆公布元青花四爱图梅瓶联合检测结果",
+        "summary": "12月18日，湖北省博物馆公布与武汉博物馆合作的无损比对结果。",
+        "topic": "其他行业动态",
+        "scope": "domestic",
+        "date": "2026-12-19",
+        "report": "reports/2026-12-19.html#item2",
+        "reportLabel": "2026-12-19 日报",
+        "tags": [
+          "文物研究"
+        ],
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751218.shtml"
+          }
+        ]
+      }
+    ],
+    "note": "湖北两馆比对元青花梅瓶时，用CT辨认瓶身拼接痕迹，再把检测结果做成面向观众的数字展示。"
+  },
+  "upcoming": [],
+  "evidence": [
+    {
+      "title": "山西公布汾阳西门外遗址发掘资料",
+      "report": "reports/2026-12-19.html#item1",
+      "reportLabel": "2026-12-19 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751207.shtml"
+        }
+      ]
+    },
+    {
+      "title": "湖北两馆公布元青花四爱图梅瓶联合检测结果",
+      "report": "reports/2026-12-19.html#item2",
+      "reportLabel": "2026-12-19 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751218.shtml"
+        }
+      ]
+    },
+    {
+      "title": "国图启动新一轮古籍抢救性修复",
+      "report": "reports/2026-12-19.html#item3",
+      "reportLabel": "2026-12-19 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751105.shtml"
+        }
+      ]
+    },
+    {
+      "title": "内蒙古公布20处新登记长城遗迹",
+      "report": "reports/2026-12-19.html#item4",
+      "reportLabel": "2026-12-19 日报",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www1.xinhuanet.com/politics/20261215/8be7e2736a2344ee8fab96fcb73ad2bc/c.html"
+        }
+      ]
+    },
+    {
+      "title": "史密森学会公布代理秘书长人选",
+      "report": "reports/2026-12-19.html#item6",
+      "reportLabel": "2026-12-19 日报",
+      "sources": [
+        {
+          "name": "史密森学会",
+          "url": "https://www.si.edu/newsdesk/releases/smithsonian-chancellor-names-christopher-u-browne-acting-secretary"
+        }
+      ]
+    },
+    {
+      "title": "上海博物馆开放八大山人书画艺术大展",
+      "report": "reports/2026-12-20.html#item1",
+      "reportLabel": "2026-12-20 日报",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/20261219/33bcb0c33149444f8a4c09e00376fee6/c.html"
+        }
+      ]
+    },
+    {
+      "title": "深圳设计博物馆挂牌并集中开放五展",
+      "report": "reports/2026-12-20.html#item2",
+      "reportLabel": "2026-12-20 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751602.shtml"
+        }
+      ]
+    },
+    {
+      "title": "国家文物局部署长城保护管理专项督察",
+      "report": "reports/2026-12-20.html#item3",
+      "reportLabel": "2026-12-20 日报",
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/17/art_722_206454.html"
+        }
+      ]
+    },
+    {
+      "title": "山东揭晓年度五大考古新发现",
+      "report": "reports/2026-12-20.html#item4",
+      "reportLabel": "2026-12-20 日报",
+      "sources": [
+        {
+          "name": "烟台市人民政府网",
+          "url": "https://www.yantai.gov.cn/col/col11748/art/2026/art_18f64bccabed40e4836fb4e7bb67136d.html"
+        }
+      ]
+    }
+  ],
+  "qualityNotes": [
+    "周期统计以实际存在的日报为准；未覆盖日期不外推。",
+    "公开阶段回顾（部分覆盖）：缺少 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18 的日报。未覆盖不代表没有新闻。",
+    "候选账本只从 2026-08-29 起建立；本周期不展示候选发现量或采用率作为整期指标。"
+  ],
+  "source": "日报档案与可回溯原始来源",
+  "editorial": {
+    "schema": "periodic-editorial-v1",
+    "editorialStatus": "final",
+    "type": "weekly",
+    "periodKey": "2026-12-20",
+    "oneLiner": "12月14日至20日，本站有两天日报、13条事件。长城专项督察与国图牵头的古籍修复项目，分别涉及沿线遗产管护与馆藏抢救。两天的报道只能用来回看这些具体举措。",
+    "oneLinerSupportItemKeys": [
+      "2026-12-20#item3",
+      "2026-12-19#item3"
+    ],
+    "highlights": [
+      {
+        "itemKey": "2026-12-20#item3",
+        "periodRelevance": "12月15日，国家文物局在榆林部署长城保护管理专项督察。",
+        "whyImportant": "全域覆盖意味着现场展示条件较好的点段只占检查对象的一部分。督察同时覆盖本体和历史风貌，后续可据公开的问题清单核查属地管护责任与处置进度。",
+        "impactLevel": "high",
+        "supportItemKeys": [
+          "2026-12-20#item3"
+        ]
+      },
+      {
+        "itemKey": "2026-12-19#item3",
+        "periodRelevance": "12月17日，新一轮科技助力古籍修复项目启动。",
+        "whyImportant": "国图《赵城金藏》、潮州开元寺《乾隆版大藏经》和浙江图书馆文澜阁《四库全书》纳入同一批项目。三家机构保存的版本、纸张和装帧条件各异，项目进展应具体看各馆如何记录病害与修复步骤。",
+        "impactLevel": "high",
+        "supportItemKeys": [
+          "2026-12-19#item3"
+        ]
+      },
+      {
+        "itemKey": "2026-12-20#item1",
+        "periodRelevance": "12月19日，上海博物馆向公众开放八大山人书画艺术大展。",
+        "whyImportant": "本馆藏品与海内外机构所藏作品集中呈现，为对读作品的师承、交游与流传提供机会。观众可以沿艺术渊源、作品及后世影响三条线索理解研究型展览如何组织材料。",
+        "impactLevel": "high",
+        "supportItemKeys": [
+          "2026-12-20#item1"
+        ]
+      }
+    ],
+    "sectionInsights": [
+      {
+        "topic": "政策与治理",
+        "insight": "国家文物局要求长城专项督察全域覆盖，并同时排查本体、历史风貌和管理责任。",
+        "supportItemKeys": [
+          "2026-12-20#item3"
+        ],
+        "itemKeys": [
+          "2026-12-20#item3"
+        ]
+      },
+      {
+        "topic": "考古与文物保护",
+        "insight": "山东五项考古发现包含沭河下游晚更新世材料。国图牵头的项目把跨馆古籍抢救列入本轮工作。两项公开消息分别提供了现场材料和修复对象，便于跟踪各自的后续记录。",
+        "supportItemKeys": [
+          "2026-12-20#item4",
+          "2026-12-19#item3"
+        ],
+        "itemKeys": [
+          "2026-12-20#item4",
+          "2026-12-19#item3"
+        ]
+      },
+      {
+        "topic": "博物馆与公共文化",
+        "insight": "上博调集多家机构藏品梳理八大山人艺术史。深圳设计博物馆把自主策划的馆藏展列入挂牌后的首批开放展览，两馆使用自身收藏的路径各有侧重。",
+        "supportItemKeys": [
+          "2026-12-20#item1",
+          "2026-12-20#item2"
+        ],
+        "itemKeys": [
+          "2026-12-20#item1",
+          "2026-12-20#item2"
+        ]
+      },
+      {
+        "topic": "国际与区域",
+        "insight": "史密森学会已明确代理秘书长及交接日期，正式继任安排仍待理事会遴选。",
+        "supportItemKeys": [
+          "2026-12-19#item6"
+        ],
+        "itemKeys": [
+          "2026-12-19#item6"
+        ]
+      }
+    ],
+    "digitalInsight": {
+      "text": "湖北两馆比对元青花梅瓶时，用CT辨认瓶身拼接痕迹，再把检测结果做成面向观众的数字展示。",
+      "supportItemKeys": [
+        "2026-12-19#item2"
+      ],
+      "itemKeys": [
+        "2026-12-19#item2"
+      ]
+    },
+    "comparisonInsight": {
+      "text": "本周七天中只覆盖12月19日和20日，前五天没有本站日报可供汇总。13条是两期的发稿量，无法用来判断行业动向的周度变化。",
+      "supportItemKeys": [
+        "2026-12-19#item3",
+        "2026-12-20#item3"
+      ]
+    },
+    "upcoming": []
+  },
+  "editorialStatus": "final"
+}

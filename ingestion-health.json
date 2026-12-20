@@ -1,11 +1,30 @@
 {
   "schemaVersion": 2,
-  "latestReport": "2026-12-19",
+  "latestReport": "2026-12-20",
   "days": [
+    {
+      "date": "2026-12-20",
+      "checkedAt": "2026-12-20T07:17:30+08:00",
+      "panelItems": 0,
+      "panelChecks": 6,
+      "usableDiscoverySources": 9,
+      "discoverySources": 10,
+      "queriesAttempted": 142,
+      "queriesSucceeded": 142,
+      "selected": 7,
+      "digitalCheckedAt": "2026-12-20T07:17:03+08:00",
+      "digitalStatus": "scan_success_no_update",
+      "digitalNewItems": 0,
+      "publicationWindow": {
+        "start": "2026-12-14",
+        "end": "2026-12-20"
+      },
+      "lateArrivalCount": 25
+    },
     {
       "date": "2026-12-19",
       "checkedAt": "2026-12-19T12:35:10+08:00",
-      "panelItems": 0,
+      "panelItems": 3,
       "panelChecks": 6,
       "usableDiscoverySources": 8,
       "discoverySources": 10,
@@ -100,29 +119,13 @@
       "digitalNewItems": null,
       "publicationWindow": null,
       "lateArrivalCount": null
-    },
-    {
-      "date": "2026-12-13",
-      "checkedAt": null,
-      "panelItems": 1,
-      "panelChecks": 0,
-      "usableDiscoverySources": 0,
-      "discoverySources": 0,
-      "queriesAttempted": null,
-      "queriesSucceeded": null,
-      "selected": null,
-      "digitalCheckedAt": null,
-      "digitalStatus": null,
-      "digitalNewItems": null,
-      "publicationWindow": null,
-      "lateArrivalCount": null
     }
   ],
   "observations": {
     "panel": [
       {
         "sourceId": "ncha",
-        "checkedAt": "2026-12-19T12:34:40+08:00",
+        "checkedAt": "2026-12-20T07:17:03+08:00",
         "status": "no_update",
         "scanStatus": "checked",
         "rawCount": 4,
@@ -130,7 +133,7 @@
       },
       {
         "sourceId": "cultural-relics-news",
-        "checkedAt": "2026-12-19T12:34:42+08:00",
+        "checkedAt": "2026-12-20T07:17:05+08:00",
         "status": "no_update",
         "scanStatus": "checked",
         "rawCount": 0,
@@ -138,7 +141,7 @@
       },
       {
         "sourceId": "archaeology",
-        "checkedAt": "2026-12-19T12:34:42+08:00",
+        "checkedAt": "2026-12-20T07:17:05+08:00",
         "status": "no_update",
         "scanStatus": "checked",
         "rawCount": 9,
@@ -146,7 +149,7 @@
       },
       {
         "sourceId": "museum-association",
-        "checkedAt": "2026-12-19T12:34:44+08:00",
+        "checkedAt": "2026-12-20T07:17:06+08:00",
         "status": "partial",
         "scanStatus": "partial",
         "rawCount": 0,
@@ -154,15 +157,15 @@
       },
       {
         "sourceId": "xinhua-wenbo",
-        "checkedAt": "2026-12-19T12:34:45+08:00",
+        "checkedAt": "2026-12-20T07:17:07+08:00",
         "status": "partial",
         "scanStatus": "partial",
-        "rawCount": 263,
+        "rawCount": 255,
         "note": "新华网文博与文化频道公开页可回溯部分栏目，完整历史索引仍待补齐。"
       },
       {
         "sourceId": "cctv-wenbo",
-        "checkedAt": "2026-12-19T12:35:10+08:00",
+        "checkedAt": "2026-12-20T07:17:30+08:00",
         "status": "partial",
         "scanStatus": "partial",
         "rawCount": 0,
@@ -170,12 +173,12 @@
       }
     ],
     "digital": {
-      "checkedAt": "2026-12-19T12:34:40+08:00",
-      "status": "scan_success_with_update",
-      "contentItemsNew": 2,
+      "checkedAt": "2026-12-20T07:17:03+08:00",
+      "status": "scan_success_no_update",
+      "contentItemsNew": 0,
       "fetchFailed": 0,
       "parseFailed": 0,
-      "note": ""
+      "note": "近期分页扫描完成；未发现新的数字化来源页或内容条目。"
     }
   },
   "meaning": "Fixed-panel counts are source articles by publication date; they are not unique events or proof of full coverage. Build time is not collection time."
