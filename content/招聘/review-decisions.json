@@ -247,6 +247,36 @@
           "path": "content/招聘/jobs.md"
         }
       ]
+    },
+    {
+      "signature": "7d82a5ac0fa61a1d47d5865ce158cf76a0f809c382bc2545048def718383916f",
+      "decision": "duplicate",
+      "reason": "同批公告已拆分为四个岗位并刊出。",
+      "evidence": [
+        "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+        "https://www.nanchangrcw.cn/sydwzpDetails_1D93485B276E611E.shtml"
+      ],
+      "reviewedAt": "2026-12-21T07:24:33+08:00"
+    },
+    {
+      "signature": "f0a7e884195101d246c170c8a260d888952385805852d25476ff914a55959fe6",
+      "decision": "duplicate",
+      "reason": "同批公告已拆分为四个岗位并刊出。",
+      "evidence": [
+        "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+        "https://www.nanchangrcw.cn/sydwzpDetails_1D93485B276E611E.shtml"
+      ],
+      "reviewedAt": "2026-12-21T07:24:33+08:00"
+    },
+    {
+      "signature": "2f52a1aee31782360ee875da11ff4971adf95d2441d6b2e2105f1053f0af71b1",
+      "decision": "duplicate",
+      "reason": "同批公告已拆分为四个岗位并刊出。",
+      "evidence": [
+        "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+        "https://www.nanchangrcw.cn/sydwzpDetails_1D93485B276E611E.shtml"
+      ],
+      "reviewedAt": "2026-12-21T07:24:33+08:00"
     }
   ]
 }

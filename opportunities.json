@@ -1,7 +1,115 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T08:51:58.039573+08:00",
+  "generatedAt": "2026-12-21T07:30:44.003620+08:00",
   "items": [
+    {
+      "id": "job-e238b30128dc4c",
+      "kind": "jobs",
+      "institution": "江西省博物馆",
+      "position": "教育公共服务岗 1名",
+      "deadline": "2026-12-15 至 2026-12-22 17:00（北京时间）",
+      "deadlineAt": "2026-12-22T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-e238b30128dc4c",
+        "signature": "2bbc9454e3c6e91f66d10017967e5d8d6538ca594ab477348ab6af786237253d",
+        "checkedAt": "2026-12-21T07:24:33+08:00",
+        "reviewAfter": "2026-12-24T07:24:33+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+        "method": "recruitment_detail_and_application_form",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-e238b30128dc4c"
+    },
+    {
+      "id": "job-b738116cdb5510",
+      "kind": "jobs",
+      "institution": "江西省博物馆",
+      "position": "讲解服务岗 1名",
+      "deadline": "2026-12-15 至 2026-12-22 17:00（北京时间）",
+      "deadlineAt": "2026-12-22T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-b738116cdb5510",
+        "signature": "5179cca10e66b650e6d37eb187137630c7af52b14f6ac7c5fcc621ad96a9e833",
+        "checkedAt": "2026-12-21T07:24:33+08:00",
+        "reviewAfter": "2026-12-24T07:24:33+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+        "method": "recruitment_detail_and_application_form",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-b738116cdb5510"
+    },
+    {
+      "id": "job-24c81b6e43f2fe",
+      "kind": "jobs",
+      "institution": "江西省博物馆",
+      "position": "志愿服务活动管理服务岗 1名",
+      "deadline": "2026-12-15 至 2026-12-22 17:00（北京时间）",
+      "deadlineAt": "2026-12-22T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-24c81b6e43f2fe",
+        "signature": "0c139722b46cffc0ab8b94b66360517262e4a55b199eeeb575413a6fb5a2d437",
+        "checkedAt": "2026-12-21T07:24:33+08:00",
+        "reviewAfter": "2026-12-24T07:24:33+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+        "method": "recruitment_detail_and_application_form",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-24c81b6e43f2fe"
+    },
+    {
+      "id": "job-ca6f0233aecd25",
+      "kind": "jobs",
+      "institution": "江西省博物馆",
+      "position": "公共信息系统维护服务岗 1名",
+      "deadline": "2026-12-15 至 2026-12-22 17:00（北京时间）",
+      "deadlineAt": "2026-12-22T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-ca6f0233aecd25",
+        "signature": "509f962928a3ff87b5f9ae19a9dcc41bc57f4b577a63d01fb453560aeaea67f9",
+        "checkedAt": "2026-12-21T07:24:33+08:00",
+        "reviewAfter": "2026-12-24T07:24:33+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+        "method": "recruitment_detail_and_application_form",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-ca6f0233aecd25"
+    },
     {
       "id": "job-d117cc62b6f253",
       "kind": "jobs",
@@ -1243,6 +1351,21 @@
       "url": "intern.html?status=all#job-157ad0e346500e"
     },
     {
+      "id": "job-a56f7dfa9c2af8",
+      "kind": "intern",
+      "institution": "深圳木星美术馆",
+      "position": "策展实习生",
+      "deadline": "官网开放投递，未列固定截止日或当前空缺数（投递前确认）",
+      "deadlineAt": null,
+      "opensAt": null,
+      "timeStatus": "check",
+      "evidence": {
+        "state": "missing",
+        "label": "报名信息尚无逐项核验记录"
+      },
+      "url": "intern.html?status=all#job-a56f7dfa9c2af8"
+    },
+    {
       "id": "job-3c91b6fc7bbad2",
       "kind": "intern",
       "institution": "📍 清华大学艺术博物馆",
@@ -1621,6 +1744,7 @@
     "job-0c4e1b024b290c",
     "job-032d0cd11cda4b",
     "job-157ad0e346500e",
+    "job-a56f7dfa9c2af8",
     "job-3c91b6fc7bbad2",
     "job-f101be4e00fd64",
     "job-35c8026ab3e2a8",
@@ -1639,8 +1763,8 @@
     "job-d3f8f544020b5b"
   ],
   "counts": {
-    "total": 83,
-    "recentEvidence": 12,
-    "reviewNeeded": 39
+    "total": 88,
+    "recentEvidence": 16,
+    "reviewNeeded": 40
   }
 }

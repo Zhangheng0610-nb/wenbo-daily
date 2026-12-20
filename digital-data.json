@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "source": "国家文物局官网「文物新闻」栏目",
  "range": {
   "start": "2021-01-01",
-  "end": "2026-12-20"
+  "end": "2026-12-21"
  },
  "stats": {
   "total": 284,
@@ -16,8 +16,8 @@
   },
   "digest_articles": 516,
   "unique_source_pages": 166,
-  "source_article_total": 13805,
-  "source_unique_pages": 4807,
+  "source_article_total": 13806,
+  "source_unique_pages": 4808,
   "overall_share": 3.45,
   "topic_unique_counts": {
    "数字保护与数字采集": 86,
@@ -53,10 +53,10 @@
   "note": "关键词只负责纳入趋势库；页面按六类行业方向展示。主数据 articles 按原文URL聚合，保留关键词、方向与摘编命中片段；unique_count按原文URL去重，share按国家文物局全部文物新闻原文URL计算。",
   "topic_taxonomy": "六类行业方向和趋势按 content_items 统计；source_pages 仅用于来源页和 page-level 占比；同一摘编父页的不同条目不会继承彼此方向。",
   "incremental_update_mode": "recent source-page scan",
-  "last_incremental_scan_at": "2026-12-20T07:17:03+08:00",
+  "last_incremental_scan_at": "2026-12-21T07:17:12+08:00",
   "last_incremental_scan_window": {
-   "start": "2026-12-07",
-   "end": "2026-12-20"
+   "start": "2026-12-08",
+   "end": "2026-12-21"
   }
  },
  "topic_info": [
@@ -11845,9 +11845,9 @@
    "content_item_count": 4,
    "source_page_count": 4,
    "unique_count": 4,
-   "source_count": 14,
-   "source_unique_count": 14,
-   "share": 28.57,
+   "source_count": 15,
+   "source_unique_count": 15,
+   "share": 26.67,
    "items": [
     {
      "content_item_id": "/art/2026/12/1/art_722_206209.html",
@@ -21170,8 +21170,8 @@
    "content_item_count": 0,
    "source_page_count": 0,
    "unique_count": 0,
-   "source_count": 4,
-   "source_unique_count": 4,
+   "source_count": 5,
+   "source_unique_count": 5,
    "share": 0.0,
    "items": []
   }
@@ -45041,6 +45041,17 @@
    "source_unique_count": 1,
    "share": 0.0,
    "items": []
+  },
+  {
+   "key": "2026-12-20",
+   "count": 0,
+   "content_item_count": 0,
+   "source_page_count": 0,
+   "unique_count": 0,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 0.0,
+   "items": []
   }
  ],
  "by_year": [
@@ -45100,9 +45111,9 @@
    "content_item_count": 69,
    "source_page_count": 38,
    "unique_count": 38,
-   "source_count": 580,
-   "source_unique_count": 320,
-   "share": 11.88
+   "source_count": 581,
+   "source_unique_count": 321,
+   "share": 11.84
   }
  ],
  "content_items": [

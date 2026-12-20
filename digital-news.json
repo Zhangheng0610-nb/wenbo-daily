@@ -1,9 +1,34 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-21",
   "scope": "published_reporting_latest_issue_minus_13_days",
   "countUnit": "editorial_event",
   "items": [
+    {
+      "eventId": "event-7ddc7345d74d",
+      "title": "河内博物馆揭幕线上展览平台",
+      "summary": "12月18日，河内博物馆揭幕线上展览平台。河内市文化体育厅公布了第一阶段进展。越南通讯社旗下《消息报》报道，平台结合虚拟展厅和可旋转查看的文物模型，预计2027年1月向公众开放。",
+      "reportDate": "2026-12-21",
+      "publishedDate": "2026-12-18",
+      "reportUrl": "reports/2026-12-21.html#item5",
+      "sources": [
+        {
+          "title": "越南通讯社《消息报》",
+          "url": "https://baotintuc.vn/bao-tang-ha-noi-dua-di-san-thang-long-ha-noi-len-khong-gian-so-post1412227.html"
+        },
+        {
+          "title": "河内市文化体育厅",
+          "url": "https://sovhttdl.hanoi.gov.vn/bao-tang-ha-noi-danh-thuc-gia-tri-di-san-bang-cong-nghe-va-sang-tao/"
+        }
+      ],
+      "topics": [
+        "数字展览与沉浸式体验"
+      ],
+      "matchedKeywords": [
+        "线上展览",
+        "虚拟展厅"
+      ]
+    },
     {
       "eventId": "event-aa0af843b169",
       "title": "湖北两馆公布元青花四爱图梅瓶联合检测结果",

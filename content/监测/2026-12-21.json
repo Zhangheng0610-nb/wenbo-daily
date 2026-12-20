@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "date": "2026-12-21",
+  "mode": "operational",
+  "coverage": [
+    {
+      "sourceId": "ncha",
+      "mode": "operational",
+      "runType": "live",
+      "status": "no_update",
+      "checkedAt": "2026-12-21T07:17:12+08:00",
+      "candidateCount": 0,
+      "note": "",
+      "rawCount": 5,
+      "eligibleCount": 5,
+      "acceptedThisRun": 0,
+      "retainedExisting": 0,
+      "finalItemCount": 0,
+      "duplicatesSkipped": 0,
+      "scanStatus": "checked"
+    },
+    {
+      "sourceId": "cultural-relics-news",
+      "mode": "operational",
+      "runType": "live",
+      "status": "no_update",
+      "checkedAt": "2026-12-21T07:17:14+08:00",
+      "candidateCount": 0,
+      "note": "",
+      "rawCount": 0,
+      "eligibleCount": 0,
+      "acceptedThisRun": 0,
+      "retainedExisting": 0,
+      "finalItemCount": 0,
+      "duplicatesSkipped": 0,
+      "scanStatus": "checked"
+    },
+    {
+      "sourceId": "archaeology",
+      "mode": "operational",
+      "runType": "live",
+      "status": "no_update",
+      "checkedAt": "2026-12-21T07:17:14+08:00",
+      "candidateCount": 0,
+      "note": "",
+      "rawCount": 6,
+      "eligibleCount": 6,
+      "acceptedThisRun": 0,
+      "retainedExisting": 0,
+      "finalItemCount": 0,
+      "duplicatesSkipped": 0,
+      "scanStatus": "checked"
+    },
+    {
+      "sourceId": "museum-association",
+      "mode": "operational",
+      "runType": "live",
+      "status": "partial",
+      "checkedAt": "2026-12-21T07:17:16+08:00",
+      "candidateCount": 0,
+      "note": "中国博物馆协会公开资讯、行业资讯、公告和展览档案已回溯。",
+      "rawCount": 0,
+      "eligibleCount": 0,
+      "acceptedThisRun": 0,
+      "retainedExisting": 0,
+      "finalItemCount": 0,
+      "duplicatesSkipped": 0,
+      "scanStatus": "partial"
+    },
+    {
+      "sourceId": "xinhua-wenbo",
+      "mode": "operational",
+      "runType": "live",
+      "status": "partial",
+      "checkedAt": "2026-12-21T07:17:17+08:00",
+      "candidateCount": 0,
+      "note": "新华网文博与文化频道公开页可回溯部分栏目，完整历史索引仍待补齐。",
+      "rawCount": 251,
+      "eligibleCount": 17,
+      "acceptedThisRun": 0,
+      "retainedExisting": 0,
+      "finalItemCount": 0,
+      "duplicatesSkipped": 40,
+      "scanStatus": "partial"
+    },
+    {
+      "sourceId": "cctv-wenbo",
+      "mode": "operational",
+      "runType": "live",
+      "status": "partial",
+      "checkedAt": "2026-12-21T07:17:56+08:00",
+      "candidateCount": 0,
+      "note": "央视网文博与央视新闻公开页可回溯部分栏目，完整历史索引仍待补齐。",
+      "rawCount": 0,
+      "eligibleCount": 0,
+      "acceptedThisRun": 0,
+      "retainedExisting": 0,
+      "finalItemCount": 0,
+      "duplicatesSkipped": 0,
+      "scanStatus": "partial"
+    }
+  ],
+  "items": [],
+  "runType": "live",
+  "scanAudit": {
+    "scanner": "automation/backfill_monitoring.py",
+    "mode": "operational",
+    "runType": "live",
+    "completed": true,
+    "checkedAt": "2026-12-21T07:17:12+08:00",
+    "replay": false,
+    "publicationWindow": {
+      "start": "2026-12-15",
+      "end": "2026-12-21"
+    },
+    "lateArrivalCount": 29,
+    "sources": {
+      "ncha": {
+        "rawCount": 5,
+        "eligibleCount": 5,
+        "acceptedCount": 0,
+        "rawDiscovered": 5,
+        "scopeQualified": 5,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "status": "checked"
+      },
+      "cultural-relics-news": {
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedCount": 0,
+        "rawDiscovered": 0,
+        "scopeQualified": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "status": "checked"
+      },
+      "archaeology": {
+        "rawCount": 6,
+        "eligibleCount": 6,
+        "acceptedCount": 0,
+        "rawDiscovered": 6,
+        "scopeQualified": 6,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "status": "checked"
+      },
+      "museum-association": {
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedCount": 0,
+        "rawDiscovered": 0,
+        "scopeQualified": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "status": "partial"
+      },
+      "xinhua-wenbo": {
+        "rawCount": 251,
+        "eligibleCount": 17,
+        "acceptedCount": 0,
+        "rawDiscovered": 251,
+        "scopeQualified": 17,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 40,
+        "status": "partial"
+      },
+      "cctv-wenbo": {
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedCount": 0,
+        "rawDiscovered": 0,
+        "scopeQualified": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "status": "partial"
+      }
+    },
+    "supplementalChecks": [
+      {
+        "sourceId": "cctv-wenbo",
+        "checkedAt": "2026-12-21T07:30:27+08:00",
+        "url": "https://yangbo.cctv.com/2026/12/16/ARTIiUdaBwJdyKiqE0U7P6hm261216.shtml",
+        "status": "cross_day_article_verified",
+        "publicationDate": "2026-12-16",
+        "eventDate": "2026-12-09",
+        "note": "央博补查读到展览正文，保留为跨日来源观察。12月9日开幕超出本期事件窗口。"
+      }
+    ]
+  }
+}

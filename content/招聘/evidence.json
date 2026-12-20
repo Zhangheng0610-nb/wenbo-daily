@@ -502,6 +502,62 @@
         "application"
       ],
       "note": "粉笔岗位详情列明计划12月31日停止报名、额满即止、现场投递点与电子邮箱。已读取同页附带的石寨山讲解员报名表。当前剩余名额须向招聘方核对。"
+    },
+    {
+      "jobId": "job-e238b30128dc4c",
+      "signature": "2bbc9454e3c6e91f66d10017967e5d8d6538ca594ab477348ab6af786237253d",
+      "checkedAt": "2026-12-21T07:24:33+08:00",
+      "reviewAfter": "2026-12-24T07:24:33+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+      "method": "recruitment_detail_and_application_form",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。"
+    },
+    {
+      "jobId": "job-b738116cdb5510",
+      "signature": "5179cca10e66b650e6d37eb187137630c7af52b14f6ac7c5fcc621ad96a9e833",
+      "checkedAt": "2026-12-21T07:24:33+08:00",
+      "reviewAfter": "2026-12-24T07:24:33+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+      "method": "recruitment_detail_and_application_form",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。"
+    },
+    {
+      "jobId": "job-24c81b6e43f2fe",
+      "signature": "0c139722b46cffc0ab8b94b66360517262e4a55b199eeeb575413a6fb5a2d437",
+      "checkedAt": "2026-12-21T07:24:33+08:00",
+      "reviewAfter": "2026-12-24T07:24:33+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+      "method": "recruitment_detail_and_application_form",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。"
+    },
+    {
+      "jobId": "job-ca6f0233aecd25",
+      "signature": "509f962928a3ff87b5f9ae19a9dcc41bc57f4b577a63d01fb453560aeaea67f9",
+      "checkedAt": "2026-12-21T07:24:33+08:00",
+      "reviewAfter": "2026-12-24T07:24:33+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+      "method": "recruitment_detail_and_application_form",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。"
     }
   ]
 }
