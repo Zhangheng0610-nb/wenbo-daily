@@ -226,7 +226,8 @@
         "rule": "same_source_same_day_normalized_title",
         "canonicalUrl": "http://www.js.xinhuanet.com/20261216/62d884b651074012b61ac267a47019cb/c.html",
         "duplicateUrls": [
-          "http://js.news.cn/20261216/62d884b651074012b61ac267a47019cb/c.html"
+          "http://js.news.cn/20261216/62d884b651074012b61ac267a47019cb/c.html",
+          "https://js.news.cn/20261216/62d884b651074012b61ac267a47019cb/c.html"
         ]
       },
       "observedAt": "2026-12-19T12:34:40+08:00",

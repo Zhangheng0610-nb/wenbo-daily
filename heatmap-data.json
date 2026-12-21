@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generated": "2026-12-21",
-  "asOf": "2026-12-21",
+  "generated": "2026-12-22",
+  "asOf": "2026-12-22",
   "start": "2026-05-30",
   "decay": 0.93,
   "methodology": {
@@ -8287,6 +8287,108 @@
         "duplicatesSkipped": 40,
         "scanStatus": "partial",
         "date": "2026-12-21"
+      },
+      {
+        "sourceId": "archaeology",
+        "mode": "operational",
+        "runType": "live",
+        "status": "no_update",
+        "checkedAt": "2026-12-22T07:30:46+08:00",
+        "candidateCount": 0,
+        "note": "",
+        "rawCount": 5,
+        "eligibleCount": 5,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "checked",
+        "date": "2026-12-22"
+      },
+      {
+        "sourceId": "cctv-wenbo",
+        "mode": "operational",
+        "runType": "live",
+        "status": "partial",
+        "checkedAt": "2026-12-22T07:31:15+08:00",
+        "candidateCount": 0,
+        "note": "央视网文博与央视新闻公开页可回溯部分栏目，完整历史索引仍待补齐。",
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "partial",
+        "date": "2026-12-22"
+      },
+      {
+        "sourceId": "cultural-relics-news",
+        "mode": "operational",
+        "runType": "live",
+        "status": "no_update",
+        "checkedAt": "2026-12-22T07:30:46+08:00",
+        "candidateCount": 0,
+        "note": "",
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "checked",
+        "date": "2026-12-22"
+      },
+      {
+        "sourceId": "museum-association",
+        "mode": "operational",
+        "runType": "live",
+        "status": "partial",
+        "checkedAt": "2026-12-22T07:30:47+08:00",
+        "candidateCount": 0,
+        "note": "中国博物馆协会公开资讯、行业资讯、公告和展览档案已回溯。",
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "partial",
+        "date": "2026-12-22"
+      },
+      {
+        "sourceId": "ncha",
+        "mode": "operational",
+        "runType": "live",
+        "status": "no_update",
+        "checkedAt": "2026-12-22T07:30:43+08:00",
+        "candidateCount": 0,
+        "note": "",
+        "rawCount": 4,
+        "eligibleCount": 4,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "checked",
+        "date": "2026-12-22"
+      },
+      {
+        "sourceId": "xinhua-wenbo",
+        "mode": "operational",
+        "runType": "live",
+        "status": "partial",
+        "checkedAt": "2026-12-22T07:30:48+08:00",
+        "candidateCount": 0,
+        "note": "新华网文博与文化频道公开页可回溯部分栏目，完整历史索引仍待补齐。",
+        "rawCount": 247,
+        "eligibleCount": 14,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 42,
+        "scanStatus": "partial",
+        "date": "2026-12-22"
       }
     ],
     "monitoringStart": "2026-05-30",
@@ -8303,42 +8405,42 @@
     }
   },
   "stats": {
-    "totalMonitoredRecords": 726,
-    "includedProvincialRecords": 206,
-    "provincialEvents": 175,
+    "totalMonitoredRecords": 730,
+    "includedProvincialRecords": 209,
+    "provincialEvents": 177,
     "nationalEvents": 48,
     "internationalEvents": 1,
     "legacyBaselineRecords": 69,
     "archiveBackfillRecords": 418,
-    "fixedPanelMonitoringRecords": 239,
-    "operationalRecords": 239,
+    "fixedPanelMonitoringRecords": 243,
+    "operationalRecords": 243,
     "operationalRecordTypes": {
-      "live": 220,
+      "live": 224,
       "replay": 19,
       "unknown": 0
     },
     "provenanceRecords": {
       "legacy-daily-selection": 69,
       "archive-backfill": 418,
-      "fixed-panel-monitoring": 239
+      "fixed-panel-monitoring": 243
     },
     "otherProvenanceRecords": {},
     "provenanceReconciled": true,
-    "analysisRecords": 657,
+    "analysisRecords": 661,
     "analysisProvenanceRecords": {
       "archive-backfill": 418,
-      "fixed-panel-monitoring": 239
+      "fixed-panel-monitoring": 243
     },
     "excludedNonPanel": 0,
-    "unassigned": 374,
+    "unassigned": 375,
     "panelSourceCount": 6,
-    "coverageDays": 127,
+    "coverageDays": 128,
     "completeCoverageDays": 11,
-    "successfulSourceChecks": 379,
+    "successfulSourceChecks": 382,
     "coverageStatuses": {
       "success": 152,
-      "no_update": 227,
-      "partial": 382,
+      "no_update": 230,
+      "partial": 385,
       "failed": 1
     },
     "coverageByMode": {
@@ -8348,15 +8450,15 @@
         "days": 101
       },
       "operational": {
-        "checks": 156,
-        "good": 106,
-        "days": 26
+        "checks": 162,
+        "good": 109,
+        "days": 27
       }
     },
     "archiveBackfillCoverageChecks": 606,
-    "operationalCoverageChecks": 156,
+    "operationalCoverageChecks": 162,
     "archiveBackfillCoverageDays": 101,
-    "operationalCoverageDays": 26,
+    "operationalCoverageDays": 27,
     "operationalCoverageByRunType": {
       "replay": {
         "checks": 24,
@@ -8364,25 +8466,211 @@
         "days": 4
       },
       "live": {
-        "checks": 132,
-        "good": 82,
-        "days": 22
+        "checks": 138,
+        "good": 85,
+        "days": 23
       }
     },
-    "liveOperationalCoverageChecks": 132,
-    "liveOperationalCoverageDays": 22,
+    "liveOperationalCoverageChecks": 138,
+    "liveOperationalCoverageDays": 23,
     "replayOperationalCoverageChecks": 24,
     "replayOperationalCoverageDays": 4,
     "recordsBySource": {
       "ncha": 104,
       "cultural-relics-news": 158,
-      "archaeology": 251,
+      "archaeology": 253,
       "museum-association": 36,
-      "xinhua-wenbo": 82,
+      "xinhua-wenbo": 84,
       "cctv-wenbo": 26
     }
   },
   "events": [
+    {
+      "title": "山东省日照市两城镇遗址博物馆12月20日开放",
+      "firstDate": "2026-12-21",
+      "lastDate": "2026-12-21",
+      "primaryProvince": "山东",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "博物馆",
+        "考古",
+        "文物保护"
+      ],
+      "tags": [
+        "博物馆",
+        "考古",
+        "文物保护",
+        "山东"
+      ],
+      "impact": 80.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-21",
+          "title": "山东省日照市两城镇遗址博物馆12月20日开放",
+          "url": "http://www.sd.xinhuanet.com/20261221/913c65f7325a4c469c66012e21324a0c/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "http://www.sd.xinhuanet.com/20261221/913c65f7325a4c469c66012e21324a0c/c.html",
+              "host": "sd.xinhuanet.com",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-32bd16f714",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "重要",
+      "primaryTheme": "博物馆",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "http://www.sd.xinhuanet.com/20261221/913c65f7325a4c469c66012e21324a0c/c.html",
+          "host": "sd.xinhuanet.com",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "世遗焕彩 一园千面——颐和园保护性修缮续文脉",
+      "firstDate": "2026-12-20",
+      "lastDate": "2026-12-21",
+      "primaryProvince": "北京",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "文物保护",
+        "文化遗产",
+        "政策行业"
+      ],
+      "tags": [
+        "文物保护",
+        "文化遗产",
+        "政策行业",
+        "北京"
+      ],
+      "impact": 60.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-21",
+          "title": "世遗焕彩 一园千面——颐和园保护性修缮续文脉",
+          "url": "https://www.news.cn/culture/20261221/f5a43c4945624220a494ff80572b792c/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/culture/20261221/f5a43c4945624220a494ff80572b792c/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "title": "文旅新探丨世遗焕彩 一园千面——颐和园保护性修缮续文脉",
+          "url": "https://www.news.cn/20261220/be7176ceb8ac4a488059b3f8bef8b9cb/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/20261220/be7176ceb8ac4a488059b3f8bef8b9cb/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-2d1a2b0a74",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 2,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "关注",
+      "primaryTheme": "文物保护",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/culture/20261221/f5a43c4945624220a494ff80572b792c/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "河南安阳市洹北商城制骨作坊初步研究",
+      "firstDate": "2026-12-21",
+      "lastDate": "2026-12-21",
+      "primaryProvince": "河南",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业",
+        "河南"
+      ],
+      "impact": 45.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-21",
+          "title": "河南安阳市洹北商城制骨作坊初步研究",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/jbbg/202612/t20261221_6085464.shtml",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "中国考古网",
+              "url": "http://kaogu.cssn.cn/xsqy/kycg/jbbg/202612/t20261221_6085464.shtml",
+              "host": "kaogu.cssn.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "archaeology"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-9d27830d80",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "一般",
+      "primaryTheme": "政策行业",
+      "sources": [
+        {
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/jbbg/202612/t20261221_6085464.shtml",
+          "host": "kaogu.cssn.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "archaeology"
+        }
+      ]
+    },
     {
       "title": "四千年前的“国家”长啥样？日照这座博物馆，今起开放！",
       "firstDate": "2026-12-20",
@@ -8570,64 +8858,6 @@
           "name": "新华网文博",
           "url": "http://sh.xinhuanet.com/20261220/6a363ce415b546d791354ba6e3762455/c.html",
           "host": "sh.xinhuanet.com",
-          "tier": "A",
-          "blocked": false,
-          "sourceId": "xinhua-wenbo"
-        }
-      ]
-    },
-    {
-      "title": "文旅新探丨世遗焕彩 一园千面——颐和园保护性修缮续文脉",
-      "firstDate": "2026-12-20",
-      "lastDate": "2026-12-20",
-      "primaryProvince": "北京",
-      "relatedProvinces": [],
-      "locationTier": "title",
-      "locationConfidence": 0.62,
-      "themes": [
-        "文物保护",
-        "文化遗产",
-        "政策行业"
-      ],
-      "tags": [
-        "文物保护",
-        "文化遗产",
-        "政策行业",
-        "北京"
-      ],
-      "impact": 60.0,
-      "scope": "province",
-      "reports": [
-        {
-          "date": "2026-12-20",
-          "title": "文旅新探丨世遗焕彩 一园千面——颐和园保护性修缮续文脉",
-          "url": "https://www.news.cn/20261220/be7176ceb8ac4a488059b3f8bef8b9cb/c.html",
-          "sourceTier": "A",
-          "sources": [
-            {
-              "name": "新华网文博",
-              "url": "https://www.news.cn/20261220/be7176ceb8ac4a488059b3f8bef8b9cb/c.html",
-              "host": "news.cn",
-              "tier": "A",
-              "blocked": false,
-              "sourceId": "xinhua-wenbo"
-            }
-          ]
-        }
-      ],
-      "eventId": "evt-2d1a2b0a74",
-      "sourceTier": "A",
-      "sourceCount": 1,
-      "reportCount": 1,
-      "evidence": 100,
-      "breadth": 40,
-      "impactLabel": "关注",
-      "primaryTheme": "文物保护",
-      "sources": [
-        {
-          "name": "新华网文博",
-          "url": "https://www.news.cn/20261220/be7176ceb8ac4a488059b3f8bef8b9cb/c.html",
-          "host": "news.cn",
           "tier": "A",
           "blocked": false,
           "sourceId": "xinhua-wenbo"

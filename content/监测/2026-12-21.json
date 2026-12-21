@@ -100,7 +100,135 @@
       "scanStatus": "partial"
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "recordId": "operational-20261221-archaeology-0021-6085461shtml",
+      "date": "2026-12-21",
+      "title": "商代的马车从何而来",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/xslw/202612/t20261221_6085461.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-22T07:30:43+08:00",
+      "observationDate": "2026-12-22"
+    },
+    {
+      "recordId": "operational-20261221-archaeology-0020-6085464shtml",
+      "date": "2026-12-21",
+      "title": "河南安阳市洹北商城制骨作坊初步研究",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/jbbg/202612/t20261221_6085464.shtml"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "河南",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业",
+        "河南"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-22T07:30:43+08:00",
+      "observationDate": "2026-12-22"
+    },
+    {
+      "recordId": "operational-20261221-xinhua-wenbo-0023-72b792cchtml",
+      "date": "2026-12-21",
+      "title": "世遗焕彩 一园千面——颐和园保护性修缮续文脉",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/culture/20261221/f5a43c4945624220a494ff80572b792c/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "北京",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "文物保护",
+        "文化遗产",
+        "政策行业"
+      ],
+      "tags": [
+        "文物保护",
+        "文化遗产",
+        "政策行业",
+        "北京"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-22T07:30:43+08:00",
+      "observationDate": "2026-12-22"
+    },
+    {
+      "recordId": "operational-20261221-xinhua-wenbo-0022-1324a0cchtml",
+      "date": "2026-12-21",
+      "title": "山东省日照市两城镇遗址博物馆12月20日开放",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "http://www.sd.xinhuanet.com/20261221/913c65f7325a4c469c66012e21324a0c/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "山东",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "博物馆",
+        "考古",
+        "文物保护"
+      ],
+      "tags": [
+        "博物馆",
+        "考古",
+        "文物保护",
+        "山东"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-22T07:30:43+08:00",
+      "observationDate": "2026-12-22"
+    }
+  ],
   "runType": "live",
   "scanAudit": {
     "scanner": "automation/backfill_monitoring.py",

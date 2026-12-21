@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "date": "2026-12-22",
+ "checkedAt": "2026-12-22T07:30:43+08:00",
+ "scanMode": "incremental",
+ "scanWindow": {
+  "start": "2026-12-09",
+  "end": "2026-12-22"
+ },
+ "sourceColumn": 722,
+ "paginationPagesChecked": 1,
+ "sourcePagesChecked": 8,
+ "sourcePagesNew": 0,
+ "contentItemsNew": 0,
+ "duplicatesSkipped": 2,
+ "fetchFailed": 0,
+ "parseFailed": 0,
+ "status": "scan_success_no_update",
+ "note": "近期分页扫描完成；未发现新的数字化来源页或内容条目。",
+ "ordinaryBodyChecks": [
+  {
+   "url": "/art/2026/12/20/art_722_206512.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 995,
+   "titleMatched": false,
+   "bodySha256": "6f69718b2e16708b29b7b62636f915d8e536fab6deb279a64deccc959b192be1"
+  },
+  {
+   "url": "/art/2026/12/19/art_722_206489.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 2739,
+   "titleMatched": false,
+   "bodySha256": "6b013a708d3877d775c093d8104fcc0d3aaea3eb6fa620140380b8af0bc03dde"
+  },
+  {
+   "url": "/art/2026/12/18/art_722_206476.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 434,
+   "titleMatched": false,
+   "bodySha256": "de2a266d4afeaea63e39ab2af23bec9507e52920562edf9e2c2597d19b89b075"
+  },
+  {
+   "url": "/art/2026/12/17/art_722_206454.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 688,
+   "titleMatched": false,
+   "bodySha256": "2598a7a28fd0f2c93c0714cae294fd7e55d6cee54e86808b952f314aa6bcf11a"
+  },
+  {
+   "url": "/art/2026/12/15/art_722_206438.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 509,
+   "titleMatched": false,
+   "bodySha256": "02d719e75d2f247b6a7f61f83962f090aeab9f266551652be44db3282b38bcfc"
+  },
+  {
+   "url": "/art/2026/12/11/art_722_206356.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 2704,
+   "titleMatched": false,
+   "bodySha256": "9d17efe247798948db3ef81e7f79ff32d53293efcbb4d1be0a0accf35e15c188"
+  }
+ ]
+}
