@@ -558,6 +558,244 @@
         "application"
       ],
       "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。"
+    },
+    {
+      "jobId": "job-d117cc62b6f253",
+      "signature": "1d448d78dc138f28cd381e9fe734273846f8f952c618e4f1d0847bc53dfe7237",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。"
+    },
+    {
+      "jobId": "job-de20090cffc20b",
+      "signature": "be654d3724c7c0dc3ae54d0abc26aa7e2d0e2610136c4958f0b1417608f2e189",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。"
+    },
+    {
+      "jobId": "job-8500920bcb7796",
+      "signature": "cf4b46275b48c10c3b2fbca07f0beb46580ebff8dc94662020258fef6492961e",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。"
+    },
+    {
+      "jobId": "job-c6a48da6298c64",
+      "signature": "8672342d88a3c2d9f2fef19386ed544e68d41d457b7cc393e0b81973982ad120",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。"
+    },
+    {
+      "jobId": "job-3a92dfda7b887f",
+      "signature": "4967ecae8a343b710a76e60f31b5e9b8770dd04d9bac74a5531631450c4b869e",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。"
+    },
+    {
+      "jobId": "job-758d14fd2f8a97",
+      "signature": "a9005e1f53f13a16d0d220a5e0fc6e6d734e9e0d8b0b273b98f1a29853f0aa01",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。"
+    },
+    {
+      "jobId": "job-63de234195a580",
+      "signature": "c11fd6dacd7dadbada9ef6215b243c37efa739fa160fbeeaadf197c9c194cc9e",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。"
+    },
+    {
+      "jobId": "job-a2b9b20f7676a1",
+      "signature": "778489ff207c7d4a6863e0f96a36a8aab5e03d878291e698b715a7b22434af1e",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。"
+    },
+    {
+      "jobId": "job-79c6d04f67911e",
+      "signature": "a15a9051baa3bfa23d96be5db79b811110dee0a372474c5549f6b4e89bccd57a",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。"
+    },
+    {
+      "jobId": "job-98555e52023a21",
+      "signature": "378f8d526522534497f6a89119d8c127c569e2b2a4da328e398fd6509afc9241",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "C级招聘详情复载完整报名时间和直接投递邮箱，官网或公众号原公告未独立获取，投递前核对。"
+    },
+    {
+      "jobId": "job-652dda22854cbb",
+      "signature": "47471979f6c42df5a15f329e67d1c4e6ed363e3815522e865cfa6cf4ac65b3f8",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "C级招聘详情复载完整报名时间和直接投递邮箱，官网或公众号原公告未独立获取，投递前核对。"
+    },
+    {
+      "jobId": "job-5aa180a6589d94",
+      "signature": "f876ec949ed0a5a18be99d50635bd7fa36bf22dbbb14842c1f48f785d0e1aba3",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "C级招聘详情复载完整报名时间和直接投递邮箱，官网或公众号原公告未独立获取，投递前核对。"
+    },
+    {
+      "jobId": "job-c4333166f89331",
+      "signature": "50caf7e92deb6e0269aaba909e7e5a06dc7c2f23c4445fbcc0eb9aeca91f99b6",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "C级招聘详情复载完整报名时间和直接投递邮箱，官网或公众号原公告未独立获取，投递前核对。"
+    },
+    {
+      "jobId": "job-bca2b66249cdca",
+      "signature": "186a4176db60838db0a6eda991b5270e532ec0117dbcb65ae14f79a36262231f",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "C级招聘详情复载完整报名时间和直接投递邮箱，官网或公众号原公告未独立获取，投递前核对。"
+    },
+    {
+      "jobId": "job-77013f8f41c7ff",
+      "signature": "26e303f41a5a549357d4f456dcf0d987f29ed82285c9cabccda1865c51599fc9",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://zel.huaian.gov.cn/col/11780_866853/art/17934624/1793605952959Y0nyZEOd.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官方招募页面核实报名日期及申请方式；不代表目前剩余名额。志愿服务非劳动岗位。"
+    },
+    {
+      "jobId": "job-1c620389a6893a",
+      "signature": "78e6c421057b02ba197133cb0981deb294201a8cc23f3c161c76c0eeb54ec1c6",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://csm.sse.com.cn/news/list/c/c_20261224_10842086.shtml",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官方招募页面核实报名日期及申请方式；不代表目前剩余名额。志愿服务非劳动岗位。"
+    },
+    {
+      "jobId": "job-9078bf00070a92",
+      "signature": "ecb72d36fbb9df71868cdf58a0880bf5babb4656f3f29d6d6ae6cef78728034f",
+      "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+      "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.hainanmuseum.org/hnbwgcms/info/4911",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官方招募页面核实报名日期及申请方式；不代表目前剩余名额。志愿服务非劳动岗位。"
     }
   ]
 }

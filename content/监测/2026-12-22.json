@@ -100,7 +100,197 @@
       "scanStatus": "partial"
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "recordId": "operational-20261222-archaeology-0006-6085673shtml",
+      "date": "2026-12-22",
+      "title": "以工程之尺丈量文明",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/xslw/202612/t20261222_6085673.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261222-archaeology-0008-6085693shtml",
+      "date": "2026-12-22",
+      "title": "新发现 | 沿河而居 窑火相续——山东滕州冯河遗址2025年考古发掘收获",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261222_6085693.shtml"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "山东",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "考古"
+      ],
+      "tags": [
+        "考古",
+        "山东"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261222-archaeology-0007-6085677shtml",
+      "date": "2026-12-22",
+      "title": "论一字格铜剑",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/xslw/202612/t20261222_6085677.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261222-xinhua-wenbo-0009-e8b0576chtml",
+      "date": "2026-12-22",
+      "title": "上海博物馆举办迄今规模最大八大山人艺术展",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261222/a654270712b64764a6b699d7de8b0576/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "上海",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "展览",
+        "博物馆",
+        "政策行业"
+      ],
+      "tags": [
+        "展览",
+        "博物馆",
+        "政策行业",
+        "上海"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261222-xinhua-wenbo-0011-24a1a77chtml",
+      "date": "2026-12-22",
+      "title": "新华社权威快报丨“万里同归——新时代文物追索返还成果展”开幕",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/politics/20261222/d3fc450c98b2467ebc02d025224a1a77/c.html"
+        }
+      ],
+      "scope": "national",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "national",
+      "locationConfidence": 0.85,
+      "themes": [
+        "展览",
+        "文物保护",
+        "文物追索"
+      ],
+      "tags": [
+        "展览",
+        "文物保护",
+        "文物追索"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261222-xinhua-wenbo-0010-bb53afechtml",
+      "date": "2026-12-22",
+      "title": "新时代追索返还流失文物工作纪实",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/politics/20261222/1fdd4193ef73410c839d51b71bb53afe/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "北京",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "文物保护",
+        "文化遗产",
+        "文物追索"
+      ],
+      "tags": [
+        "文物保护",
+        "文化遗产",
+        "文物追索",
+        "北京"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    }
+  ],
   "runType": "live",
   "scanAudit": {
     "scanner": "automation/backfill_monitoring.py",

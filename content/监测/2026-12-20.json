@@ -292,36 +292,6 @@
       "observationDate": "2026-12-21"
     },
     {
-      "recordId": "operational-20261220-xinhua-wenbo-0027-8f32b6achtml",
-      "date": "2026-12-20",
-      "title": "江西婺源：古村民俗迎新年",
-      "sources": [
-        {
-          "sourceId": "xinhua-wenbo",
-          "name": "新华网文博",
-          "url": "https://www.news.cn/photo/20261220/555e499751904a66a4d55ab2a8f32b6a/c.html"
-        }
-      ],
-      "scope": "province",
-      "primaryProvince": "江西",
-      "relatedProvinces": [],
-      "locationTier": "title",
-      "locationConfidence": 0.9,
-      "themes": [
-        "文化遗产"
-      ],
-      "tags": [
-        "文化遗产",
-        "江西"
-      ],
-      "impact": 45,
-      "selectedForDaily": false,
-      "origin": "fixed-panel-monitoring",
-      "runType": "live",
-      "observedAt": "2026-12-21T07:17:12+08:00",
-      "observationDate": "2026-12-21"
-    },
-    {
       "recordId": "operational-20261220-xinhua-wenbo-0026-56547b7chtml",
       "date": "2026-12-20",
       "title": "李小孩“回家”：珍贵文物展现北朝至隋时代图景",
@@ -348,6 +318,36 @@
       ],
       "impact": 80,
       "selectedForDaily": true,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-21T07:17:12+08:00",
+      "observationDate": "2026-12-21"
+    },
+    {
+      "recordId": "operational-20261220-xinhua-wenbo-0027-8f32b6achtml",
+      "date": "2026-12-20",
+      "title": "江西婺源：古村民俗迎新年",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/photo/20261220/555e499751904a66a4d55ab2a8f32b6a/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "江西",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "文化遗产"
+      ],
+      "tags": [
+        "文化遗产",
+        "江西"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
       "origin": "fixed-panel-monitoring",
       "runType": "live",
       "observedAt": "2026-12-21T07:17:12+08:00",

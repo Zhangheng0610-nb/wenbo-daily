@@ -1,9 +1,29 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-27",
   "scope": "published_reporting_latest_issue_minus_13_days",
   "countUnit": "editorial_event",
   "items": [
+    {
+      "eventId": "event-cb8b70de64e2",
+      "title": "湖北省博物馆发布曾侯乙建鼓座数字复原成果，厘清42条龙",
+      "summary": "12月25日，湖北省博物馆发布曾侯乙建鼓座数字化复原成果。馆方与中科院高能物理研究所借助加速器CT无损检测识别出42条龙、34个独立部件，并将三维视频、CT切片与工艺模型用于专题展。",
+      "reportDate": "2026-12-27",
+      "publishedDate": "2026-12-26",
+      "reportUrl": "reports/2026-12-27.html#item3",
+      "sources": [
+        {
+          "title": "新华网",
+          "url": "https://www.news.cn/politics/20261226/b4b35e820572458ba694630c19e4fce4/c.html"
+        }
+      ],
+      "topics": [
+        "数字保护与数字采集"
+      ],
+      "matchedKeywords": [
+        "数字化"
+      ]
+    },
     {
       "eventId": "event-7ddc7345d74d",
       "title": "河内博物馆揭幕线上展览平台",

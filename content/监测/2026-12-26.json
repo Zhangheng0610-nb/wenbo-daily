@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "mode": "archive-backfill",
+  "coverage": [
+    {
+      "sourceId": "ncha",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "cultural-relics-news",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "archaeology",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "museum-association",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "xinhua-wenbo",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 3,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "cctv-wenbo",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    }
+  ],
+  "items": [
+    {
+      "recordId": "operational-20261226-xinhua-wenbo-0037-a442a73chtml",
+      "date": "2026-12-26",
+      "title": "两封手写信，一枚靖康钱：“00后”收藏爱好者与博物馆的双向奔赴",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "http://www.zj.xinhuanet.com/20261226/4e6d3746d22e4f09b4733f285a442a73/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "浙江",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "博物馆",
+        "政策行业"
+      ],
+      "tags": [
+        "博物馆",
+        "政策行业",
+        "浙江"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261226-xinhua-wenbo-0036-73705ebchtml",
+      "date": "2026-12-26",
+      "title": "中柬联合史前考古工作取得重要进展",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "http://hb.xinhuanet.com/20261226/b40366e7e1d94fc19dc81a29473705eb/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "湖北",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "考古",
+        "政策行业"
+      ],
+      "tags": [
+        "考古",
+        "政策行业",
+        "湖北"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261226-xinhua-wenbo-0038-e8bf1e3chtml",
+      "date": "2026-12-26",
+      "title": "保护和利用好历史文化街区",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/politics/20261226/700997f3dca44108a8590fbcee8bf1e3/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "天津",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "文物保护",
+        "文化遗产",
+        "国际交流"
+      ],
+      "tags": [
+        "文物保护",
+        "文化遗产",
+        "国际交流",
+        "天津"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    }
+  ]
+}

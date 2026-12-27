@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "mode": "archive-backfill",
+  "coverage": [
+    {
+      "sourceId": "ncha",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 1,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "cultural-relics-news",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "archaeology",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 4,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "museum-association",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "xinhua-wenbo",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 4,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "cctv-wenbo",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    }
+  ],
+  "items": [
+    {
+      "recordId": "operational-20261224-archaeology-0020-6086628shtml",
+      "date": "2026-12-24",
+      "title": "喜报！中国社会科学院学者和实验室获评全国杰出专业技术人才和团队",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xwzx/skyw/202612/t20261224_6086628.shtml"
+        }
+      ],
+      "scope": "national",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "national",
+      "locationConfidence": 0.85,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261224-archaeology-0019-6086746shtml",
+      "date": "2026-12-24",
+      "title": "新发现 | 山东菏泽牡丹区南华遗址发现金元明清时期州城城址",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261224_6086746.shtml"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "山东",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "考古"
+      ],
+      "tags": [
+        "考古",
+        "山东"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261224-archaeology-0018-6086754shtml",
+      "date": "2026-12-24",
+      "title": "新疆吐峪沟石窟出土僧鞋单体残片结构与材质特征",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/xslw/202612/t20261224_6086754.shtml"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "新疆",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "考古"
+      ],
+      "tags": [
+        "考古",
+        "新疆"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261224-archaeology-0017-6086750shtml",
+      "date": "2026-12-24",
+      "title": "论龙门奉先寺洞大卢舍那像龛的三则造像记",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/xslw/202612/t20261224_6086750.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261224-ncha-0021-22206584html",
+      "date": "2026-12-24",
+      "title": "南方文物建筑保护修缮技术培训基地在苏州成立",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/24/art_722_206584.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261224-xinhua-wenbo-0025-d1317b5chtml",
+      "date": "2026-12-24",
+      "title": "新华社文化随笔：文物的流失与归来是国家由弱变强的写照",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/culture/20261224/831259c41020493aa40e704bdd1317b5/c.html"
+        }
+      ],
+      "scope": "national",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "national",
+      "locationConfidence": 0.85,
+      "themes": [
+        "文物保护",
+        "文化遗产",
+        "文物追索"
+      ],
+      "tags": [
+        "文物保护",
+        "文化遗产",
+        "文物追索"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "duplicateProvenance": {
+        "rule": "same_source_same_day_normalized_title",
+        "canonicalUrl": "https://www.news.cn/culture/20261224/831259c41020493aa40e704bdd1317b5/c.html",
+        "duplicateUrls": [
+          "https://www.xinhuanet.com/culture/20261224/831259c41020493aa40e704bdd1317b5/c.html"
+        ]
+      },
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261224-xinhua-wenbo-0024-ea7b97cchtml",
+      "date": "2026-12-24",
+      "title": "溧水蒲塘桥荣获“文化遗产保护优秀奖”",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://js.news.cn/20261224/c291f95c77104313969f54976ea7b97c/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "江苏",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "文物保护",
+        "文化遗产",
+        "国际交流"
+      ],
+      "tags": [
+        "文物保护",
+        "文化遗产",
+        "国际交流",
+        "江苏"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261224-xinhua-wenbo-0023-3ab0903chtml",
+      "date": "2026-12-24",
+      "title": "滕州大韩村遗址公园入选2026年山东省新型公共文化空间推广项目",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "http://www.sd.xinhuanet.com/20261224/7960d866773f4323ba620ae2c3ab0903/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "山东",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "考古",
+        "文物保护",
+        "文化遗产"
+      ],
+      "tags": [
+        "考古",
+        "文物保护",
+        "文化遗产",
+        "山东"
+      ],
+      "impact": 90,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261224-xinhua-wenbo-0022-bce74a4chtml",
+      "date": "2026-12-24",
+      "title": "石柱黄连生产系统纳入全球重要农业文化遗产候选名单",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "http://cq.news.cn/20261224/07ef5b46743b4de0978cbe7d6bce74a4/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "重庆",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "文化遗产",
+        "国际交流",
+        "政策行业"
+      ],
+      "tags": [
+        "文化遗产",
+        "国际交流",
+        "政策行业",
+        "重庆"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    }
+  ]
+}

@@ -161,6 +161,66 @@
       "observationDate": "2026-12-22"
     },
     {
+      "recordId": "operational-20261221-ncha-0003-22206546html",
+      "date": "2026-12-21",
+      "title": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/21/art_722_206546.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261221-ncha-0004-22206548html",
+      "date": "2026-12-21",
+      "title": "重器归来处 文明正相逢:“万里同归——新时代文物追索返还成果展”启幕",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/21/art_722_206548.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "展览",
+        "文物追索"
+      ],
+      "tags": [
+        "展览",
+        "文物追索"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-27T13:10:51+08:00",
+      "observationDate": "2026-12-27"
+    },
+    {
       "recordId": "operational-20261221-xinhua-wenbo-0023-72b792cchtml",
       "date": "2026-12-21",
       "title": "世遗焕彩 一园千面——颐和园保护性修缮续文脉",

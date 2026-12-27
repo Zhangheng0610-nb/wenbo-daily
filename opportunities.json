@@ -1,115 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T07:41:25.225363+08:00",
+  "generatedAt": "2026-12-27T13:17:10.953546+08:00",
   "items": [
-    {
-      "id": "job-e238b30128dc4c",
-      "kind": "jobs",
-      "institution": "江西省博物馆",
-      "position": "教育公共服务岗 1名",
-      "deadline": "2026-12-15 至 2026-12-22 17:00（北京时间）",
-      "deadlineAt": "2026-12-22T17:00:00+08:00",
-      "opensAt": "2026-12-15T00:00:00+08:00",
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-e238b30128dc4c",
-        "signature": "2bbc9454e3c6e91f66d10017967e5d8d6538ca594ab477348ab6af786237253d",
-        "checkedAt": "2026-12-21T07:24:33+08:00",
-        "reviewAfter": "2026-12-24T07:24:33+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
-        "method": "recruitment_detail_and_application_form",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-e238b30128dc4c"
-    },
-    {
-      "id": "job-b738116cdb5510",
-      "kind": "jobs",
-      "institution": "江西省博物馆",
-      "position": "讲解服务岗 1名",
-      "deadline": "2026-12-15 至 2026-12-22 17:00（北京时间）",
-      "deadlineAt": "2026-12-22T17:00:00+08:00",
-      "opensAt": "2026-12-15T00:00:00+08:00",
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-b738116cdb5510",
-        "signature": "5179cca10e66b650e6d37eb187137630c7af52b14f6ac7c5fcc621ad96a9e833",
-        "checkedAt": "2026-12-21T07:24:33+08:00",
-        "reviewAfter": "2026-12-24T07:24:33+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
-        "method": "recruitment_detail_and_application_form",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-b738116cdb5510"
-    },
-    {
-      "id": "job-24c81b6e43f2fe",
-      "kind": "jobs",
-      "institution": "江西省博物馆",
-      "position": "志愿服务活动管理服务岗 1名",
-      "deadline": "2026-12-15 至 2026-12-22 17:00（北京时间）",
-      "deadlineAt": "2026-12-22T17:00:00+08:00",
-      "opensAt": "2026-12-15T00:00:00+08:00",
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-24c81b6e43f2fe",
-        "signature": "0c139722b46cffc0ab8b94b66360517262e4a55b199eeeb575413a6fb5a2d437",
-        "checkedAt": "2026-12-21T07:24:33+08:00",
-        "reviewAfter": "2026-12-24T07:24:33+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
-        "method": "recruitment_detail_and_application_form",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-24c81b6e43f2fe"
-    },
-    {
-      "id": "job-ca6f0233aecd25",
-      "kind": "jobs",
-      "institution": "江西省博物馆",
-      "position": "公共信息系统维护服务岗 1名",
-      "deadline": "2026-12-15 至 2026-12-22 17:00（北京时间）",
-      "deadlineAt": "2026-12-22T17:00:00+08:00",
-      "opensAt": "2026-12-15T00:00:00+08:00",
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-ca6f0233aecd25",
-        "signature": "509f962928a3ff87b5f9ae19a9dcc41bc57f4b577a63d01fb453560aeaea67f9",
-        "checkedAt": "2026-12-21T07:24:33+08:00",
-        "reviewAfter": "2026-12-24T07:24:33+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
-        "method": "recruitment_detail_and_application_form",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-ca6f0233aecd25"
-    },
     {
       "id": "job-d117cc62b6f253",
       "kind": "jobs",
@@ -122,16 +14,16 @@
       "evidence": {
         "jobId": "job-d117cc62b6f253",
         "signature": "1d448d78dc138f28cd381e9fe734273846f8f952c618e4f1d0847bc53dfe7237",
-        "checkedAt": "2026-12-19T12:53:26+08:00",
-        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
         "outcome": "supported",
         "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
-        "method": "source_body_read",
+        "method": "public_web_extraction",
         "fields": [
           "deadline",
           "application"
         ],
-        "note": "原文核对了明确的报名期限及投递方式。",
+        "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。",
         "state": "recent",
         "label": "报名窗口与入口已核对"
       },
@@ -149,16 +41,16 @@
       "evidence": {
         "jobId": "job-de20090cffc20b",
         "signature": "be654d3724c7c0dc3ae54d0abc26aa7e2d0e2610136c4958f0b1417608f2e189",
-        "checkedAt": "2026-12-19T12:53:26+08:00",
-        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
         "outcome": "supported",
         "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
-        "method": "source_body_read",
+        "method": "public_web_extraction",
         "fields": [
           "deadline",
           "application"
         ],
-        "note": "原文核对了明确的报名期限及投递方式。",
+        "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。",
         "state": "recent",
         "label": "报名窗口与入口已核对"
       },
@@ -176,16 +68,16 @@
       "evidence": {
         "jobId": "job-8500920bcb7796",
         "signature": "cf4b46275b48c10c3b2fbca07f0beb46580ebff8dc94662020258fef6492961e",
-        "checkedAt": "2026-12-19T12:53:26+08:00",
-        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
         "outcome": "supported",
         "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
-        "method": "source_body_read",
+        "method": "public_web_extraction",
         "fields": [
           "deadline",
           "application"
         ],
-        "note": "原文核对了明确的报名期限及投递方式。",
+        "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。",
         "state": "recent",
         "label": "报名窗口与入口已核对"
       },
@@ -203,16 +95,16 @@
       "evidence": {
         "jobId": "job-c6a48da6298c64",
         "signature": "8672342d88a3c2d9f2fef19386ed544e68d41d457b7cc393e0b81973982ad120",
-        "checkedAt": "2026-12-19T12:53:26+08:00",
-        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
         "outcome": "supported",
         "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
-        "method": "source_body_read",
+        "method": "public_web_extraction",
         "fields": [
           "deadline",
           "application"
         ],
-        "note": "原文核对了明确的报名期限及投递方式。",
+        "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。",
         "state": "recent",
         "label": "报名窗口与入口已核对"
       },
@@ -240,8 +132,8 @@
           "application"
         ],
         "note": "粉笔岗位详情列明计划12月31日停止报名、额满即止、现场投递点与电子邮箱。已读取同页附带的石寨山讲解员报名表。当前剩余名额须向招聘方核对。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
+        "state": "stale",
+        "label": "核验记录已过复核期"
       },
       "url": "jobs.html?status=all#job-f7cff97724bfbe"
     },
@@ -257,16 +149,16 @@
       "evidence": {
         "jobId": "job-3a92dfda7b887f",
         "signature": "4967ecae8a343b710a76e60f31b5e9b8770dd04d9bac74a5531631450c4b869e",
-        "checkedAt": "2026-12-19T12:53:26+08:00",
-        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
         "outcome": "supported",
         "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
-        "method": "source_body_read",
+        "method": "public_web_extraction",
         "fields": [
           "deadline",
           "application"
         ],
-        "note": "原文核对了明确的报名期限及投递方式。",
+        "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。",
         "state": "recent",
         "label": "报名窗口与入口已核对"
       },
@@ -284,16 +176,16 @@
       "evidence": {
         "jobId": "job-758d14fd2f8a97",
         "signature": "a9005e1f53f13a16d0d220a5e0fc6e6d734e9e0d8b0b273b98f1a29853f0aa01",
-        "checkedAt": "2026-12-19T12:53:26+08:00",
-        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
         "outcome": "supported",
         "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
-        "method": "source_body_read",
+        "method": "public_web_extraction",
         "fields": [
           "deadline",
           "application"
         ],
-        "note": "原文核对了明确的报名期限及投递方式。",
+        "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。",
         "state": "recent",
         "label": "报名窗口与入口已核对"
       },
@@ -311,16 +203,16 @@
       "evidence": {
         "jobId": "job-63de234195a580",
         "signature": "c11fd6dacd7dadbada9ef6215b243c37efa739fa160fbeeaadf197c9c194cc9e",
-        "checkedAt": "2026-12-19T12:53:26+08:00",
-        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
         "outcome": "supported",
         "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
-        "method": "source_body_read",
+        "method": "public_web_extraction",
         "fields": [
           "deadline",
           "application"
         ],
-        "note": "原文核对了明确的报名期限及投递方式。",
+        "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。",
         "state": "recent",
         "label": "报名窗口与入口已核对"
       },
@@ -338,16 +230,16 @@
       "evidence": {
         "jobId": "job-a2b9b20f7676a1",
         "signature": "778489ff207c7d4a6863e0f96a36a8aab5e03d878291e698b715a7b22434af1e",
-        "checkedAt": "2026-12-19T12:53:26+08:00",
-        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
         "outcome": "supported",
         "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
-        "method": "source_body_read",
+        "method": "public_web_extraction",
         "fields": [
           "deadline",
           "application"
         ],
-        "note": "原文核对了明确的报名期限及投递方式。",
+        "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。",
         "state": "recent",
         "label": "报名窗口与入口已核对"
       },
@@ -365,20 +257,128 @@
       "evidence": {
         "jobId": "job-79c6d04f67911e",
         "signature": "a15a9051baa3bfa23d96be5db79b811110dee0a372474c5549f6b4e89bccd57a",
-        "checkedAt": "2026-12-19T12:53:26+08:00",
-        "reviewAfter": "2026-12-22T12:53:26+08:00",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
         "outcome": "supported",
         "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
-        "method": "source_body_read",
+        "method": "public_web_extraction",
         "fields": [
           "deadline",
           "application"
         ],
-        "note": "原文核对了明确的报名期限及投递方式。",
+        "note": "官方招聘页核实报名窗口和投递路径；岗位名额与录用情况以原单位为准。",
         "state": "recent",
         "label": "报名窗口与入口已核对"
       },
       "url": "jobs.html?status=all#job-79c6d04f67911e"
+    },
+    {
+      "id": "job-e238b30128dc4c",
+      "kind": "jobs",
+      "institution": "江西省博物馆",
+      "position": "教育公共服务岗 1名",
+      "deadline": "2026-12-15 至 2026-12-22 17:00（北京时间）",
+      "deadlineAt": "2026-12-22T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-e238b30128dc4c",
+        "signature": "2bbc9454e3c6e91f66d10017967e5d8d6538ca594ab477348ab6af786237253d",
+        "checkedAt": "2026-12-21T07:24:33+08:00",
+        "reviewAfter": "2026-12-24T07:24:33+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+        "method": "recruitment_detail_and_application_form",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。",
+        "state": "stale",
+        "label": "核验记录已过复核期"
+      },
+      "url": "jobs.html?status=all#job-e238b30128dc4c"
+    },
+    {
+      "id": "job-b738116cdb5510",
+      "kind": "jobs",
+      "institution": "江西省博物馆",
+      "position": "讲解服务岗 1名",
+      "deadline": "2026-12-15 至 2026-12-22 17:00（北京时间）",
+      "deadlineAt": "2026-12-22T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-b738116cdb5510",
+        "signature": "5179cca10e66b650e6d37eb187137630c7af52b14f6ac7c5fcc621ad96a9e833",
+        "checkedAt": "2026-12-21T07:24:33+08:00",
+        "reviewAfter": "2026-12-24T07:24:33+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+        "method": "recruitment_detail_and_application_form",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。",
+        "state": "stale",
+        "label": "核验记录已过复核期"
+      },
+      "url": "jobs.html?status=all#job-b738116cdb5510"
+    },
+    {
+      "id": "job-24c81b6e43f2fe",
+      "kind": "jobs",
+      "institution": "江西省博物馆",
+      "position": "志愿服务活动管理服务岗 1名",
+      "deadline": "2026-12-15 至 2026-12-22 17:00（北京时间）",
+      "deadlineAt": "2026-12-22T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-24c81b6e43f2fe",
+        "signature": "0c139722b46cffc0ab8b94b66360517262e4a55b199eeeb575413a6fb5a2d437",
+        "checkedAt": "2026-12-21T07:24:33+08:00",
+        "reviewAfter": "2026-12-24T07:24:33+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+        "method": "recruitment_detail_and_application_form",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。",
+        "state": "stale",
+        "label": "核验记录已过复核期"
+      },
+      "url": "jobs.html?status=all#job-24c81b6e43f2fe"
+    },
+    {
+      "id": "job-ca6f0233aecd25",
+      "kind": "jobs",
+      "institution": "江西省博物馆",
+      "position": "公共信息系统维护服务岗 1名",
+      "deadline": "2026-12-15 至 2026-12-22 17:00（北京时间）",
+      "deadlineAt": "2026-12-22T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-ca6f0233aecd25",
+        "signature": "509f962928a3ff87b5f9ae19a9dcc41bc57f4b577a63d01fb453560aeaea67f9",
+        "checkedAt": "2026-12-21T07:24:33+08:00",
+        "reviewAfter": "2026-12-24T07:24:33+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/2130/471134988957697",
+        "method": "recruitment_detail_and_application_form",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "粉笔详情列明四岗资格、12月22日17时截止、邮箱和材料。本次已读取随附报名表，并用南昌人才网公告交叉核对。",
+        "state": "stale",
+        "label": "核验记录已过复核期"
+      },
+      "url": "jobs.html?status=all#job-ca6f0233aecd25"
     },
     {
       "id": "job-aa67e6b1ba43c9",
@@ -858,11 +858,11 @@
       "url": "jobs.html?status=all#job-040981bcb60298"
     },
     {
-      "id": "job-12e520e702f544",
+      "id": "job-b1d1da65f600d0",
       "kind": "jobs",
       "institution": "上海世界技能博物馆",
       "position": "中文讲解员 1 名 + 中英双语讲解员 1 名",
-      "deadline": "招满即止（8月发布，14天内有效，速投）",
+      "deadline": "旧公告（2026年3月发布；本轮报名状态待核实）",
       "deadlineAt": null,
       "opensAt": null,
       "timeStatus": "check",
@@ -870,7 +870,7 @@
         "state": "missing",
         "label": "报名信息尚无逐项核验记录"
       },
-      "url": "jobs.html?status=all#job-12e520e702f544"
+      "url": "jobs.html?status=all#job-b1d1da65f600d0"
     },
     {
       "id": "job-b1a464d3e6562e",
@@ -1245,6 +1245,237 @@
       "url": "jobs.html?status=all#job-0e5f1058a5cc6f"
     },
     {
+      "id": "job-98555e52023a21",
+      "kind": "intern",
+      "institution": "汕头市博物馆",
+      "position": "新媒体运营实习",
+      "deadline": "2027-01-05（公告未注明时刻）",
+      "deadlineAt": "2027-01-05T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-98555e52023a21",
+        "signature": "378f8d526522534497f6a89119d8c127c569e2b2a4da328e398fd6509afc9241",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "C级招聘详情复载完整报名时间和直接投递邮箱，官网或公众号原公告未独立获取，投递前核对。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-98555e52023a21"
+    },
+    {
+      "id": "job-652dda22854cbb",
+      "kind": "intern",
+      "institution": "汕头市博物馆",
+      "position": "宣教活动实习",
+      "deadline": "2027-01-05（公告未注明时刻）",
+      "deadlineAt": "2027-01-05T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-652dda22854cbb",
+        "signature": "47471979f6c42df5a15f329e67d1c4e6ed363e3815522e865cfa6cf4ac65b3f8",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "C级招聘详情复载完整报名时间和直接投递邮箱，官网或公众号原公告未独立获取，投递前核对。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-652dda22854cbb"
+    },
+    {
+      "id": "job-5aa180a6589d94",
+      "kind": "intern",
+      "institution": "汕头市博物馆",
+      "position": "展厅管理实习",
+      "deadline": "2027-01-05（公告未注明时刻）",
+      "deadlineAt": "2027-01-05T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-5aa180a6589d94",
+        "signature": "f876ec949ed0a5a18be99d50635bd7fa36bf22dbbb14842c1f48f785d0e1aba3",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "C级招聘详情复载完整报名时间和直接投递邮箱，官网或公众号原公告未独立获取，投递前核对。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-5aa180a6589d94"
+    },
+    {
+      "id": "job-c4333166f89331",
+      "kind": "intern",
+      "institution": "潮汕华侨博物馆／汕头美术馆",
+      "position": "讲解实习",
+      "deadline": "2027-01-05（公告未注明时刻）",
+      "deadlineAt": "2027-01-05T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-c4333166f89331",
+        "signature": "50caf7e92deb6e0269aaba909e7e5a06dc7c2f23c4445fbcc0eb9aeca91f99b6",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "C级招聘详情复载完整报名时间和直接投递邮箱，官网或公众号原公告未独立获取，投递前核对。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-c4333166f89331"
+    },
+    {
+      "id": "job-bca2b66249cdca",
+      "kind": "intern",
+      "institution": "潮汕华侨博物馆／汕头美术馆",
+      "position": "陈列布展实习",
+      "deadline": "2027-01-05（公告未注明时刻）",
+      "deadlineAt": "2027-01-05T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-bca2b66249cdca",
+        "signature": "186a4176db60838db0a6eda991b5270e532ec0117dbcb65ae14f79a36262231f",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "C级招聘详情复载完整报名时间和直接投递邮箱，官网或公众号原公告未独立获取，投递前核对。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-bca2b66249cdca"
+    },
+    {
+      "id": "job-77013f8f41c7ff",
+      "kind": "intern",
+      "institution": "周恩来纪念馆",
+      "position": "海棠情志愿者",
+      "deadline": "2026-12-31（工作日现场报名09:00—11:00、14:00—17:00）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-77013f8f41c7ff",
+        "signature": "26e303f41a5a549357d4f456dcf0d987f29ed82285c9cabccda1865c51599fc9",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://zel.huaian.gov.cn/col/11780_866853/art/17934624/1793605952959Y0nyZEOd.html",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "官方招募页面核实报名日期及申请方式；不代表目前剩余名额。志愿服务非劳动岗位。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-77013f8f41c7ff"
+    },
+    {
+      "id": "job-1c620389a6893a",
+      "kind": "intern",
+      "institution": "中国证券博物馆",
+      "position": "寒假学生志愿者（指引服务／讲解）",
+      "deadline": "2027-01-10（原文未注明时刻，额满即止）",
+      "deadlineAt": "2027-01-10T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-1c620389a6893a",
+        "signature": "78e6c421057b02ba197133cb0981deb294201a8cc23f3c161c76c0eeb54ec1c6",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://csm.sse.com.cn/news/list/c/c_20261224_10842086.shtml",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "官方招募页面核实报名日期及申请方式；不代表目前剩余名额。志愿服务非劳动岗位。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-1c620389a6893a"
+    },
+    {
+      "id": "job-9078bf00070a92",
+      "kind": "intern",
+      "institution": "海南省博物馆",
+      "position": "2027年社会志愿者（讲解／综合）",
+      "deadline": "2027-01-09 09:20 至 2027-01-10 11:20（任选一天09:20—11:20现场提交）",
+      "deadlineAt": "2027-01-10T11:20:00+08:00",
+      "opensAt": "2027-01-09T09:20:00+08:00",
+      "timeStatus": "upcoming",
+      "evidence": {
+        "jobId": "job-9078bf00070a92",
+        "signature": "ecb72d36fbb9df71868cdf58a0880bf5babb4656f3f29d6d6ae6cef78728034f",
+        "checkedAt": "2026-12-27T13:11:46.750197+08:00",
+        "reviewAfter": "2026-12-30T13:11:46.750197+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.hainanmuseum.org/hnbwgcms/info/4911",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "官方招募页面核实报名日期及申请方式；不代表目前剩余名额。志愿服务非劳动岗位。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-9078bf00070a92"
+    },
+    {
+      "id": "job-cabcc5af4a34c4",
+      "kind": "intern",
+      "institution": "上海外滩美术馆",
+      "position": "志愿者（常设及展览项目）",
+      "deadline": "官网现列招募入口，未注明当前批次截止或空缺",
+      "deadlineAt": null,
+      "opensAt": null,
+      "timeStatus": "check",
+      "evidence": {
+        "state": "missing",
+        "label": "报名信息尚无逐项核验记录"
+      },
+      "url": "intern.html?status=all#job-cabcc5af4a34c4"
+    },
+    {
       "id": "job-3eb66e1faa2be8",
       "kind": "intern",
       "institution": "文物出版社有限公司",
@@ -1252,7 +1483,7 @@
       "deadline": "2026-12-25（公告未注明具体时刻）",
       "deadlineAt": "2026-12-25T23:59:59+08:00",
       "opensAt": null,
-      "timeStatus": "open",
+      "timeStatus": "closed",
       "evidence": {
         "jobId": "job-3eb66e1faa2be8",
         "signature": "ff139bef954e46cfbf2238a61036418c1b94bfcf0f8295aa1adf13d87717b5db",
@@ -1266,8 +1497,8 @@
           "application"
         ],
         "note": "原文核对了明确的报名期限及投递方式。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
+        "state": "stale",
+        "label": "核验记录已过复核期"
       },
       "url": "intern.html?status=all#job-3eb66e1faa2be8"
     },
@@ -1279,7 +1510,7 @@
       "deadline": "2026-12-26（公告未注明具体时刻）",
       "deadlineAt": "2026-12-26T23:59:59+08:00",
       "opensAt": null,
-      "timeStatus": "open",
+      "timeStatus": "closed",
       "evidence": {
         "jobId": "job-8c30a9a687e780",
         "signature": "754b09ea714c988168f88e3c1a755e49f644403980fd3f9ae7fc17bb5d28fba6",
@@ -1293,8 +1524,8 @@
           "application"
         ],
         "note": "原文核对了明确的报名期限及投递方式。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
+        "state": "stale",
+        "label": "核验记录已过复核期"
       },
       "url": "intern.html?status=all#job-8c30a9a687e780"
     },
@@ -1543,31 +1774,19 @@
       "url": "intern.html?status=all#job-6e87e0e226113f"
     },
     {
-      "id": "job-0065d3e0c4966c",
+      "id": "job-bb887da4372a0c",
       "kind": "intern",
       "institution": "📍 M+博物馆（香港）",
       "position": "2026—2027年毕业生实习（策展 / 数码内容 / 编务出版 / 教学诠释 / 藏品档案 / 展览设计 /访客服务）",
-      "deadline": "申请开放中（实习期 2026年9月—2027年8月，官网未公布统一截止日期，建议尽快申请）",
+      "deadline": "旧年度项目（2026年9月—2027年8月；当前具体岗位和入口待核实）",
       "deadlineAt": null,
       "opensAt": null,
       "timeStatus": "check",
       "evidence": {
-        "jobId": "job-0065d3e0c4966c",
-        "signature": "e8b9b2b184a7e9a9e18b9c3eb0f22051367962fcaafc1d4427990898bf09ad13",
-        "checkedAt": "2026-09-12T12:39:21+08:00",
-        "reviewAfter": "2026-09-15T12:39:21+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.mplus.org.hk/sc/join-the-team/m-internship/",
-        "method": "public_web_extraction",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "M+官网支持2026年9月至2027年8月实习期、当前接受申请及按团队进入Workday投递；官网未公布统一截止日期。",
-        "state": "stale",
-        "label": "核验记录已过复核期"
+        "state": "missing",
+        "label": "报名信息尚无逐项核验记录"
       },
-      "url": "intern.html?status=all#job-0065d3e0c4966c"
+      "url": "intern.html?status=all#job-bb887da4372a0c"
     },
     {
       "id": "job-5690b523b87d69",
@@ -1721,11 +1940,12 @@
     }
   ],
   "reviewQueue": [
+    "job-f7cff97724bfbe",
     "job-228c2b07aacd46",
     "job-040981bcb60298",
     "job-f9c1568b685e5c",
     "job-aa67e6b1ba43c9",
-    "job-12e520e702f544",
+    "job-b1d1da65f600d0",
     "job-b1a464d3e6562e",
     "job-9da3a89ea77c71",
     "job-06ffb5a3601e2a",
@@ -1742,6 +1962,7 @@
     "job-8cdff02483b43c",
     "job-985e628e8bc99c",
     "job-0c4e1b024b290c",
+    "job-cabcc5af4a34c4",
     "job-032d0cd11cda4b",
     "job-157ad0e346500e",
     "job-a56f7dfa9c2af8",
@@ -1755,7 +1976,7 @@
     "job-a049bd6977a04e",
     "job-c7827d0e9057e5",
     "job-6e87e0e226113f",
-    "job-0065d3e0c4966c",
+    "job-bb887da4372a0c",
     "job-bdd9c949c40953",
     "job-1d57d0b5711bf4",
     "job-95a9f23e3fc075",
@@ -1763,8 +1984,8 @@
     "job-d3f8f544020b5b"
   ],
   "counts": {
-    "total": 88,
-    "recentEvidence": 16,
-    "reviewNeeded": 40
+    "total": 97,
+    "recentEvidence": 17,
+    "reviewNeeded": 42
   }
 }

@@ -1,50 +1,50 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-27",
  "source": "国家文物局官网「文物新闻」栏目",
  "range": {
   "start": "2021-01-01",
-  "end": "2026-12-22"
+  "end": "2026-12-27"
  },
  "stats": {
-  "total": 284,
+  "total": 286,
   "title_hit": 26,
   "digest_extra": 652,
   "levels": {
    "core": 227,
    "ext": 12,
-   "tech": 45
+   "tech": 47
   },
   "digest_articles": 516,
-  "unique_source_pages": 166,
-  "source_article_total": 13806,
-  "source_unique_pages": 4808,
-  "overall_share": 3.45,
+  "unique_source_pages": 168,
+  "source_article_total": 13813,
+  "source_unique_pages": 4815,
+  "overall_share": 3.49,
   "topic_unique_counts": {
    "数字保护与数字采集": 86,
-   "AI、三维扫描与科技考古": 78,
+   "AI、三维扫描与科技考古": 80,
    "数字展览与沉浸式体验": 84,
    "数字博物馆与公共服务": 30,
    "数字档案、数据库与知识平台": 50,
    "数字传播与国际交流": 13
   },
-  "classified_article_count": 235,
+  "classified_article_count": 237,
   "unclassified_article_count": 49,
-  "matched_record_count": 284,
-  "content_item_count": 284,
+  "matched_record_count": 286,
+  "content_item_count": 286,
   "digest_content_item_count": 248,
-  "standalone_content_item_count": 36,
-  "digital_source_pages": 166,
+  "standalone_content_item_count": 38,
+  "digital_source_pages": 168,
   "digest_source_pages": 130,
-  "standalone_source_pages": 36,
+  "standalone_source_pages": 38,
   "topic_content_item_counts": {
    "数字保护与数字采集": 86,
-   "AI、三维扫描与科技考古": 78,
+   "AI、三维扫描与科技考古": 80,
    "数字展览与沉浸式体验": 84,
    "数字博物馆与公共服务": 30,
    "数字档案、数据库与知识平台": 50,
    "数字传播与国际交流": 13
   },
-  "classified_content_item_count": 235,
+  "classified_content_item_count": 237,
   "unclassified_content_item_count": 49
  },
  "quality": {
@@ -53,10 +53,10 @@
   "note": "关键词只负责纳入趋势库；页面按六类行业方向展示。主数据 articles 按原文URL聚合，保留关键词、方向与摘编命中片段；unique_count按原文URL去重，share按国家文物局全部文物新闻原文URL计算。",
   "topic_taxonomy": "六类行业方向和趋势按 content_items 统计；source_pages 仅用于来源页和 page-level 占比；同一摘编父页的不同条目不会继承彼此方向。",
   "incremental_update_mode": "recent source-page scan",
-  "last_incremental_scan_at": "2026-12-22T07:30:43+08:00",
+  "last_incremental_scan_at": "2026-12-27T13:15:49+08:00",
   "last_incremental_scan_window": {
-   "start": "2026-12-09",
-   "end": "2026-12-22"
+   "start": "2026-12-14",
+   "end": "2026-12-27"
   }
  },
  "topic_info": [
@@ -5341,6 +5341,50 @@
    "from_digest": true,
    "digest_title": "2026北京文博创意设计大赛年度总决赛举办",
    "evidence_snippet": "…日战争纪念馆、中共北京市延庆区委宣传部协办的2026北京文博创意设计大赛年度总决赛，在中国农业博物馆（全国农业展览馆）举办。本届大赛以“文博·创意·生活”为主题，首次设立“北京博物”“世界遗产在北京”两大市级文创品牌赛道，数字科技赛道鼓励AIGC、VR/AR、数字孪生等技术应用。大赛征集4000余个参赛项目、超2万件作品，以创意让馆藏文物走出展柜、走进生活。",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/12/21/art_722_206546.html",
+   "display_title": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+   "source_url": "/art/2026/12/21/art_722_206546.html",
+   "source_page_title": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+   "is_digest_item": false,
+   "t": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+   "d": "2026-12-21",
+   "u": "/art/2026/12/21/art_722_206546.html",
+   "l": "tech",
+   "w": "AI",
+   "topics": [
+    "AI、三维扫描与科技考古"
+   ],
+   "matched_keywords": [
+    "AI"
+   ],
+   "from_digest": false,
+   "digest_title": "",
+   "evidence_snippet": "…暖 万物渐渐复苏 故有九九消寒之说 所谓消寒 并不是等寒意散尽后才相信春天 而是在最冷的时候 便知道春天已有来处 图片由AI生成 古人把九羊、童子的形象 织入丝缕、绘入画卷 在漫长清冷的冬日 也能安放一份静待春日的期盼 寒冬盼春来 古人的过冬仪式感 大约自南北朝起 我国民间就已有 从冬至起数九个九天的习俗 称为“数九” 唐宋以后 “数九歌”在大江南北广泛流传…",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/12/25/art_722_206615.html",
+   "display_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+   "source_url": "/art/2026/12/25/art_722_206615.html",
+   "source_page_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+   "is_digest_item": false,
+   "t": "八十载流失终“合璧”——子弹库战国帛书归来记",
+   "d": "2026-12-25",
+   "u": "/art/2026/12/25/art_722_206615.html",
+   "l": "tech",
+   "w": "人工智能",
+   "topics": [
+    "AI、三维扫描与科技考古"
+   ],
+   "matched_keywords": [
+    "人工智能"
+   ],
+   "from_digest": false,
+   "digest_title": "",
+   "evidence_snippet": "…质更少，制墨工艺更为精细考究；通过多模态表征系统剖析绢帛质地、颜料成分及保存状况，并推进字形整理和专用字库建设，探索借助人工智能开展视觉识别与字形匹配，辅助文字释读与残片比对。 面向三卷“合璧”的新局面，受国家文物局指定开展第一卷保护研究并负责期间临时保管的湖南省博物馆，正稳步推进各项工作，一条从“精细守护”到“纵深阐释”的路径清晰铺展。 在基础保护层面，馆…",
    "admission_reason": "strong-body"
   }
  ],
@@ -11841,13 +11885,13 @@
   },
   {
    "key": "2026-12",
-   "count": 4,
-   "content_item_count": 4,
-   "source_page_count": 4,
-   "unique_count": 4,
-   "source_count": 15,
-   "source_unique_count": 15,
-   "share": 26.67,
+   "count": 6,
+   "content_item_count": 6,
+   "source_page_count": 6,
+   "unique_count": 6,
+   "source_count": 22,
+   "source_unique_count": 22,
+   "share": 27.27,
    "items": [
     {
      "content_item_id": "/art/2026/12/1/art_722_206209.html",
@@ -11935,6 +11979,44 @@
      "u": "/art/2026/12/13/art_722_206360.html",
      "t": "2026北京文博创意设计大赛年度总决赛举办",
      "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/21/art_722_206546.html",
+     "display_title": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+     "source_url": "/art/2026/12/21/art_722_206546.html",
+     "source_page_title": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…暖 万物渐渐复苏 故有九九消寒之说 所谓消寒 并不是等寒意散尽后才相信春天 而是在最冷的时候 便知道春天已有来处 图片由AI生成 古人把九羊、童子的形象 织入丝缕、绘入画卷 在漫长清冷的冬日 也能安放一份静待春日的期盼 寒冬盼春来 古人的过冬仪式感 大约自南北朝起 我国民间就已有 从冬至起数九个九天的习俗 称为“数九” 唐宋以后 “数九歌”在大江南北广泛流传…",
+     "matched_keywords": [
+      "AI"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古"
+     ],
+     "d": "2026-12-21",
+     "u": "/art/2026/12/21/art_722_206546.html",
+     "t": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+     "l": "tech"
+    },
+    {
+     "content_item_id": "/art/2026/12/25/art_722_206615.html",
+     "display_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "source_url": "/art/2026/12/25/art_722_206615.html",
+     "source_page_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…质更少，制墨工艺更为精细考究；通过多模态表征系统剖析绢帛质地、颜料成分及保存状况，并推进字形整理和专用字库建设，探索借助人工智能开展视觉识别与字形匹配，辅助文字释读与残片比对。 面向三卷“合璧”的新局面，受国家文物局指定开展第一卷保护研究并负责期间临时保管的湖南省博物馆，正稳步推进各项工作，一条从“精细守护”到“纵深阐释”的路径清晰铺展。 在基础保护层面，馆…",
+     "matched_keywords": [
+      "人工智能"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古"
+     ],
+     "d": "2026-12-25",
+     "u": "/art/2026/12/25/art_722_206615.html",
+     "t": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "l": "tech"
     }
    ]
   }
@@ -21174,6 +21256,56 @@
    "source_unique_count": 5,
    "share": 0.0,
    "items": []
+  },
+  {
+   "key": "2026-W52",
+   "count": 2,
+   "content_item_count": 2,
+   "source_page_count": 2,
+   "unique_count": 2,
+   "source_count": 7,
+   "source_unique_count": 7,
+   "share": 28.57,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/21/art_722_206546.html",
+     "display_title": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+     "source_url": "/art/2026/12/21/art_722_206546.html",
+     "source_page_title": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…暖 万物渐渐复苏 故有九九消寒之说 所谓消寒 并不是等寒意散尽后才相信春天 而是在最冷的时候 便知道春天已有来处 图片由AI生成 古人把九羊、童子的形象 织入丝缕、绘入画卷 在漫长清冷的冬日 也能安放一份静待春日的期盼 寒冬盼春来 古人的过冬仪式感 大约自南北朝起 我国民间就已有 从冬至起数九个九天的习俗 称为“数九” 唐宋以后 “数九歌”在大江南北广泛流传…",
+     "matched_keywords": [
+      "AI"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古"
+     ],
+     "d": "2026-12-21",
+     "u": "/art/2026/12/21/art_722_206546.html",
+     "t": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+     "l": "tech"
+    },
+    {
+     "content_item_id": "/art/2026/12/25/art_722_206615.html",
+     "display_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "source_url": "/art/2026/12/25/art_722_206615.html",
+     "source_page_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…质更少，制墨工艺更为精细考究；通过多模态表征系统剖析绢帛质地、颜料成分及保存状况，并推进字形整理和专用字库建设，探索借助人工智能开展视觉识别与字形匹配，辅助文字释读与残片比对。 面向三卷“合璧”的新局面，受国家文物局指定开展第一卷保护研究并负责期间临时保管的湖南省博物馆，正稳步推进各项工作，一条从“精细守护”到“纵深阐释”的路径清晰铺展。 在基础保护层面，馆…",
+     "matched_keywords": [
+      "人工智能"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古"
+     ],
+     "d": "2026-12-25",
+     "u": "/art/2026/12/25/art_722_206615.html",
+     "t": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "l": "tech"
+    }
+   ]
   }
  ],
  "by_day": [
@@ -45052,6 +45184,79 @@
    "source_unique_count": 1,
    "share": 0.0,
    "items": []
+  },
+  {
+   "key": "2026-12-21",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 2,
+   "source_unique_count": 2,
+   "share": 50.0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/21/art_722_206546.html",
+     "display_title": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+     "source_url": "/art/2026/12/21/art_722_206546.html",
+     "source_page_title": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…暖 万物渐渐复苏 故有九九消寒之说 所谓消寒 并不是等寒意散尽后才相信春天 而是在最冷的时候 便知道春天已有来处 图片由AI生成 古人把九羊、童子的形象 织入丝缕、绘入画卷 在漫长清冷的冬日 也能安放一份静待春日的期盼 寒冬盼春来 古人的过冬仪式感 大约自南北朝起 我国民间就已有 从冬至起数九个九天的习俗 称为“数九” 唐宋以后 “数九歌”在大江南北广泛流传…",
+     "matched_keywords": [
+      "AI"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古"
+     ],
+     "d": "2026-12-21",
+     "u": "/art/2026/12/21/art_722_206546.html",
+     "t": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+     "l": "tech"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-24",
+   "count": 0,
+   "content_item_count": 0,
+   "source_page_count": 0,
+   "unique_count": 0,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 0.0,
+   "items": []
+  },
+  {
+   "key": "2026-12-25",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 4,
+   "source_unique_count": 4,
+   "share": 25.0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/25/art_722_206615.html",
+     "display_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "source_url": "/art/2026/12/25/art_722_206615.html",
+     "source_page_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…质更少，制墨工艺更为精细考究；通过多模态表征系统剖析绢帛质地、颜料成分及保存状况，并推进字形整理和专用字库建设，探索借助人工智能开展视觉识别与字形匹配，辅助文字释读与残片比对。 面向三卷“合璧”的新局面，受国家文物局指定开展第一卷保护研究并负责期间临时保管的湖南省博物馆，正稳步推进各项工作，一条从“精细守护”到“纵深阐释”的路径清晰铺展。 在基础保护层面，馆…",
+     "matched_keywords": [
+      "人工智能"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古"
+     ],
+     "d": "2026-12-25",
+     "u": "/art/2026/12/25/art_722_206615.html",
+     "t": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "l": "tech"
+    }
+   ]
   }
  ],
  "by_year": [
@@ -45107,13 +45312,13 @@
   },
   {
    "key": "2026",
-   "count": 69,
-   "content_item_count": 69,
-   "source_page_count": 38,
-   "unique_count": 38,
-   "source_count": 581,
-   "source_unique_count": 321,
-   "share": 11.84
+   "count": 71,
+   "content_item_count": 71,
+   "source_page_count": 40,
+   "unique_count": 40,
+   "source_count": 588,
+   "source_unique_count": 328,
+   "share": 12.2
   }
  ],
  "content_items": [
@@ -50308,9 +50513,69 @@
     "数字展览与沉浸式体验"
    ],
    "is_digest_item": true
+  },
+  {
+   "content_item_id": "/art/2026/12/21/art_722_206546.html",
+   "display_title": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+   "source_url": "/art/2026/12/21/art_722_206546.html",
+   "source_page_title": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+   "digest_title": "",
+   "date": "2026-12-21",
+   "level": "tech",
+   "matched_keywords": [
+    "AI"
+   ],
+   "evidence_snippet": "…暖 万物渐渐复苏 故有九九消寒之说 所谓消寒 并不是等寒意散尽后才相信春天 而是在最冷的时候 便知道春天已有来处 图片由AI生成 古人把九羊、童子的形象 织入丝缕、绘入画卷 在漫长清冷的冬日 也能安放一份静待春日的期盼 寒冬盼春来 古人的过冬仪式感 大约自南北朝起 我国民间就已有 从冬至起数九个九天的习俗 称为“数九” 唐宋以后 “数九歌”在大江南北广泛流传…",
+   "topics": [
+    "AI、三维扫描与科技考古"
+   ],
+   "is_digest_item": false
+  },
+  {
+   "content_item_id": "/art/2026/12/25/art_722_206615.html",
+   "display_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+   "source_url": "/art/2026/12/25/art_722_206615.html",
+   "source_page_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+   "digest_title": "",
+   "date": "2026-12-25",
+   "level": "tech",
+   "matched_keywords": [
+    "人工智能"
+   ],
+   "evidence_snippet": "…质更少，制墨工艺更为精细考究；通过多模态表征系统剖析绢帛质地、颜料成分及保存状况，并推进字形整理和专用字库建设，探索借助人工智能开展视觉识别与字形匹配，辅助文字释读与残片比对。 面向三卷“合璧”的新局面，受国家文物局指定开展第一卷保护研究并负责期间临时保管的湖南省博物馆，正稳步推进各项工作，一条从“精细守护”到“纵深阐释”的路径清晰铺展。 在基础保护层面，馆…",
+   "topics": [
+    "AI、三维扫描与科技考古"
+   ],
+   "is_digest_item": false
   }
  ],
  "source_pages": [
+  {
+   "source_page_id": "/art/2026/12/25/art_722_206615.html",
+   "source_url": "/art/2026/12/25/art_722_206615.html",
+   "source_page_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+   "date": "2026-12-25",
+   "is_digest_page": false,
+   "content_item_ids": [
+    "/art/2026/12/25/art_722_206615.html"
+   ],
+   "content_item_count": 1,
+   "digest_content_item_count": 0,
+   "standalone_content_item_count": 1
+  },
+  {
+   "source_page_id": "/art/2026/12/21/art_722_206546.html",
+   "source_url": "/art/2026/12/21/art_722_206546.html",
+   "source_page_title": "文博日历丨冬至盼春来 古人的浪漫装进这幅图里",
+   "date": "2026-12-21",
+   "is_digest_page": false,
+   "content_item_ids": [
+    "/art/2026/12/21/art_722_206546.html"
+   ],
+   "content_item_count": 1,
+   "digest_content_item_count": 0,
+   "standalone_content_item_count": 1
+  },
   {
    "source_page_id": "/art/2026/12/13/art_722_206360.html",
    "source_url": "/art/2026/12/13/art_722_206360.html",
