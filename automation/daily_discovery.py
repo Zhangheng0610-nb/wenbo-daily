@@ -1152,7 +1152,9 @@ def canonical_article_identity(url: str) -> str:
     parts = urlsplit(normalized)
     host = parts.netloc.lower()
     path = unquote(parts.path or "/").rstrip("/") or "/"
-    for segment in reversed([part for part in path.split("/") if part]):
+    segments = [part for part in path.split("/") if part]
+    for index in range(len(segments) - 1, -1, -1):
+        segment = segments[index]
         stem = re.sub(r"\.[a-z0-9]{1,10}$", "", segment, flags=re.I)
         # Numeric article IDs are a cross-publisher convention, but only a
         # standalone long numeric path segment is strong enough to use.
@@ -1166,6 +1168,10 @@ def canonical_article_identity(url: str) -> str:
                     pass
                 else:
                     continue
+            # YYYYMM is also a common CMS archive directory (e.g. national
+            # museum); classmates in that directory are different articles.
+            if index < len(segments) - 1 and re.fullmatch(r"(?:19|20)\d{2}(?:0[1-9]|1[0-2])", stem):
+                continue
             return f"article-id|{host}|{stem}"
     return f"article-path|{host}|{path}"
 
@@ -3642,7 +3648,7 @@ def international_wire_relevance(record: dict) -> bool:
     return has_institution or has_archaeology or has_heritage
 
 
-from automation.industry_signals import industry_signals
+from automation.industry_signals import industry_signals, object_action_signals
 
 
 def is_relevant_record(record: dict) -> bool:
@@ -3971,7 +3977,8 @@ def editorial_priority(record: dict, required_date: date | None = None) -> dict:
     archaeology_discovery = (hit(ARCHAEOLOGY_DISCOVERY_TERMS) and hit(("考古", "遗址", "墓", "文物"))) or "archaeological_new_knowledge" in international_signals or "archaeological_discovery_action" in industry_signals(record)
     security = hit(SECURITY_PRIORITY_TERMS) or "museum_security_event" in industry_signals(record)
     museum_collection_incident = museum_collection_or_public_incident(record)
-    repatriation = hit(REPATRIATION_TERMS) or "cultural_property_repatriation" in international_signals
+    object_actions = object_action_signals(record)
+    repatriation = hit(REPATRIATION_TERMS) or "cultural_property_repatriation" in international_signals or "cultural_object_return_action" in object_actions
     heritage = hit(HERITAGE_RECOGNITION_TERMS) or "documentary_heritage_recognition" in international_signals
     museum_project = hit(MUSEUM_PROJECT_TERMS)
     digital = hit(DIGITAL_PRIORITY_TERMS) or "digital_heritage_practice" in international_signals
@@ -4017,7 +4024,13 @@ def editorial_priority(record: dict, required_date: date | None = None) -> dict:
         if hit(MUSEUM_SCALE_TERMS):
             score += 20
             reasons.append("substantive_audience_or_operation_data")
-    if digital:
+    if "collection_conservation_outcome" in object_actions:
+        # A formally reported conservation result is an industry milestone,
+        # not merely a mention of technical methods. Use the existing
+        # substantive-outcome class and avoid stacking the generic digital bonus.
+        score += 34
+        reasons.append("substantive_collection_conservation_outcome")
+    elif digital:
         score += 24
         reasons.append("substantive_digital_or_technology_project")
     if cooperation:
@@ -4038,7 +4051,7 @@ def editorial_priority(record: dict, required_date: date | None = None) -> dict:
         reasons.append("high_level_cultural_diplomacy")
     salience_eligible = (
         museum_collection_incident or security or policy or archaeology_discovery or repatriation
-        or heritage or (museum_project and hit(MUSEUM_SCALE_TERMS)) or digital or cooperation or museum_governance
+        or heritage or (museum_project and hit(MUSEUM_SCALE_TERMS)) or digital or object_actions or cooperation or museum_governance
         or heritage_governance["matched"]
     )
     if salience_eligible and salience["level"] == "cross_media_attention":
@@ -4158,8 +4171,14 @@ def evaluate_candidate_pool(
         direct_url = record.get("url", "")
         evidence = source_info(direct_url) if direct_url else {"tier": "C", "blocked": True}
         initial_evidence = [{"url": direct_url, "tier": evidence.get("tier", "C")}] if direct_url else []
-        if disposition == "candidate" and (record.get("isDigestItem") or evidence.get("blocked") or not evidence_sources_qualified(record, initial_evidence)):
+        # For these consequential action signals, a direct publisher domain
+        # and a listing headline alone are not verified action evidence. Route
+        # even A-grade sources through the normal body/semantic verification.
+        action_verification = bool(object_action_signals(record))
+        if disposition == "candidate" and (action_verification or record.get("isDigestItem") or evidence.get("blocked") or not evidence_sources_qualified(record, initial_evidence)):
             reasons.append("discovery_only_needs_evidence_upgrade")
+            if action_verification:
+                reasons.append("object_action_requires_original_verification")
             disposition = "needs_verification"
         if disposition == "candidate":
             disposition = "evidence_qualified"
