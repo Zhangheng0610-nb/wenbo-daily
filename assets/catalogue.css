@@ -1,16 +1,16 @@
 body.product-page.catalogue-page {
-  --bg: #efefe9;
-  --card: #fafaf5;
-  --text: #252b27;
-  --muted: #55615a;
-  --accent: #31594c;
-  --tag-bg: #e4ebe1;
-  --border: #cfd5cb;
-  --catalogue-rule: #aab9ad;
-  --catalogue-tint: #e2e9df;
-  --catalogue-action: #22493d;
-  --catalogue-action-hover: #18392f;
-  --catalogue-action-text: #f8fbf5;
+  --bg: #eef1f4;
+  --card: #fafbfd;
+  --text: #202b3a;
+  --muted: #526174;
+  --accent: #344f73;
+  --tag-bg: #e5eaf1;
+  --border: #cdd5df;
+  --catalogue-rule: #a7b6c8;
+  --catalogue-tint: #e2e8f0;
+  --catalogue-action: #294465;
+  --catalogue-action-hover: #1d3450;
+  --catalogue-action-text: #f8fafc;
   --catalogue-gutter: clamp(14px, 3.9vw, 48px);
   --catalogue-max: 1200px;
   --catalogue-serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif;
@@ -21,17 +21,17 @@ body.product-page.catalogue-page {
 
 @media (prefers-color-scheme: dark) {
   body.product-page.catalogue-page {
-    --bg: #1e2421;
-    --card: #252d28;
-    --text: #edf1e9;
-    --muted: #b5c1b8;
-    --accent: #a9c9b8;
-    --tag-bg: #2c3a31;
-    --border: #3c4a41;
-    --catalogue-rule: #5f7567;
-    --catalogue-tint: #2b3b32;
-    --catalogue-action: #386052;
-    --catalogue-action-hover: #416d5d;
+    --bg: #141e2b;
+    --card: #1d2939;
+    --text: #edf2f8;
+    --muted: #b5c0cf;
+    --accent: #a9c5e7;
+    --tag-bg: #29394d;
+    --border: #3d4c60;
+    --catalogue-rule: #61758d;
+    --catalogue-tint: #283b52;
+    --catalogue-action: #37577b;
+    --catalogue-action-hover: #45688e;
   }
 }
 

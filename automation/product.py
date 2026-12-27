@@ -38,6 +38,24 @@ def safe_url(value):
     return ''
 
 
+# The analytical dashboards keep their own calibrated chart/contrast palette.
+# Reading destinations share one local preference across all paths.
+FIXED_CHART_PAGES = {'command-center/index.html', 'heatmap.html', 'digital-trends.html'}
+PALETTES = (('navy', '深蓝灰'), ('ink', '黑白灰'), ('paper', '暖纸色'), ('wine', '绛红灰'))
+
+
+def palette_control():
+    choices = ''.join(
+        f'<button type="button" data-palette="{key}" aria-pressed="{str(key == "navy").lower()}">'
+        f'<span class="palette-swatch" aria-hidden="true"></span>{name}</button>'
+        for key, name in PALETTES
+    )
+    return ('<details class="site-palette" hidden><summary aria-label="选择网站配色">配色</summary>'
+            '<div class="site-palette__panel" aria-label="网站配色">'
+            '<p>主题配色</p>' + choices +
+            '<small>本浏览器记住选择 · 跟随系统明暗</small></div></details>')
+
+
 def catalogue_header(prefix, path, active):
     links = ''.join(
         f'<a href="{prefix}{url}"'
@@ -59,6 +77,7 @@ def catalogue_header(prefix, path, active):
       <summary>栏目</summary>
       <nav aria-label="移动端栏目">{links}</nav>
     </details>
+    {palette_control()}
   </div>
 </header>'''
 
@@ -76,6 +95,19 @@ def decorate(html, path):
     elif path == 'index.html' and '<main class="home-main"' in html:
         catalogue = ('home-page', 'home.css')
     prefix = '../' * (len(Path(path).parts) - 1)
+    themed = path not in FIXED_CHART_PAGES
+    palette_head = ''
+    if themed:
+        # Version both assets, and initialise in the head before body paint.
+        for name, attr in (('palette.css', 'href'), ('palette.js', 'src')):
+            href = f'{prefix}assets/{name}'
+            versioned = f'{href}?v={css_version(name)}'
+            if attr == 'href':
+                html = re.sub(r'<link rel="stylesheet" href="' + re.escape(href) + r'(?:\?v=[0-9a-f]+)?">', '', html)
+                palette_head += f'<link rel="stylesheet" href="{versioned}">'
+            else:
+                html = re.sub(r'<script src="' + re.escape(href) + r'(?:\?v=[0-9a-f]+)?"></script>', '', html)
+                palette_head += f'<script src="{versioned}"></script>'
     active = 'archive.html' if path.startswith('reports/') else path
     if path == 'intern.html':
         active = 'jobs.html'
@@ -95,7 +127,7 @@ def decorate(html, path):
         nav = catalogue_header(prefix, path, active)
     else:
         links = ''.join(f'<a href="{prefix}{url}"' + (' aria-current="page"' if active == url else '') + f'>{label}</a>' for url, label in NAV)
-        nav = f'<div class="product-bar" data-product-shell><a class="skip-link" href="#product-main">跳到正文</a><a class="product-brand" href="{prefix}index.html">文博<span>DAILY</span></a><nav aria-label="全站导航">{links}</nav></div>'
+        nav = f'<div class="product-bar" data-product-shell><a class="skip-link" href="#product-main">跳到正文</a><a class="product-brand" href="{prefix}index.html">文博<span>DAILY</span></a><nav aria-label="全站导航">{links}</nav>{palette_control() if themed else ""}</div>'
 
     if 'data-product-shell' in html:
         html = re.sub(r'(href="(?:\.\./)*assets/product\.css)(?:\?v=[0-9a-f]+)?(")',
@@ -103,9 +135,12 @@ def decorate(html, path):
         if catalogue:
             html = re.sub(r'<(header|div)\b[^>]*\bdata-product-shell[^>]*>.*?</\1>',
                           lambda _: nav, html, count=1, flags=re.S)
-            return html.replace('</head>', ''.join(style_links) + '</head>', 1)
-        return re.sub(r'<nav aria-label="全站导航">.*?</nav>',
-                      lambda match: '<nav aria-label="全站导航">' + links + '</nav>', html, count=1, flags=re.S)
+            return html.replace('</head>', ''.join(style_links) + palette_head + '</head>', 1)
+        html = re.sub(r'<details class="site-palette"[^>]*>.*?</details>', '', html, count=1, flags=re.S)
+        html = re.sub(r'<nav aria-label="全站导航">.*?</nav>',
+                      lambda match: '<nav aria-label="全站导航">' + links + '</nav>' + (palette_control() if themed else ''),
+                      html, count=1, flags=re.S)
+        return html.replace('</head>', palette_head + '</head>', 1)
     head = f'<link rel="stylesheet" href="{prefix}assets/product.css?v={asset_version}"><script src="{prefix}assets/product.js" defer></script><script src="{prefix}assets/reader.js" defer></script><link rel="alternate" type="application/rss+xml" title="每日文博资讯" href="{prefix}feed.xml">'
     canonical = ORIGIN + ('/' if path == 'index.html' else '/' + path)
     if 'rel="canonical"' not in html:
@@ -113,7 +148,7 @@ def decorate(html, path):
     if 'name="description"' not in html:
         title = re.search(r'<title>(.*?)</title>', html, re.S)
         head += '<meta name="description" content="' + escape(re.sub('<[^>]+>', '', title[1]) if title else '文博资讯与行业机会', quote=True) + '">'
-    html = html.replace('</head>', head + '\n' + (''.join(style_links) if catalogue else '') + '</head>', 1)
+    html = html.replace('</head>', head + '\n' + (''.join(style_links) if catalogue else '') + palette_head + '</head>', 1)
     html = re.sub(r'<body([^>]*)>', lambda m: '<body' + m[1] + '>' + nav, html, count=1)
     # An existing main retains its layout and receives the skip target.
     if '<main' in html:

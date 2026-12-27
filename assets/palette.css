@@ -1,0 +1,108 @@
+/* Reading palettes. Data charts keep their own semantic colors. */
+html[data-wenbo-theme] {
+  --theme-bg:#eef1f4; --theme-card:#fafbfd; --theme-text:#202b3a;
+  --theme-muted:#526174; --theme-accent:#344f73; --theme-tag:#e5eaf1;
+  --theme-border:#cdd5df; --theme-rule:#a7b6c8; --theme-tint:#e2e8f0;
+  --theme-action:#294465; --theme-hover:#1d3450; --theme-on-action:#f8fafc;
+  background:var(--theme-bg);
+}
+html[data-wenbo-theme="ink"] {
+  --theme-bg:#f0f0f0; --theme-card:#fff; --theme-text:#232323;
+  --theme-muted:#595959; --theme-accent:#414141; --theme-tag:#e9e9e9;
+  --theme-border:#d2d2d2; --theme-rule:#ababab; --theme-tint:#e8e8e8;
+  --theme-action:#303030; --theme-hover:#151515; --theme-on-action:#fff;
+}
+html[data-wenbo-theme="paper"] {
+  --theme-bg:#f4efe6; --theme-card:#fffaf0; --theme-text:#332b23;
+  --theme-muted:#716052; --theme-accent:#80502a; --theme-tag:#eee3d4;
+  --theme-border:#d9cbbb; --theme-rule:#bca58b; --theme-tint:#eee1cf;
+  --theme-action:#704722; --theme-hover:#543418; --theme-on-action:#fffaf0;
+}
+html[data-wenbo-theme="wine"] {
+  --theme-bg:#f3eef0; --theme-card:#fffafb; --theme-text:#30252a;
+  --theme-muted:#66565e; --theme-accent:#813e50; --theme-tag:#efe1e5;
+  --theme-border:#d9cbd0; --theme-rule:#bd9ea8; --theme-tint:#eedee4;
+  --theme-action:#713548; --theme-hover:#542536; --theme-on-action:#fffafa;
+}
+@media(prefers-color-scheme:dark) {
+  html[data-wenbo-theme] {
+    --theme-bg:#141e2b; --theme-card:#1d2939; --theme-text:#edf2f8;
+    --theme-muted:#b5c0cf; --theme-accent:#a9c5e7; --theme-tag:#29394d;
+    --theme-border:#3d4c60; --theme-rule:#61758d; --theme-tint:#283b52;
+    --theme-action:#37577b; --theme-hover:#45688e; --theme-on-action:#f8fafc;
+  }
+  html[data-wenbo-theme="ink"] {
+    --theme-bg:#161616; --theme-card:#222; --theme-text:#f1f1f1;
+    --theme-muted:#bcbcbc; --theme-accent:#ddd; --theme-tag:#303030;
+    --theme-border:#494949; --theme-rule:#747474; --theme-tint:#2d2d2d;
+    --theme-action:#555; --theme-hover:#606060; --theme-on-action:#fff;
+  }
+  html[data-wenbo-theme="paper"] {
+    --theme-bg:#231d17; --theme-card:#302820; --theme-text:#f7eddd;
+    --theme-muted:#c8b8a5; --theme-accent:#e2b17c; --theme-tag:#403327;
+    --theme-border:#594839; --theme-rule:#89735b; --theme-tint:#3e3023;
+    --theme-action:#715032; --theme-hover:#805c3a; --theme-on-action:#fff7eb;
+  }
+  html[data-wenbo-theme="wine"] {
+    --theme-bg:#261b21; --theme-card:#33262c; --theme-text:#faedf2;
+    --theme-muted:#d0bac4; --theme-accent:#edb3c5; --theme-tag:#45313a;
+    --theme-border:#59424d; --theme-rule:#92707f; --theme-tint:#482f3b;
+    --theme-action:#754258; --theme-hover:#855267; --theme-on-action:#fff5f8;
+  }
+}
+html[data-wenbo-theme] body.product-page {
+  --bg:var(--theme-bg); --card:var(--theme-card); --text:var(--theme-text);
+  --muted:var(--theme-muted); --accent:var(--theme-accent); --tag-bg:var(--theme-tag);
+  --border:var(--theme-border); --catalogue-rule:var(--theme-rule);
+  --catalogue-tint:var(--theme-tint); --catalogue-action:var(--theme-action);
+  --catalogue-action-hover:var(--theme-hover); --catalogue-action-text:var(--theme-on-action);
+  background:var(--bg); color:var(--text);
+}
+html[data-wenbo-theme] .product-bar nav a[aria-current] {
+  background:var(--theme-action); color:var(--theme-on-action);
+}
+.site-palette[hidden] { display:none; }
+.site-palette { position:relative; flex:0 0 auto; z-index:60; }
+.site-palette summary {
+  display:flex; align-items:center; gap:6px; min-height:44px;
+  padding:0 4px; color:var(--text); font-size:14px; font-weight:550;
+  white-space:nowrap; cursor:pointer; list-style:none;
+}
+.site-palette summary::-webkit-details-marker { display:none; }
+.site-palette summary::before {
+  content:""; width:12px; height:12px; flex:none; border:1px solid var(--accent);
+  border-radius:50%; background:linear-gradient(135deg,var(--accent) 50%,var(--card) 50%);
+}
+.site-palette summary:hover { color:var(--accent); }
+.site-palette__panel {
+  position:absolute; z-index:60; inset-inline-end:0; top:calc(100% + 4px);
+  width:200px; padding:12px; border:1px solid var(--border);
+  border-top:2px solid var(--accent); background:var(--card); color:var(--text);
+  box-shadow:0 10px 30px rgb(0 0 0 / 12%); border-radius:4px;
+}
+.site-palette__panel p { margin:0 0 6px; color:var(--muted); font-size:12px; }
+.site-palette__panel button {
+  display:flex; align-items:center; gap:10px; width:100%; min-height:44px;
+  padding:7px 8px; border:1px solid transparent; border-radius:4px;
+  font:inherit; font-size:14px; text-align:start; color:var(--text);
+  background:transparent; cursor:pointer;
+}
+.site-palette__panel button:is(:hover,[aria-pressed="true"]) {
+  background:var(--tag-bg); border-color:var(--border);
+}
+.site-palette__panel button[aria-pressed="true"]::after {
+  content:"✓"; margin-inline-start:auto; color:var(--accent); font-weight:700;
+}
+.site-palette__panel small { display:block; color:var(--muted); font-size:11px; margin-top:8px; line-height:1.4; }
+.palette-swatch { display:block; width:28px; height:21px; flex:none; border:1px solid #8889; border-radius:3px; }
+[data-palette="navy"] .palette-swatch { background:linear-gradient(90deg,#344f73 50%,#e2e8f0 50%); }
+[data-palette="ink"] .palette-swatch { background:linear-gradient(90deg,#303030 50%,#e8e8e8 50%); }
+[data-palette="paper"] .palette-swatch { background:linear-gradient(90deg,#80502a 50%,#eee1cf 50%); }
+[data-palette="wine"] .palette-swatch { background:linear-gradient(90deg,#813e50 50%,#eedee4 50%); }
+.product-bar { position:relative; }
+@media(max-width:600px) {
+  .product-bar .site-palette { position:absolute; right:0; top:6px; }
+  .catalogue-page .site-header__inner { gap:clamp(3px,1vw,9px); }
+  .catalogue-page .site-palette summary { font-size:13px; gap:4px; padding-inline:4px; }
+}
+@media print { .site-palette { display:none!important; } }
