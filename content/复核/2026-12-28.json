@@ -3,8 +3,8 @@
   "date": "2026-12-28",
   "runType": "supplemental_discovery_editorial_review",
   "revisionType": "same_day_editorial_revision",
-  "replayedAt": "2026-12-28T13:51:21+08:00",
-  "replayCutoff": "2026-12-28T13:51:21+08:00",
+  "replayedAt": "2026-12-28T13:54:59+08:00",
+  "replayCutoff": "2026-12-28T13:54:59+08:00",
   "baseDiscoveryAuditPath": "content/发现/2026-12-28.json",
   "baseDiscoveryAuditHashMode": "lf-normalized-v1",
   "baseDiscoveryAuditSha256": "a63206c46f69ab32a79282b44e89c17ebae7f16a8310ab72be2164ceca1819c2",
@@ -366,6 +366,114 @@
       "success": true,
       "returnedResultCount": 1,
       "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.thepaper.cn/newsDetail_forward_34796367",
+      "executedAt": "2026-12-28T09:52:57+08:00",
+      "backend": "independent_web_source_read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.bjnews.com.cn/detail/1798339490129327.html",
+      "executedAt": "2026-12-28T09:52:57+08:00",
+      "backend": "independent_web_source_read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:http://www.ncha.gov.cn/art/2026/12/25/art_722_206592.html",
+      "executedAt": "2026-12-28T09:52:57+08:00",
+      "backend": "independent_web_source_read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.bmy.com.cn/news/news/3426.html",
+      "executedAt": "2026-12-28T09:52:57+08:00",
+      "backend": "independent_web_source_read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.tj.gov.cn/sy/tjxw/202612/t20261227_7696306.html",
+      "executedAt": "2026-12-28T09:52:57+08:00",
+      "backend": "independent_web_source_read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.chinanews.com/cul/2026/12-27/10755639.shtml",
+      "executedAt": "2026-12-28T09:52:57+08:00",
+      "backend": "independent_web_source_read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www3.xinhuanet.com/20261225/242da5002fd542d5b9381ced4bfbfb2b/c.html",
+      "executedAt": "2026-12-28T09:52:57+08:00",
+      "backend": "independent_web_source_read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.sovraintendenzaroma.it/content/dal-26-dicembre-2026-aprono-al-pubblico-i-grottoni-del-campidoglio",
+      "executedAt": "2026-12-28T09:52:57+08:00",
+      "backend": "independent_web_source_read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.khaosodenglish.com/featured/2026/12/25/newly-discovered-lintel-in-korat-shows-krishna-subduing-serpent-king-kaliya/",
+      "executedAt": "2026-12-28T09:52:57+08:00",
+      "backend": "independent_web_source_read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.pref.gunma.jp/site/houdou/786929.html",
+      "executedAt": "2026-12-28T09:52:57+08:00",
+      "backend": "independent_web_source_read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://naukatv.ru/news/ermitazh_pokazal_glavnye_arkheologicheskie_nakhodki_2026_goda",
+      "executedAt": "2026-12-28T09:52:57+08:00",
+      "backend": "independent_web_source_read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.interfax.ru/culture/1138746",
+      "executedAt": "2026-12-28T09:52:57+08:00",
+      "backend": "independent_web_source_read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
     }
   ],
   "supplementalDiscoveryRecords": [
@@ -532,6 +640,162 @@
       "supplementalTriage": "rejected",
       "supplementalTriageReason": "与12月24日金边阶段成果发布为同一事件，已合并新华社正文作辅证。",
       "discoveredVia": "automated_source_scan"
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_34796367",
+      "title": "上海嘉定就秋霞圃历史捐赠藏品去向发布调查通报",
+      "publishedDate": "2026-12-27",
+      "publisher": "澎湃新闻",
+      "scope": "domestic",
+      "discoverySource": "独立原文复核",
+      "discoveredVia": "web_search",
+      "discoveredAt": "2026-12-28T09:52:57+08:00",
+      "discoveryQuery": "open:https://www.thepaper.cn/newsDetail_forward_34796367",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+    },
+    {
+      "url": "https://www.bjnews.com.cn/detail/1798339490129327.html",
+      "title": "上海嘉定就秋霞圃历史捐赠藏品去向发布调查通报",
+      "publishedDate": "2026-12-27",
+      "publisher": "新京报",
+      "scope": "domestic",
+      "discoverySource": "独立原文复核",
+      "discoveredVia": "web_search",
+      "discoveredAt": "2026-12-28T09:52:57+08:00",
+      "discoveryQuery": "open:https://www.bjnews.com.cn/detail/1798339490129327.html",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+    },
+    {
+      "url": "http://www.ncha.gov.cn/art/2026/12/25/art_722_206592.html",
+      "title": "文物行业3个团队、5名个人获国家级专业技能表彰",
+      "publishedDate": "2026-12-25",
+      "publisher": "国家文物局",
+      "scope": "domestic",
+      "discoverySource": "独立原文复核",
+      "discoveredVia": "web_search",
+      "discoveredAt": "2026-12-28T09:52:57+08:00",
+      "discoveryQuery": "open:http://www.ncha.gov.cn/art/2026/12/25/art_722_206592.html",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+    },
+    {
+      "url": "https://www.bmy.com.cn/news/news/3426.html",
+      "title": "文物行业3个团队、5名个人获国家级专业技能表彰",
+      "publishedDate": "2026-12-24",
+      "publisher": "秦始皇帝陵博物院",
+      "scope": "domestic",
+      "discoverySource": "独立原文复核",
+      "discoveredVia": "web_search",
+      "discoveredAt": "2026-12-28T09:52:57+08:00",
+      "discoveryQuery": "open:https://www.bmy.com.cn/news/news/3426.html",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+    },
+    {
+      "url": "https://www.tj.gov.cn/sy/tjxw/202612/t20261227_7696306.html",
+      "title": "国家海洋博物馆发布文创IP矩阵",
+      "publishedDate": "2026-12-27",
+      "publisher": "天津市人民政府转载天津日报",
+      "scope": "domestic",
+      "discoverySource": "独立原文复核",
+      "discoveredVia": "web_search",
+      "discoveredAt": "2026-12-28T09:52:57+08:00",
+      "discoveryQuery": "open:https://www.tj.gov.cn/sy/tjxw/202612/t20261227_7696306.html",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+    },
+    {
+      "url": "https://www.chinanews.com/cul/2026/12-27/10755639.shtml",
+      "title": "中国美术馆莫朴艺术与文献展举行开幕式",
+      "publishedDate": "2026-12-27",
+      "publisher": "中国新闻网",
+      "scope": "domestic",
+      "discoverySource": "独立原文复核",
+      "discoveredVia": "web_search",
+      "discoveredAt": "2026-12-28T09:52:57+08:00",
+      "discoveryQuery": "open:https://www.chinanews.com/cul/2026/12-27/10755639.shtml",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+    },
+    {
+      "url": "https://www3.xinhuanet.com/20261225/242da5002fd542d5b9381ced4bfbfb2b/c.html",
+      "title": "首都博物馆规划2027年跨区域借展，斯基泰与湘西文物纳入年度安排",
+      "publishedDate": "2026-12-25",
+      "publisher": "新华社",
+      "scope": "domestic",
+      "discoverySource": "独立原文复核",
+      "discoveredVia": "web_search",
+      "discoveredAt": "2026-12-28T09:52:57+08:00",
+      "discoveryQuery": "open:https://www3.xinhuanet.com/20261225/242da5002fd542d5b9381ced4bfbfb2b/c.html",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "不同日期的独立年度规划动作，排除已刊单次特展内容。"
+    },
+    {
+      "url": "https://www.sovraintendenzaroma.it/content/dal-26-dicembre-2026-aprono-al-pubblico-i-grottoni-del-campidoglio",
+      "title": "罗马卡比托利欧地下历史空间部分区域首次开放",
+      "publishedDate": "2026-12-23",
+      "publisher": "罗马文化遗产监管机构",
+      "scope": "international",
+      "discoverySource": "独立原文复核",
+      "discoveredVia": "web_search",
+      "discoveredAt": "2026-12-28T09:52:57+08:00",
+      "discoveryQuery": "open:https://www.sovraintendenzaroma.it/content/dal-26-dicembre-2026-aprono-al-pubblico-i-grottoni-del-campidoglio",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+    },
+    {
+      "url": "https://www.khaosodenglish.com/featured/2026/12/25/newly-discovered-lintel-in-korat-shows-krishna-subduing-serpent-king-kaliya/",
+      "title": "泰国呵叻地区出土砂岩门楣移交国家博物馆保存",
+      "publishedDate": "2026-12-25",
+      "publisher": "Khaosod English",
+      "scope": "international",
+      "discoverySource": "独立原文复核",
+      "discoveredVia": "web_search",
+      "discoveredAt": "2026-12-28T09:52:57+08:00",
+      "discoveryQuery": "open:https://www.khaosodenglish.com/featured/2026/12/25/newly-discovered-lintel-in-korat-shows-krishna-subduing-serpent-king-kaliya/",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+    },
+    {
+      "url": "https://www.pref.gunma.jp/site/houdou/786929.html",
+      "title": "日本群马县公布宇津野、有濑遗址积石冢古坟新发现",
+      "publishedDate": "2026-12-22",
+      "publisher": "群马县文化遗产课",
+      "scope": "international",
+      "discoverySource": "独立原文复核",
+      "discoveredVia": "web_search",
+      "discoveredAt": "2026-12-28T09:52:57+08:00",
+      "discoveryQuery": "open:https://www.pref.gunma.jp/site/houdou/786929.html",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+    },
+    {
+      "url": "https://naukatv.ru/news/ermitazh_pokazal_glavnye_arkheologicheskie_nakhodki_2026_goda",
+      "title": "俄罗斯国立艾尔米塔什博物馆介绍2026年考古调查新成果",
+      "publishedDate": "2026-12-25",
+      "publisher": "Наука ТВ",
+      "scope": "international",
+      "discoverySource": "独立原文复核",
+      "discoveredVia": "web_search",
+      "discoveredAt": "2026-12-28T09:52:57+08:00",
+      "discoveryQuery": "open:https://naukatv.ru/news/ermitazh_pokazal_glavnye_arkheologicheskie_nakhodki_2026_goda",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+    },
+    {
+      "url": "https://www.interfax.ru/culture/1138746",
+      "title": "俄罗斯国立艾尔米塔什博物馆介绍2026年考古调查新成果",
+      "publishedDate": "2026-12-24",
+      "publisher": "Interfax",
+      "scope": "international",
+      "discoverySource": "独立原文复核",
+      "discoveredVia": "web_search",
+      "discoveredAt": "2026-12-28T09:52:57+08:00",
+      "discoveryQuery": "open:https://www.interfax.ru/culture/1138746",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
     }
   ],
   "highAndMediumPriorityReview": [
@@ -699,14 +963,14 @@
   ],
   "evidenceQualification": {
     "status": "completed",
-    "method": "保留固定入口与常规检索审计，独立检索并逐条回读入选正文、时间和动作。",
+    "method": "保留本机正式复核；并入上午独立原文核验的九件不同事件；相同事件按本机版本保留。",
     "automaticResolverStatus": "原例行运行证据回溯长时间未产出，回退采集保留真实入口和RSS查询，由人工逐条完成出版证据回读。"
   },
   "finalEditorialPool": {
     "status": "completed",
-    "rawQualifiedEvents": 19,
-    "canonicalUniqueEvents": 19,
-    "editoriallyReviewed": 19,
+    "rawQualifiedEvents": 28,
+    "canonicalUniqueEvents": 28,
+    "editoriallyReviewed": 28,
     "events": [
       {
         "eventId": "event-b8d9c8be5ae6",
@@ -2032,7 +2296,515 @@
         ],
         "finalEditorialDecision": "deferred",
         "finalEditorialReason": "已核原文公布入选及2025年开园，报告只称近日，待核省文旅厅正式公布日期。"
+      },
+      {
+        "eventId": "event-bec9f015badd",
+        "title": "上海嘉定就秋霞圃历史捐赠藏品去向发布调查通报",
+        "representativeTitle": "上海嘉定就秋霞圃历史捐赠藏品去向发布调查通报",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34796367",
+        "publishedDate": "2026-12-27",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 2,
+        "sourceDomains": [
+          "www.thepaper.cn"
+        ],
+        "publisherDomains": [
+          "thepaper.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness",
+          "manual_original_source_review"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-27"
+          ],
+          "sourceTypes": [
+            "professional_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "B",
+        "evidenceTierAfterUpgrade": "B",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "name": "澎湃新闻",
+            "publisher": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34796367",
+            "tier": "B",
+            "articleVerified": true,
+            "sourceRelationship": "reporting",
+            "publishedDate": "2026-12-27",
+            "verifiedAt": "2026-12-28T09:52:57+08:00",
+            "verificationMethod": "公开原文/机构公告回读，逐项核对动作、日期、正文；未登记来源仅为本次文章级核验"
+          },
+          {
+            "name": "新京报",
+            "publisher": "新京报",
+            "url": "https://www.bjnews.com.cn/detail/1798339490129327.html",
+            "tier": "B",
+            "articleVerified": true,
+            "sourceRelationship": "reporting",
+            "publishedDate": "2026-12-27",
+            "verifiedAt": "2026-12-28T09:52:57+08:00",
+            "verificationMethod": "公开原文/机构公告回读，逐项核对动作、日期、正文；未登记来源仅为本次文章级核验"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "上海嘉定就秋霞圃历史捐赠藏品去向发布调查通报",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34796367",
+            "publishedDate": "2026-12-27",
+            "discoveredVia": "independent-web-source-read",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "open:https://www.thepaper.cn/newsDetail_forward_34796367",
+            "queryFamily": "independent-source-review",
+            "sourceDomain": "www.thepaper.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "thepaper.cn"
+          }
+        ],
+        "manual": true,
+        "topic": "文物管理 · 上海",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+      },
+      {
+        "eventId": "event-be37330c51f8",
+        "title": "文物行业3个团队、5名个人获国家级专业技能表彰",
+        "representativeTitle": "文物行业3个团队、5名个人获国家级专业技能表彰",
+        "url": "http://www.ncha.gov.cn/art/2026/12/25/art_722_206592.html",
+        "publishedDate": "2026-12-25",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 2,
+        "sourceDomains": [
+          "ncha.gov.cn",
+          "www.ncha.gov.cn"
+        ],
+        "publisherDomains": [
+          "ncha.gov.cn"
+        ],
+        "freshnessTier": "backfill_3_7d",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 22,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "backfill_freshness",
+          "manual_original_source_review"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": true
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-25"
+          ],
+          "sourceTypes": [
+            "official_institution"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "name": "国家文物局",
+            "publisher": "国家文物局",
+            "url": "http://www.ncha.gov.cn/art/2026/12/25/art_722_206592.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "publishedDate": "2026-12-25",
+            "verifiedAt": "2026-12-28T09:52:57+08:00",
+            "verificationMethod": "公开原文/机构公告回读，逐项核对动作、日期、正文；未登记来源仅为本次文章级核验"
+          },
+          {
+            "name": "秦始皇帝陵博物院",
+            "publisher": "秦始皇帝陵博物院",
+            "url": "https://www.bmy.com.cn/news/news/3426.html",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "reporting",
+            "publishedDate": "2026-12-24",
+            "verifiedAt": "2026-12-28T09:52:57+08:00",
+            "verificationMethod": "公开原文/机构公告回读，逐项核对动作、日期、正文；未登记来源仅为本次文章级核验"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "文物行业3个集体、5名个人被授予全国杰出专业技术团队、全国技术能手称号",
+            "url": "http://www.ncha.gov.cn/art/2026/12/25/art_722_206592.html",
+            "publishedDate": "2026-12-25",
+            "discoveredVia": "ncha-wenwu-news",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "ncha.gov.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "ncha.gov.cn"
+          },
+          {
+            "title": "文物行业3个集体、5名个人被授予全国杰出专业技术团队、全国技术能手称号",
+            "url": "http://www.ncha.gov.cn/art/2026/12/25/art_722_206592.html",
+            "publishedDate": "2026-12-25",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "国家文物局固定源监测",
+            "sourceDomain": "www.ncha.gov.cn",
+            "sourcePublisherUrl": "http://www.ncha.gov.cn/art/2026/12/25/art_722_206592.html",
+            "duplicateStatus": "same_day_duplicate",
+            "duplicateOrigin": "same_url_fixed_panel_radar",
+            "notes": "固定源语义标签：政策行业",
+            "monitoringRecordId": "operational-20261225-ncha-0028-22206592html",
+            "monitoringPath": "content/监测/2026-12-25.json",
+            "originalSourceUrl": "http://www.ncha.gov.cn/art/2026/12/25/art_722_206592.html",
+            "monitoringScope": "national",
+            "monitoringLocationTier": "national",
+            "monitoringPrimaryProvince": "",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "ncha.gov.cn"
+          }
+        ],
+        "manual": true,
+        "topic": "行业人才 · 全国",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+      },
+      {
+        "eventId": "event-8804f8e23892",
+        "title": "国家海洋博物馆发布文创IP矩阵",
+        "representativeTitle": "国家海洋博物馆发布文创IP矩阵",
+        "url": "https://www.tj.gov.cn/sy/tjxw/202612/t20261227_7696306.html",
+        "publishedDate": "2026-12-27",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "www.tj.gov.cn"
+        ],
+        "publisherDomains": [
+          "tj.gov.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness",
+          "manual_original_source_review"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-27"
+          ],
+          "sourceTypes": [
+            "official_institution"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "name": "天津市人民政府转载天津日报",
+            "publisher": "天津市人民政府转载天津日报",
+            "url": "https://www.tj.gov.cn/sy/tjxw/202612/t20261227_7696306.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "publishedDate": "2026-12-27",
+            "verifiedAt": "2026-12-28T09:52:57+08:00",
+            "verificationMethod": "公开原文/机构公告回读，逐项核对动作、日期、正文；未登记来源仅为本次文章级核验"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "国家海洋博物馆发布文创IP矩阵",
+            "url": "https://www.tj.gov.cn/sy/tjxw/202612/t20261227_7696306.html",
+            "publishedDate": "2026-12-27",
+            "discoveredVia": "independent-web-source-read",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "open:https://www.tj.gov.cn/sy/tjxw/202612/t20261227_7696306.html",
+            "queryFamily": "independent-source-review",
+            "sourceDomain": "www.tj.gov.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "tj.gov.cn"
+          }
+        ],
+        "manual": true,
+        "topic": "文创 · 天津",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+      },
+      {
+        "eventId": "event-21c44f9d4029",
+        "title": "中国美术馆莫朴艺术与文献展举行开幕式",
+        "representativeTitle": "中国美术馆莫朴艺术与文献展举行开幕式",
+        "url": "https://www.chinanews.com/cul/2026/12-27/10755639.shtml",
+        "publishedDate": "2026-12-27",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "editorialPriorityScore": 65,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "manual_original_source_review"
+        ],
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceSources": [
+          {
+            "name": "中国新闻网",
+            "publisher": "中国新闻网",
+            "url": "https://www.chinanews.com/cul/2026/12-27/10755639.shtml",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "publishedDate": "2026-12-27",
+            "verifiedAt": "2026-12-28T09:52:57+08:00",
+            "verificationMethod": "公开原文/机构公告回读，逐项核对动作、日期、正文；未登记来源仅为本次文章级核验"
+          }
+        ],
+        "manual": true,
+        "topic": "展览 · 北京",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+      },
+      {
+        "eventId": "event-13e196b34006",
+        "title": "首都博物馆规划2027年跨区域借展，斯基泰与湘西文物纳入年度安排",
+        "representativeTitle": "首都博物馆规划2027年跨区域借展，斯基泰与湘西文物纳入年度安排",
+        "url": "https://www3.xinhuanet.com/20261225/242da5002fd542d5b9381ced4bfbfb2b/c.html",
+        "publishedDate": "2026-12-25",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "editorialPriorityScore": 65,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "manual_original_source_review"
+        ],
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceSources": [
+          {
+            "name": "新华社",
+            "publisher": "新华社",
+            "url": "https://www3.xinhuanet.com/20261225/242da5002fd542d5b9381ced4bfbfb2b/c.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "publishedDate": "2026-12-25",
+            "verifiedAt": "2026-12-28T09:52:57+08:00",
+            "verificationMethod": "公开原文/机构公告回读，逐项核对动作、日期、正文；未登记来源仅为本次文章级核验"
+          }
+        ],
+        "manual": true,
+        "topic": "博物馆运营 · 北京",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "不同日期的独立年度规划动作，排除已刊单次特展内容。"
+      },
+      {
+        "eventId": "event-c24a2bc3dbf9",
+        "title": "罗马卡比托利欧地下历史空间部分区域首次开放",
+        "representativeTitle": "罗马卡比托利欧地下历史空间部分区域首次开放",
+        "url": "https://www.sovraintendenzaroma.it/content/dal-26-dicembre-2026-aprono-al-pubblico-i-grottoni-del-campidoglio",
+        "publishedDate": "2026-12-23",
+        "scope": "international",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "editorialPriorityScore": 65,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "manual_original_source_review"
+        ],
+        "evidenceTierAfterUpgrade": "provisional_B",
+        "evidenceSources": [
+          {
+            "name": "罗马文化遗产监管机构",
+            "publisher": "罗马文化遗产监管机构",
+            "url": "https://www.sovraintendenzaroma.it/content/dal-26-dicembre-2026-aprono-al-pubblico-i-grottoni-del-campidoglio",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "publishedDate": "2026-12-23",
+            "verifiedAt": "2026-12-28T09:52:57+08:00",
+            "verificationMethod": "公开原文/机构公告回读，逐项核对动作、日期、正文；未登记来源仅为本次文章级核验"
+          }
+        ],
+        "manual": true,
+        "topic": "遗产开放 · 意大利",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+      },
+      {
+        "eventId": "event-ea2362f08f74",
+        "title": "泰国呵叻地区出土砂岩门楣移交国家博物馆保存",
+        "representativeTitle": "泰国呵叻地区出土砂岩门楣移交国家博物馆保存",
+        "url": "https://www.khaosodenglish.com/featured/2026/12/25/newly-discovered-lintel-in-korat-shows-krishna-subduing-serpent-king-kaliya/",
+        "publishedDate": "2026-12-25",
+        "scope": "international",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "editorialPriorityScore": 65,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "manual_original_source_review"
+        ],
+        "evidenceTierAfterUpgrade": "provisional_B",
+        "evidenceSources": [
+          {
+            "name": "Khaosod English",
+            "publisher": "Khaosod English",
+            "url": "https://www.khaosodenglish.com/featured/2026/12/25/newly-discovered-lintel-in-korat-shows-krishna-subduing-serpent-king-kaliya/",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "reporting",
+            "publishedDate": "2026-12-25",
+            "verifiedAt": "2026-12-28T09:52:57+08:00",
+            "verificationMethod": "公开原文/机构公告回读，逐项核对动作、日期、正文；未登记来源仅为本次文章级核验"
+          }
+        ],
+        "manual": true,
+        "topic": "文物保护 · 泰国",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+      },
+      {
+        "eventId": "event-b9445ca032c6",
+        "title": "日本群马县公布宇津野、有濑遗址积石冢古坟新发现",
+        "representativeTitle": "日本群马县公布宇津野、有濑遗址积石冢古坟新发现",
+        "url": "https://www.pref.gunma.jp/site/houdou/786929.html",
+        "publishedDate": "2026-12-22",
+        "scope": "international",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "editorialPriorityScore": 65,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "manual_original_source_review"
+        ],
+        "evidenceTierAfterUpgrade": "provisional_B",
+        "evidenceSources": [
+          {
+            "name": "群马县文化遗产课",
+            "publisher": "群马县文化遗产课",
+            "url": "https://www.pref.gunma.jp/site/houdou/786929.html",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "reporting",
+            "publishedDate": "2026-12-22",
+            "verifiedAt": "2026-12-28T09:52:57+08:00",
+            "verificationMethod": "公开原文/机构公告回读，逐项核对动作、日期、正文；未登记来源仅为本次文章级核验"
+          }
+        ],
+        "manual": true,
+        "topic": "考古发现 · 日本",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
+      },
+      {
+        "eventId": "event-94a9e2472fd8",
+        "title": "俄罗斯国立艾尔米塔什博物馆介绍2026年考古调查新成果",
+        "representativeTitle": "俄罗斯国立艾尔米塔什博物馆介绍2026年考古调查新成果",
+        "url": "https://naukatv.ru/news/ermitazh_pokazal_glavnye_arkheologicheskie_nakhodki_2026_goda",
+        "publishedDate": "2026-12-25",
+        "scope": "international",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 2,
+        "editorialPriorityScore": 65,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "manual_original_source_review"
+        ],
+        "evidenceTierAfterUpgrade": "provisional_B",
+        "evidenceSources": [
+          {
+            "name": "Наука ТВ",
+            "publisher": "Наука ТВ",
+            "url": "https://naukatv.ru/news/ermitazh_pokazal_glavnye_arkheologicheskie_nakhodki_2026_goda",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "reporting",
+            "publishedDate": "2026-12-25",
+            "verifiedAt": "2026-12-28T09:52:57+08:00",
+            "verificationMethod": "公开原文/机构公告回读，逐项核对动作、日期、正文；未登记来源仅为本次文章级核验"
+          },
+          {
+            "name": "Interfax",
+            "publisher": "Interfax",
+            "url": "https://www.interfax.ru/culture/1138746",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "reporting",
+            "publishedDate": "2026-12-24",
+            "verifiedAt": "2026-12-28T09:52:57+08:00",
+            "verificationMethod": "公开原文/机构公告回读，逐项核对动作、日期、正文；未登记来源仅为本次文章级核验"
+          }
+        ],
+        "manual": true,
+        "topic": "考古研究 · 俄罗斯",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "近七日有具体行业动作，已核原文、日期和事实，未将转载或同一事件重复收录。"
       }
     ]
+  },
+  "supplementalCloudAudit": {
+    "path": "audit/cloud-recovery-discovery-2026-12-28.json",
+    "sha256": "4d2d92c8ff0f5d17fa096bd547da6844181e53f7f9c2414d79588c498aa8a07a",
+    "note": "上午云端的有界独立查漏证据，非另一个最终编辑池；本机正式发现审计原样保留。"
   }
 }

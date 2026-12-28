@@ -810,6 +810,381 @@
         "application"
       ],
       "note": "馆方工作机会页面直接链接六个实习岗位和邮件投递说明，未列关闭日期及当前剩余空缺。"
+    },
+    {
+      "jobId": "job-d117cc62b6f253",
+      "signature": "1d448d78dc138f28cd381e9fe734273846f8f952c618e4f1d0847bc53dfe7237",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "人社局公告核对4个专业技术岗位，12月28日17时截止及微信人才考试报名方法；未操作微信系统。"
+    },
+    {
+      "jobId": "job-de20090cffc20b",
+      "signature": "be654d3724c7c0dc3ae54d0abc26aa7e2d0e2610136c4958f0b1417608f2e189",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "人社局公告核对4个专业技术岗位，12月28日17时截止及微信人才考试报名方法；未操作微信系统。"
+    },
+    {
+      "jobId": "job-8500920bcb7796",
+      "signature": "cf4b46275b48c10c3b2fbca07f0beb46580ebff8dc94662020258fef6492961e",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "人社局公告核对4个专业技术岗位，12月28日17时截止及微信人才考试报名方法；未操作微信系统。"
+    },
+    {
+      "jobId": "job-c6a48da6298c64",
+      "signature": "8672342d88a3c2d9f2fef19386ed544e68d41d457b7cc393e0b81973982ad120",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "人社局公告核对4个专业技术岗位，12月28日17时截止及微信人才考试报名方法；未操作微信系统。"
+    },
+    {
+      "jobId": "job-f7cff97724bfbe",
+      "signature": "adac905a981177fad64452cccac228b41d90e3c76abe2aadb5a8c30c92a1eb11",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/27/3648/470269983222784",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "C级粉笔复载支持计划12月31日截止、现场或邮件报名，招聘额满即止，未核实原发布方或实时名额。"
+    },
+    {
+      "jobId": "job-3a92dfda7b887f",
+      "signature": "4967ecae8a343b710a76e60f31b5e9b8770dd04d9bac74a5531631450c4b869e",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方官网仍列本岗位及12月31日截止、简历发送邮箱；未确认实时录用名额。"
+    },
+    {
+      "jobId": "job-758d14fd2f8a97",
+      "signature": "a9005e1f53f13a16d0d220a5e0fc6e6d734e9e0d8b0b273b98f1a29853f0aa01",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方官网仍列本岗位及12月31日截止、简历发送邮箱；未确认实时录用名额。"
+    },
+    {
+      "jobId": "job-63de234195a580",
+      "signature": "c11fd6dacd7dadbada9ef6215b243c37efa739fa160fbeeaadf197c9c194cc9e",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方官网仍列本岗位及12月31日截止、简历发送邮箱；未确认实时录用名额。"
+    },
+    {
+      "jobId": "job-a2b9b20f7676a1",
+      "signature": "778489ff207c7d4a6863e0f96a36a8aab5e03d878291e698b715a7b22434af1e",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方官网仍列本岗位及12月31日截止、简历发送邮箱；未确认实时录用名额。"
+    },
+    {
+      "jobId": "job-79c6d04f67911e",
+      "signature": "a15a9051baa3bfa23d96be5db79b811110dee0a372474c5549f6b4e89bccd57a",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方官网仍列本岗位及12月31日截止、简历发送邮箱；未确认实时录用名额。"
+    },
+    {
+      "jobId": "job-2bba67645cfc7b",
+      "signature": "847e167360f19a2f7478061f13046f30a6ffaa022a67af76b0b6169222d91e11",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.gaoxiaojob.com/job/detail/2288774.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "高校人才网2026年8月4日2人招聘详情支持12月31日及邮寄、邮件双途径；同一轮另一复载注明17时，以收件时间、额满即止；未核实具体余量。"
+    },
+    {
+      "jobId": "job-b9d2867d0e78af",
+      "signature": "4d279de2edd8a781ede6ad96702a2c3f20c0e3380051be12ab4119a3b0d82120",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "unavailable",
+      "sourceUrl": "https://whhlyt.hunan.gov.cn/whhlyt/xxgk2019/xxgkml/rsgz/202612/t20261201_34116137.html",
+      "method": "public_web_extraction",
+      "fields": [],
+      "note": "政府公告12月1日仅继续A01；原简章12月31日17时截止，但续招入口未能读取，第三方显示12月8日结束，不能确认当前窗口。"
+    },
+    {
+      "jobId": "job-a96a9f0aa26f31",
+      "signature": "d82d0c5e8d8220228bfb67915809a459a68ad1a8cc4f214b2c7879016e852476",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://fenbi.com/page/fenxiaozhaokaodetail/26/0/467173599631360",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "粉笔复载支持三个岗位、12月31日前落实聘用即关闭、报名邮箱及材料；未核实实时空缺。"
+    },
+    {
+      "jobId": "job-98555e52023a21",
+      "signature": "378f8d526522534497f6a89119d8c127c569e2b2a4da328e398fd6509afc9241",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "第三方详细公告支持五个方向1月5日截止及相应投递邮箱，原发布方及实时名额未核。"
+    },
+    {
+      "jobId": "job-652dda22854cbb",
+      "signature": "47471979f6c42df5a15f329e67d1c4e6ed363e3815522e865cfa6cf4ac65b3f8",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "第三方详细公告支持五个方向1月5日截止及相应投递邮箱，原发布方及实时名额未核。"
+    },
+    {
+      "jobId": "job-5aa180a6589d94",
+      "signature": "f876ec949ed0a5a18be99d50635bd7fa36bf22dbbb14842c1f48f785d0e1aba3",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "第三方详细公告支持五个方向1月5日截止及相应投递邮箱，原发布方及实时名额未核。"
+    },
+    {
+      "jobId": "job-c4333166f89331",
+      "signature": "50caf7e92deb6e0269aaba909e7e5a06dc7c2f23c4445fbcc0eb9aeca91f99b6",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "第三方详细公告支持五个方向1月5日截止及相应投递邮箱，原发布方及实时名额未核。"
+    },
+    {
+      "jobId": "job-bca2b66249cdca",
+      "signature": "186a4176db60838db0a6eda991b5270e532ec0117dbcb65ae14f79a36262231f",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413030400",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "第三方详细公告支持五个方向1月5日截止及相应投递邮箱，原发布方及实时名额未核。"
+    },
+    {
+      "jobId": "job-994f0ed7608ade",
+      "signature": "3fe8ce0112f75a8bb530f3d34f51f33c6d6e39e06e952813b94ad6565bbaa807",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.bidcenter.com.cn/newscontent-457203970-1.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "C级复载支持12月30日、报名表和邮件附自我介绍视频；未核实原发布方及实时余量。"
+    },
+    {
+      "jobId": "job-77013f8f41c7ff",
+      "signature": "26e303f41a5a549357d4f456dcf0d987f29ed82285c9cabccda1865c51599fc9",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://zel.huaian.gov.cn/col/11780_866853/art/17934624/1793605952959Y0nyZEOd.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官网公告支持12月31日及线下或邮件报名，志愿服务招募。"
+    },
+    {
+      "jobId": "job-9c8d1783bf7d23",
+      "signature": "fcff1eddbfcee5ebed39c1f2401ac368d1877a02c34ba4e7e93bb66b512b27f2",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.sina.cn/news/detail/5364375852679527.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方认证微博11月12日原始发布，支持12月31日截止、邮箱及2名研究志愿岗位；非8月份旧轮次，未核实时余量。"
+    },
+    {
+      "jobId": "job-3e0b50d02a5756",
+      "signature": "dbb070ce0e5ed3c46e81430003632036cd6eeda9fcf4716e3e8e580ca3b46e6f",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://anhui.gemu.cn/zhaokao/158159.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "C级完整招聘复载支持12月31日截止、报名表和投递邮箱，列有原官网公告及附件入口；原官网未能读取，不代表仍有名额。"
+    },
+    {
+      "jobId": "job-1c620389a6893a",
+      "signature": "78e6c421057b02ba197133cb0981deb294201a8cc23f3c161c76c0eeb54ec1c6",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://csm.sse.com.cn/news/list/c/c_20261224_10842086.shtml",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方公告支持1月10日截止及邮件，人数有限先到先得，未核实时名额。"
+    },
+    {
+      "jobId": "job-9078bf00070a92",
+      "signature": "ecb72d36fbb9df71868cdf58a0880bf5babb4656f3f29d6d6ae6cef78728034f",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.hainanmuseum.org/hnbwgcms/info/4911",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方公告支持1月9日或10日任选一天现场9:20—11:20交表；尚未开始。非在校学生。"
+    },
+    {
+      "jobId": "job-a84c863f50d194",
+      "signature": "ec35604eb520bad5580a567afa5ebd2aec2bb0d7b82de9f286b1011675822f9a",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.cstm.org.cn/zyz/tzgg/art/2026/art_87c35a13c7054cc7960a6268d9328e13.html",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "官网12月4日公告明确持续开放、官方二维码及电子表格邮件，志愿服务招募。无固定截止日。"
+    },
+    {
+      "jobId": "job-cabcc5af4a34c4",
+      "signature": "3dd737b7c64e11db1c267fbb2acb441e6fb065d93be5e938ecdef1dd3af21819",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rockbundartmuseum.org/join-us",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方官网存在长期志愿、实习说明与查询或报名邮件，未列具体批次及实时缺额。"
+    },
+    {
+      "jobId": "job-157ad0e346500e",
+      "signature": "73d6f603e50ae289df371871b0ca97a375e146bc294390dd446a6145c197f6ad",
+      "checkedAt": "2026-12-28T01:44:00+00:00",
+      "reviewAfter": "2026-12-31T01:44:00+00:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rockbundartmuseum.org/join-us",
+      "method": "public_web_extraction",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方官网存在长期志愿、实习说明与查询或报名邮件，未列具体批次及实时缺额。"
     }
   ]
 }
