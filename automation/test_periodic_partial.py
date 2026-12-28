@@ -10,7 +10,7 @@ from unittest.mock import patch
 
 from automation import generate_periodic_reports as generator
 from automation import validate_periodic_reports as validator
-from automation.periodic_reports import build_periodic_html, build_periodic_model
+from automation.periodic_reports import _item_card, build_periodic_html, build_periodic_model
 
 
 def fixtures():
@@ -90,6 +90,42 @@ class PartialPeriods(unittest.TestCase):
                 html_path.write_text(html.replace("部分覆盖：", "本地预览："))
                 self.assertIn("public partial coverage", " ".join(validator.validate(kind, key, path, html_path)))
             return model
+
+    def test_periodic_source_display_does_not_claim_daily_source_absent(self):
+        # Real December 22 source types, plus empty and blocked-only controls.
+        c_url = "https://manhattanda.org/d-a-bragg-announces-return-of-24-antiquities-to-the-people-of-six-countries/"
+        a_url = "https://www.iccrom.org/news/african-heritage-artisans-mark-milestone-iccrom%E2%80%99s-transformative-capacity-building-programme"
+        blocked_url = "https://www.toutiao.com/test-periodic-secret"
+        source_lists = [
+            [{"name": "Manhattan DA", "url": c_url}],
+            [],
+            [{"name": "ICCROM", "url": a_url}],
+            [{"name": "Blocked source", "url": blocked_url}],
+        ]
+        rows = [{"date": "2026-12-22", "international": [
+            {"id": f"item{i}", "title": f"Source display {i}", "sources": sources}
+            for i, sources in enumerate(source_lists, 1)
+        ]}]
+        for kind, key in [("weekly", "2026-12-27"), ("monthly", "2026-12")]:
+            with self.subTest(kind=kind):
+                model = build_periodic_model(rows, kind, key, allow_partial=True)
+                self.assertEqual(model["metrics"]["publishedEvents"], 4)
+                self.assertEqual(model["metrics"]["coveredDays"], 1)
+                self.assertEqual([len(item["sources"]) for item in model["items"]], [0, 0, 1, 0])
+                self.assertEqual(len(model["evidence"]), 1)
+                self.assertEqual(model["evidence"][0]["sources"][0]["url"], a_url)
+                self.assertNotIn(blocked_url, json.dumps(model))
+                for item in model["items"]:
+                    card = _item_card(item)
+                    self.assertIn("对应日报" if not item["sources"] else "证据：", card)
+                    self.assertNotIn("暂无可回溯原始来源", card)
+                    self.assertNotIn(c_url, card)
+                    self.assertNotIn(blocked_url, card)
+                    if item["sources"]:
+                        self.assertIn(a_url, card)
+                        self.assertNotIn("本期未列出原始来源直链", card)
+                    else:
+                        self.assertIn("本期未列出原始来源直链", card)
 
     def test_next_sunday_uses_only_actual_daily_issues(self):
         self.public_lanes("weekly", "2026-12-20", date(2026, 12, 20), 1)

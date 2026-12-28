@@ -361,7 +361,10 @@ def _item_card(row, *, highlight=False, include_why=False):
     tags = " ".join(f'<span class="periodic-tag">{html.escape(tag)}</span>' for tag in row.get("tags", [])[:3])
     sources = " ".join(_source_link(source) for source in row.get("sources", [])[:3])
     why_html = f'<p class="periodic-why"><strong>为什么值得注意：</strong>{html.escape(row.get("whyImportant", ""))}</p>' if include_why and row.get("whyImportant") else ""
-    sources_html = f'<p class="periodic-sources">证据：{sources}</p>' if sources else '<p class="periodic-sources muted">暂无可回溯原始来源</p>'
+    # An empty promoted-source list does not imply that the daily issue
+    # has no original source. Keep the A/B gate and describe only the
+    # links displayed here, including for blocked and genuinely empty lists.
+    sources_html = f'<p class="periodic-sources">证据：{sources}</p>' if sources else '<p class="periodic-sources muted">本期未列出原始来源直链；相关记录见对应日报。</p>'
     return f'''<article class="{cls}">
   <div class="periodic-item-head"><span class="periodic-topic">{html.escape(row.get("topic", ""))}</span><span class="periodic-date">{html.escape(row.get("date", ""))}</span></div>
   <h3>{html.escape(row.get("title", ""))}</h3>
