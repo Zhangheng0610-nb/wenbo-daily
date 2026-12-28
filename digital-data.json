@@ -1,50 +1,50 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "source": "国家文物局官网「文物新闻」栏目",
  "range": {
   "start": "2021-01-01",
-  "end": "2026-12-27"
+  "end": "2026-12-28"
  },
  "stats": {
-  "total": 286,
+  "total": 288,
   "title_hit": 26,
-  "digest_extra": 652,
+  "digest_extra": 654,
   "levels": {
-   "core": 227,
+   "core": 229,
    "ext": 12,
    "tech": 47
   },
-  "digest_articles": 516,
-  "unique_source_pages": 168,
-  "source_article_total": 13813,
-  "source_unique_pages": 4815,
-  "overall_share": 3.49,
+  "digest_articles": 517,
+  "unique_source_pages": 169,
+  "source_article_total": 13814,
+  "source_unique_pages": 4816,
+  "overall_share": 3.51,
   "topic_unique_counts": {
-   "数字保护与数字采集": 86,
+   "数字保护与数字采集": 87,
    "AI、三维扫描与科技考古": 80,
    "数字展览与沉浸式体验": 84,
    "数字博物馆与公共服务": 30,
-   "数字档案、数据库与知识平台": 50,
+   "数字档案、数据库与知识平台": 51,
    "数字传播与国际交流": 13
   },
-  "classified_article_count": 237,
+  "classified_article_count": 239,
   "unclassified_article_count": 49,
-  "matched_record_count": 286,
-  "content_item_count": 286,
-  "digest_content_item_count": 248,
+  "matched_record_count": 288,
+  "content_item_count": 288,
+  "digest_content_item_count": 250,
   "standalone_content_item_count": 38,
-  "digital_source_pages": 168,
-  "digest_source_pages": 130,
+  "digital_source_pages": 169,
+  "digest_source_pages": 131,
   "standalone_source_pages": 38,
   "topic_content_item_counts": {
-   "数字保护与数字采集": 86,
+   "数字保护与数字采集": 87,
    "AI、三维扫描与科技考古": 80,
    "数字展览与沉浸式体验": 84,
    "数字博物馆与公共服务": 30,
-   "数字档案、数据库与知识平台": 50,
+   "数字档案、数据库与知识平台": 51,
    "数字传播与国际交流": 13
   },
-  "classified_content_item_count": 237,
+  "classified_content_item_count": 239,
   "unclassified_content_item_count": 49
  },
  "quality": {
@@ -53,10 +53,10 @@
   "note": "关键词只负责纳入趋势库；页面按六类行业方向展示。主数据 articles 按原文URL聚合，保留关键词、方向与摘编命中片段；unique_count按原文URL去重，share按国家文物局全部文物新闻原文URL计算。",
   "topic_taxonomy": "六类行业方向和趋势按 content_items 统计；source_pages 仅用于来源页和 page-level 占比；同一摘编父页的不同条目不会继承彼此方向。",
   "incremental_update_mode": "recent source-page scan",
-  "last_incremental_scan_at": "2026-12-27T13:15:49+08:00",
+  "last_incremental_scan_at": "2026-12-28T10:04:35+08:00",
   "last_incremental_scan_window": {
-   "start": "2026-12-14",
-   "end": "2026-12-27"
+   "start": "2026-12-15",
+   "end": "2026-12-28"
   }
  },
  "topic_info": [
@@ -5385,6 +5385,50 @@
    "from_digest": false,
    "digest_title": "",
    "evidence_snippet": "…质更少，制墨工艺更为精细考究；通过多模态表征系统剖析绢帛质地、颜料成分及保存状况，并推进字形整理和专用字库建设，探索借助人工智能开展视觉识别与字形匹配，辅助文字释读与残片比对。 面向三卷“合璧”的新局面，受国家文物局指定开展第一卷保护研究并负责期间临时保管的湖南省博物馆，正稳步推进各项工作，一条从“精细守护”到“纵深阐释”的路径清晰铺展。 在基础保护层面，馆…",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/12/27/art_722_206622.html#digest-8b9c85a00f69",
+   "display_title": "安徽建立“大思政课”馆校协同育人实践基地",
+   "source_url": "/art/2026/12/27/art_722_206622.html",
+   "source_page_title": "一周文物动态摘编（12.19-12.26）",
+   "is_digest_item": true,
+   "t": "安徽建立“大思政课”馆校协同育人实践基地",
+   "d": "2026-12-27",
+   "u": "/art/2026/12/27/art_722_206622.html",
+   "l": "core",
+   "w": "数字化",
+   "topics": [
+    "数字档案、数据库与知识平台"
+   ],
+   "matched_keywords": [
+    "数字化"
+   ],
+   "from_digest": true,
+   "digest_title": "安徽建立“大思政课”馆校协同育人实践基地",
+   "evidence_snippet": "…学签署合作共建协议，挂牌共建“大思政课”馆校协同育人实践基地。活动当天，安徽博物院宣教专员与合肥八中思政教师协同授课，双方以安徽博物院镇馆之宝铸客大鼎为载体，开展“鼎传安邦”馆校双师同上一课活动。未来，双方将围绕课程开发、实践教学基地建设、课题项目联合研究、数字化教育资源共建共享等开展合作，持续开发“博物馆里的思政课”系列校本课程，搭建“博物云课堂”资源库。",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/12/27/art_722_206622.html#digest-bef2f8fdfe8e",
+   "display_title": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+   "source_url": "/art/2026/12/27/art_722_206622.html",
+   "source_page_title": "一周文物动态摘编（12.19-12.26）",
+   "is_digest_item": true,
+   "t": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+   "d": "2026-12-27",
+   "u": "/art/2026/12/27/art_722_206622.html",
+   "l": "core",
+   "w": "数字化",
+   "topics": [
+    "数字保护与数字采集"
+   ],
+   "matched_keywords": [
+    "数字化"
+   ],
+   "from_digest": true,
+   "digest_title": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+   "evidence_snippet": "…训班在河南洛阳举办，来自乌兹别克斯坦费尔干纳国立大学“乌兹别克斯坦—中国”联合考古系的师生，在洛阳开展田野考古技术实训。实训班旨在依托洛阳田野考古实践资源，为乌方考古专业师生提供中国田野考古技术方法的系统训练，课程分为田野考古理论与方法、文物保护与修复、测绘与数字化记录三个模块，采取理论讲解、案例分析与实操训练相结合的方式开展教学，辅以文物活化利用成果观摩。",
    "admission_reason": "strong-body"
   }
  ],
@@ -11885,13 +11929,13 @@
   },
   {
    "key": "2026-12",
-   "count": 6,
-   "content_item_count": 6,
-   "source_page_count": 6,
-   "unique_count": 6,
-   "source_count": 22,
-   "source_unique_count": 22,
-   "share": 27.27,
+   "count": 8,
+   "content_item_count": 8,
+   "source_page_count": 7,
+   "unique_count": 7,
+   "source_count": 23,
+   "source_unique_count": 23,
+   "share": 30.43,
    "items": [
     {
      "content_item_id": "/art/2026/12/1/art_722_206209.html",
@@ -12017,6 +12061,44 @@
      "u": "/art/2026/12/25/art_722_206615.html",
      "t": "八十载流失终“合璧”——子弹库战国帛书归来记",
      "l": "tech"
+    },
+    {
+     "content_item_id": "/art/2026/12/27/art_722_206622.html#digest-8b9c85a00f69",
+     "display_title": "安徽建立“大思政课”馆校协同育人实践基地",
+     "source_url": "/art/2026/12/27/art_722_206622.html",
+     "source_page_title": "一周文物动态摘编（12.19-12.26）",
+     "digest_title": "安徽建立“大思政课”馆校协同育人实践基地",
+     "is_digest_item": true,
+     "evidence_snippet": "…学签署合作共建协议，挂牌共建“大思政课”馆校协同育人实践基地。活动当天，安徽博物院宣教专员与合肥八中思政教师协同授课，双方以安徽博物院镇馆之宝铸客大鼎为载体，开展“鼎传安邦”馆校双师同上一课活动。未来，双方将围绕课程开发、实践教学基地建设、课题项目联合研究、数字化教育资源共建共享等开展合作，持续开发“博物馆里的思政课”系列校本课程，搭建“博物云课堂”资源库。",
+     "matched_keywords": [
+      "数字化"
+     ],
+     "topics": [
+      "数字档案、数据库与知识平台"
+     ],
+     "d": "2026-12-27",
+     "u": "/art/2026/12/27/art_722_206622.html",
+     "t": "安徽建立“大思政课”馆校协同育人实践基地",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/27/art_722_206622.html#digest-bef2f8fdfe8e",
+     "display_title": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+     "source_url": "/art/2026/12/27/art_722_206622.html",
+     "source_page_title": "一周文物动态摘编（12.19-12.26）",
+     "digest_title": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+     "is_digest_item": true,
+     "evidence_snippet": "…训班在河南洛阳举办，来自乌兹别克斯坦费尔干纳国立大学“乌兹别克斯坦—中国”联合考古系的师生，在洛阳开展田野考古技术实训。实训班旨在依托洛阳田野考古实践资源，为乌方考古专业师生提供中国田野考古技术方法的系统训练，课程分为田野考古理论与方法、文物保护与修复、测绘与数字化记录三个模块，采取理论讲解、案例分析与实操训练相结合的方式开展教学，辅以文物活化利用成果观摩。",
+     "matched_keywords": [
+      "数字化"
+     ],
+     "topics": [
+      "数字保护与数字采集"
+     ],
+     "d": "2026-12-27",
+     "u": "/art/2026/12/27/art_722_206622.html",
+     "t": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+     "l": "core"
     }
    ]
   }
@@ -21259,13 +21341,13 @@
   },
   {
    "key": "2026-W52",
-   "count": 2,
-   "content_item_count": 2,
-   "source_page_count": 2,
-   "unique_count": 2,
-   "source_count": 7,
-   "source_unique_count": 7,
-   "share": 28.57,
+   "count": 4,
+   "content_item_count": 4,
+   "source_page_count": 3,
+   "unique_count": 3,
+   "source_count": 8,
+   "source_unique_count": 8,
+   "share": 37.5,
    "items": [
     {
      "content_item_id": "/art/2026/12/21/art_722_206546.html",
@@ -21304,6 +21386,44 @@
      "u": "/art/2026/12/25/art_722_206615.html",
      "t": "八十载流失终“合璧”——子弹库战国帛书归来记",
      "l": "tech"
+    },
+    {
+     "content_item_id": "/art/2026/12/27/art_722_206622.html#digest-8b9c85a00f69",
+     "display_title": "安徽建立“大思政课”馆校协同育人实践基地",
+     "source_url": "/art/2026/12/27/art_722_206622.html",
+     "source_page_title": "一周文物动态摘编（12.19-12.26）",
+     "digest_title": "安徽建立“大思政课”馆校协同育人实践基地",
+     "is_digest_item": true,
+     "evidence_snippet": "…学签署合作共建协议，挂牌共建“大思政课”馆校协同育人实践基地。活动当天，安徽博物院宣教专员与合肥八中思政教师协同授课，双方以安徽博物院镇馆之宝铸客大鼎为载体，开展“鼎传安邦”馆校双师同上一课活动。未来，双方将围绕课程开发、实践教学基地建设、课题项目联合研究、数字化教育资源共建共享等开展合作，持续开发“博物馆里的思政课”系列校本课程，搭建“博物云课堂”资源库。",
+     "matched_keywords": [
+      "数字化"
+     ],
+     "topics": [
+      "数字档案、数据库与知识平台"
+     ],
+     "d": "2026-12-27",
+     "u": "/art/2026/12/27/art_722_206622.html",
+     "t": "安徽建立“大思政课”馆校协同育人实践基地",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/27/art_722_206622.html#digest-bef2f8fdfe8e",
+     "display_title": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+     "source_url": "/art/2026/12/27/art_722_206622.html",
+     "source_page_title": "一周文物动态摘编（12.19-12.26）",
+     "digest_title": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+     "is_digest_item": true,
+     "evidence_snippet": "…训班在河南洛阳举办，来自乌兹别克斯坦费尔干纳国立大学“乌兹别克斯坦—中国”联合考古系的师生，在洛阳开展田野考古技术实训。实训班旨在依托洛阳田野考古实践资源，为乌方考古专业师生提供中国田野考古技术方法的系统训练，课程分为田野考古理论与方法、文物保护与修复、测绘与数字化记录三个模块，采取理论讲解、案例分析与实操训练相结合的方式开展教学，辅以文物活化利用成果观摩。",
+     "matched_keywords": [
+      "数字化"
+     ],
+     "topics": [
+      "数字保护与数字采集"
+     ],
+     "d": "2026-12-27",
+     "u": "/art/2026/12/27/art_722_206622.html",
+     "t": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+     "l": "core"
     }
    ]
   }
@@ -45257,6 +45377,56 @@
      "l": "tech"
     }
    ]
+  },
+  {
+   "key": "2026-12-27",
+   "count": 2,
+   "content_item_count": 2,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 1,
+   "source_unique_count": 1,
+   "share": 100.0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/27/art_722_206622.html#digest-8b9c85a00f69",
+     "display_title": "安徽建立“大思政课”馆校协同育人实践基地",
+     "source_url": "/art/2026/12/27/art_722_206622.html",
+     "source_page_title": "一周文物动态摘编（12.19-12.26）",
+     "digest_title": "安徽建立“大思政课”馆校协同育人实践基地",
+     "is_digest_item": true,
+     "evidence_snippet": "…学签署合作共建协议，挂牌共建“大思政课”馆校协同育人实践基地。活动当天，安徽博物院宣教专员与合肥八中思政教师协同授课，双方以安徽博物院镇馆之宝铸客大鼎为载体，开展“鼎传安邦”馆校双师同上一课活动。未来，双方将围绕课程开发、实践教学基地建设、课题项目联合研究、数字化教育资源共建共享等开展合作，持续开发“博物馆里的思政课”系列校本课程，搭建“博物云课堂”资源库。",
+     "matched_keywords": [
+      "数字化"
+     ],
+     "topics": [
+      "数字档案、数据库与知识平台"
+     ],
+     "d": "2026-12-27",
+     "u": "/art/2026/12/27/art_722_206622.html",
+     "t": "安徽建立“大思政课”馆校协同育人实践基地",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/27/art_722_206622.html#digest-bef2f8fdfe8e",
+     "display_title": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+     "source_url": "/art/2026/12/27/art_722_206622.html",
+     "source_page_title": "一周文物动态摘编（12.19-12.26）",
+     "digest_title": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+     "is_digest_item": true,
+     "evidence_snippet": "…训班在河南洛阳举办，来自乌兹别克斯坦费尔干纳国立大学“乌兹别克斯坦—中国”联合考古系的师生，在洛阳开展田野考古技术实训。实训班旨在依托洛阳田野考古实践资源，为乌方考古专业师生提供中国田野考古技术方法的系统训练，课程分为田野考古理论与方法、文物保护与修复、测绘与数字化记录三个模块，采取理论讲解、案例分析与实操训练相结合的方式开展教学，辅以文物活化利用成果观摩。",
+     "matched_keywords": [
+      "数字化"
+     ],
+     "topics": [
+      "数字保护与数字采集"
+     ],
+     "d": "2026-12-27",
+     "u": "/art/2026/12/27/art_722_206622.html",
+     "t": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+     "l": "core"
+    }
+   ]
   }
  ],
  "by_year": [
@@ -45312,13 +45482,13 @@
   },
   {
    "key": "2026",
-   "count": 71,
-   "content_item_count": 71,
-   "source_page_count": 40,
-   "unique_count": 40,
-   "source_count": 588,
-   "source_unique_count": 328,
-   "share": 12.2
+   "count": 73,
+   "content_item_count": 73,
+   "source_page_count": 41,
+   "unique_count": 41,
+   "source_count": 589,
+   "source_unique_count": 329,
+   "share": 12.46
   }
  ],
  "content_items": [
@@ -50547,9 +50717,57 @@
     "AI、三维扫描与科技考古"
    ],
    "is_digest_item": false
+  },
+  {
+   "content_item_id": "/art/2026/12/27/art_722_206622.html#digest-8b9c85a00f69",
+   "display_title": "安徽建立“大思政课”馆校协同育人实践基地",
+   "source_url": "/art/2026/12/27/art_722_206622.html",
+   "source_page_title": "一周文物动态摘编（12.19-12.26）",
+   "digest_title": "安徽建立“大思政课”馆校协同育人实践基地",
+   "date": "2026-12-27",
+   "level": "core",
+   "matched_keywords": [
+    "数字化"
+   ],
+   "evidence_snippet": "…学签署合作共建协议，挂牌共建“大思政课”馆校协同育人实践基地。活动当天，安徽博物院宣教专员与合肥八中思政教师协同授课，双方以安徽博物院镇馆之宝铸客大鼎为载体，开展“鼎传安邦”馆校双师同上一课活动。未来，双方将围绕课程开发、实践教学基地建设、课题项目联合研究、数字化教育资源共建共享等开展合作，持续开发“博物馆里的思政课”系列校本课程，搭建“博物云课堂”资源库。",
+   "topics": [
+    "数字档案、数据库与知识平台"
+   ],
+   "is_digest_item": true
+  },
+  {
+   "content_item_id": "/art/2026/12/27/art_722_206622.html#digest-bef2f8fdfe8e",
+   "display_title": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+   "source_url": "/art/2026/12/27/art_722_206622.html",
+   "source_page_title": "一周文物动态摘编（12.19-12.26）",
+   "digest_title": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+   "date": "2026-12-27",
+   "level": "core",
+   "matched_keywords": [
+    "数字化"
+   ],
+   "evidence_snippet": "…训班在河南洛阳举办，来自乌兹别克斯坦费尔干纳国立大学“乌兹别克斯坦—中国”联合考古系的师生，在洛阳开展田野考古技术实训。实训班旨在依托洛阳田野考古实践资源，为乌方考古专业师生提供中国田野考古技术方法的系统训练，课程分为田野考古理论与方法、文物保护与修复、测绘与数字化记录三个模块，采取理论讲解、案例分析与实操训练相结合的方式开展教学，辅以文物活化利用成果观摩。",
+   "topics": [
+    "数字保护与数字采集"
+   ],
+   "is_digest_item": true
   }
  ],
  "source_pages": [
+  {
+   "source_page_id": "/art/2026/12/27/art_722_206622.html",
+   "source_url": "/art/2026/12/27/art_722_206622.html",
+   "source_page_title": "一周文物动态摘编（12.19-12.26）",
+   "date": "2026-12-27",
+   "is_digest_page": true,
+   "content_item_ids": [
+    "/art/2026/12/27/art_722_206622.html#digest-8b9c85a00f69",
+    "/art/2026/12/27/art_722_206622.html#digest-bef2f8fdfe8e"
+   ],
+   "content_item_count": 2,
+   "digest_content_item_count": 2,
+   "standalone_content_item_count": 0
+  },
   {
    "source_page_id": "/art/2026/12/25/art_722_206615.html",
    "source_url": "/art/2026/12/25/art_722_206615.html",

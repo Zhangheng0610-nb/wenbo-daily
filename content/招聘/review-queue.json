@@ -1,7 +1,7 @@
 {
   "schema": "recruitment-review-queue-v1",
-  "asOf": "2026-12-22",
-  "pendingCount": 89,
+  "asOf": "2026-12-28",
+  "pendingCount": 101,
   "appliedReviewCount": 18,
   "appliedReviews": [
     {
@@ -137,7 +137,7 @@
       "position": "M+博物馆 — 2026—2027 毕业生实习：Curatorial (Hong Kong Visual Culture)",
       "recruitmentBatch": "",
       "announcementTitle": "M+博物馆 — 2026—2027 毕业生实习：Curatorial (Hong Kong Visual Culture)",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "M+毕业生实习",
       "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-2027---Curatorial--Hong-Kong-Visual-Culture-_R6918-4",
       "discoveryQuery": "",
@@ -154,16 +154,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.mplus.org.hk/en/join-the-team/m-internship/",
       "candidateId": "recruit-92f1aec141d1",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-92f1aec141d1",
+          "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-2027---Curatorial--Hong-Kong-Visual-Culture-_R6918-4",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "M+博物馆",
       "position": "M+博物馆 — 2026—2027 毕业生实习：Curatorial (Sigg Visual Art)",
       "recruitmentBatch": "",
       "announcementTitle": "M+博物馆 — 2026—2027 毕业生实习：Curatorial (Sigg Visual Art)",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "M+毕业生实习",
       "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27---Curatorial--Visual-Art---Sigg-_R6919-4",
       "discoveryQuery": "",
@@ -180,16 +186,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.mplus.org.hk/en/join-the-team/m-internship/",
       "candidateId": "recruit-d467da5ec138",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-d467da5ec138",
+          "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27---Curatorial--Visual-Art---Sigg-_R6919-4",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "M+博物馆",
       "position": "M+博物馆 — 2026—2027 毕业生实习：Curatorial (Moving Image)",
       "recruitmentBatch": "",
       "announcementTitle": "M+博物馆 — 2026—2027 毕业生实习：Curatorial (Moving Image)",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "M+毕业生实习",
       "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27----Curatorial--Moving-Image-_R6916-1",
       "discoveryQuery": "",
@@ -206,16 +218,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.mplus.org.hk/en/join-the-team/m-internship/",
       "candidateId": "recruit-05714d85b06d",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-05714d85b06d",
+          "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27----Curatorial--Moving-Image-_R6916-1",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "M+博物馆",
       "position": "M+博物馆 — 2026—2027 毕业生实习：Curatorial (Design and Architecture)",
       "recruitmentBatch": "",
       "announcementTitle": "M+博物馆 — 2026—2027 毕业生实习：Curatorial (Design and Architecture)",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "M+毕业生实习",
       "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-2027---Curatorial--Design-and-Architecture-_R6914-4",
       "discoveryQuery": "",
@@ -232,16 +250,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.mplus.org.hk/en/join-the-team/m-internship/",
       "candidateId": "recruit-c20c8339104f",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-c20c8339104f",
+          "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-2027---Curatorial--Design-and-Architecture-_R6914-4",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "M+博物馆",
       "position": "M+博物馆 — 2026—2027 毕业生实习：Digital Content",
       "recruitmentBatch": "",
       "announcementTitle": "M+博物馆 — 2026—2027 毕业生实习：Digital Content",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "M+毕业生实习",
       "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-2027----Curatorial--Digital-Content-_R6922-4",
       "discoveryQuery": "",
@@ -258,16 +282,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.mplus.org.hk/en/join-the-team/m-internship/",
       "candidateId": "recruit-804b462d8c5e",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-804b462d8c5e",
+          "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-2027----Curatorial--Digital-Content-_R6922-4",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "M+博物馆",
       "position": "M+博物馆 — 2026—2027 毕业生实习：Editorial & Publishing (Publishing)",
       "recruitmentBatch": "",
       "announcementTitle": "M+博物馆 — 2026—2027 毕业生实习：Editorial & Publishing (Publishing)",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "M+毕业生实习",
       "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-2027---Curatorial--Editorial---Publishing---Publishing-_R6923-4",
       "discoveryQuery": "",
@@ -284,16 +314,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.mplus.org.hk/en/join-the-team/m-internship/",
       "candidateId": "recruit-79130d26fd1e",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-79130d26fd1e",
+          "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-2027---Curatorial--Editorial---Publishing---Publishing-_R6923-4",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "M+博物馆",
       "position": "M+博物馆 — 2026—2027 毕业生实习：Learning and Interpretation (Engagement)",
       "recruitmentBatch": "",
       "announcementTitle": "M+博物馆 — 2026—2027 毕业生实习：Learning and Interpretation (Engagement)",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "M+毕业生实习",
       "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27--Curatorial--Learning-and-Interpretation--Engagement--_R6921-4",
       "discoveryQuery": "",
@@ -310,16 +346,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.mplus.org.hk/en/join-the-team/m-internship/",
       "candidateId": "recruit-6b76a68cbe7a",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-6b76a68cbe7a",
+          "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27--Curatorial--Learning-and-Interpretation--Engagement--_R6921-4",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "M+博物馆",
       "position": "M+博物馆 — 2026—2027 毕业生实习：Learning and Interpretation (Interpretation)",
       "recruitmentBatch": "",
       "announcementTitle": "M+博物馆 — 2026—2027 毕业生实习：Learning and Interpretation (Interpretation)",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "M+毕业生实习",
       "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27--Curatorial--Learning-and-Interpretation--Interpretation--_R6920-5",
       "discoveryQuery": "",
@@ -336,16 +378,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.mplus.org.hk/en/join-the-team/m-internship/",
       "candidateId": "recruit-61f9b0e84212",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-61f9b0e84212",
+          "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27--Curatorial--Learning-and-Interpretation--Interpretation--_R6920-5",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "M+博物馆",
       "position": "M+博物馆 — 2026—2027 毕业生实习：Collection, Archives and Library",
       "recruitmentBatch": "",
       "announcementTitle": "M+博物馆 — 2026—2027 毕业生实习：Collection, Archives and Library",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "M+毕业生实习",
       "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27---Collection-and-Exhibition--Collection--Archives---Library-_R6911-4",
       "discoveryQuery": "",
@@ -362,16 +410,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.mplus.org.hk/en/join-the-team/m-internship/",
       "candidateId": "recruit-046b5dbe123f",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-046b5dbe123f",
+          "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27---Collection-and-Exhibition--Collection--Archives---Library-_R6911-4",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "M+博物馆",
       "position": "M+博物馆 — 2026—2027 毕业生实习：Exhibition Design",
       "recruitmentBatch": "",
       "announcementTitle": "M+博物馆 — 2026—2027 毕业生实习：Exhibition Design",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "M+毕业生实习",
       "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27---Collection-and-Exhibition--Design-_R6913-5",
       "discoveryQuery": "",
@@ -388,16 +442,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.mplus.org.hk/en/join-the-team/m-internship/",
       "candidateId": "recruit-d745f607f312",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-d745f607f312",
+          "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27---Collection-and-Exhibition--Design-_R6913-5",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "M+博物馆",
       "position": "M+博物馆 — 2026—2027 毕业生实习：E-commerce and Project",
       "recruitmentBatch": "",
       "announcementTitle": "M+博物馆 — 2026—2027 毕业生实习：E-commerce and Project",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "M+毕业生实习",
       "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27---Museum-Operations--E-commerce-and-Project-_R6915",
       "discoveryQuery": "",
@@ -414,16 +474,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.mplus.org.hk/en/join-the-team/m-internship/",
       "candidateId": "recruit-98a393af457e",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-98a393af457e",
+          "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27---Museum-Operations--E-commerce-and-Project-_R6915",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "M+博物馆",
       "position": "M+博物馆 — 2026—2027 毕业生实习：Visitor Services",
       "recruitmentBatch": "",
       "announcementTitle": "M+博物馆 — 2026—2027 毕业生实习：Visitor Services",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "M+毕业生实习",
       "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27---Museum-Operations--Visitor-Services-_R6917-4",
       "discoveryQuery": "",
@@ -440,16 +506,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.mplus.org.hk/en/join-the-team/m-internship/",
       "candidateId": "recruit-37df221cd74b",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-37df221cd74b",
+          "discoveryUrl": "https://wd3.myworkdaysite.com/recruiting/wkcda/External/job/Hong-Kong/M--Internship-Programme-2026-27---Museum-Operations--Visitor-Services-_R6917-4",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "世博会博物馆",
       "position": "公告岗位待展开",
       "recruitmentBatch": "",
       "announcementTitle": "世博会博物馆 — 实习招募",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "中国陈列展览网文博招聘",
       "discoveryUrl": "https://www.chinaclzl.com/djgz_1/55.html",
       "discoveryQuery": "",
@@ -473,9 +545,15 @@
         "报名时间及方式 简历投递：请将个人简历发送至报名邮箱 （qinya@expo.cn） ，邮件标题为“实习生报名+姓名+院校及专业名称”"
       ],
       "candidateId": "recruit-ab7535399692",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-ab7535399692",
+          "discoveryUrl": "https://www.chinaclzl.com/djgz_1/55.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "首都博物馆",
@@ -501,7 +579,7 @@
       "candidateId": "recruit-0a658ec2dcf6",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "八路军西安办事处纪念馆",
@@ -527,14 +605,14 @@
       "candidateId": "recruit-581b2f0c03a8",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "宝鸡青铜器博物院",
       "position": "宝鸡青铜器博物院2026年暑期志愿者招募公告",
       "recruitmentBatch": "2026年",
       "announcementTitle": "宝鸡青铜器博物院2026年暑期志愿者招募公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "陕西省文物局人事招聘",
       "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202606/t20260611_3646479.html",
       "discoveryQuery": "",
@@ -551,16 +629,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/",
       "candidateId": "recruit-35a8999405c0",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-35a8999405c0",
+          "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202606/t20260611_3646479.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "秦岭博物馆",
       "position": "秦岭博物馆2026年暑期志愿者招募公告",
       "recruitmentBatch": "2026年",
       "announcementTitle": "秦岭博物馆2026年暑期志愿者招募公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "陕西省文物局人事招聘",
       "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202606/t20260622_3649350.html",
       "discoveryQuery": "",
@@ -577,9 +661,15 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/",
       "candidateId": "recruit-4efcee5f0ebe",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-4efcee5f0ebe",
+          "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202606/t20260622_3649350.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "陕西黄河文化博物馆",
@@ -605,7 +695,7 @@
       "candidateId": "recruit-cc6d514a97d2",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -631,7 +721,7 @@
       "candidateId": "recruit-d5073a21d0fb",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-17",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "无锡博物院",
@@ -657,7 +747,7 @@
       "candidateId": "recruit-0cd482091527",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-17",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "青岛市博物馆",
@@ -683,14 +773,14 @@
       "candidateId": "recruit-14e0a824bf23",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-17",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "清华大学艺术博物馆",
       "position": "招募 | 清华艺博公共教育与宣传部实习生招募",
       "recruitmentBatch": "",
       "announcementTitle": "招募 | 清华艺博公共教育与宣传部实习生招募",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "清华艺博招聘须知",
       "discoveryUrl": "https://www.artmuseum.tsinghua.edu.cn/lxwm/zp/zpxz/202609/t20260924_20899.shtml",
       "discoveryQuery": "",
@@ -707,16 +797,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.artmuseum.tsinghua.edu.cn/lxwm/zp/zpxz/",
       "candidateId": "recruit-ac704374988c",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-ac704374988c",
+          "discoveryUrl": "https://www.artmuseum.tsinghua.edu.cn/lxwm/zp/zpxz/202609/t20260924_20899.shtml",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "西安事变纪念馆",
       "position": "西安事变纪念馆2027年度志愿者招募通知",
       "recruitmentBatch": "2027年",
       "announcementTitle": "西安事变纪念馆2027年度志愿者招募通知",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "陕西省文物局人事招聘",
       "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202609/t20260930_3700213.html",
       "discoveryQuery": "",
@@ -733,9 +829,15 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/",
       "candidateId": "recruit-4681fe3c0cde",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-4681fe3c0cde",
+          "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202609/t20260930_3700213.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "中间美术馆",
@@ -761,7 +863,7 @@
       "candidateId": "recruit-c887709d24f3",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -787,7 +889,7 @@
       "candidateId": "recruit-56a5e2986580",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "泰康美术馆",
@@ -813,7 +915,7 @@
       "candidateId": "recruit-e125edfada27",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "娄底市博物馆",
@@ -839,7 +941,7 @@
       "candidateId": "recruit-3224b9ddcbf9",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -865,7 +967,7 @@
       "candidateId": "recruit-88a0612aaa53",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "深圳木星美术馆",
@@ -891,7 +993,7 @@
       "candidateId": "recruit-9d27e2d950e6",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "南京中国科举博物馆",
@@ -919,7 +1021,7 @@
       "candidateId": "recruit-955fb171edac",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -947,7 +1049,7 @@
       "candidateId": "recruit-8e87920cffff",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "敦煌当代美术馆",
@@ -979,7 +1081,7 @@
       ],
       "editorialReviewedAt": "2026-12-22T07:40:25+08:00",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "河北秦皇岛市玻璃博物馆",
@@ -1007,7 +1109,137 @@
       "candidateId": "recruit-451499ece64a",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
+    },
+    {
+      "institution": "中央美术学院美术馆",
+      "position": "中央美术学院美术馆2026年秋季学期实习生招募公告中央美术学院美术馆 CAFA Art Museum",
+      "recruitmentBatch": "2026年",
+      "announcementTitle": "中央美术学院美术馆2026年秋季学期实习生招募公告中央美术学院美术馆 CAFA Art Museum",
+      "discoveredAt": "2026-12-28T13:12:41+08:00",
+      "discoverySource": "Codex网页检索",
+      "discoveryUrl": "https://www.cafamuseum.org/exhibit/newsdetail/4157",
+      "discoveryQuery": "博物馆 美术馆 2026年12月 2027年1月 招聘 实习 学生 就业网",
+      "publishedDate": "",
+      "deadline": "",
+      "targetPage": "intern",
+      "opportunityType": "internship",
+      "verificationSource": "",
+      "verificationStatus": "pending",
+      "verificationPageType": "",
+      "decision": "pending",
+      "decisionReason": "detail_page_verification_required",
+      "missStage": "search_not_recalled",
+      "discoverySourceType": "web_search",
+      "queryFamily": "recruitment-school_employment",
+      "candidateId": "recruit-2aa6f31d78de",
+      "duplicateProvenance": [],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28"
+    },
+    {
+      "institution": "待展开单位",
+      "position": "中国文物报社考古传播中心实习生招募-北京-北京市-国企-2026-实习生-东城区-中国文物报社-粉笔资讯",
+      "recruitmentBatch": "",
+      "announcementTitle": "中国文物报社考古传播中心实习生招募-北京-北京市-国企-2026-实习生-东城区-中国文物报社-粉笔资讯",
+      "discoveredAt": "2026-12-28T13:12:41+08:00",
+      "discoverySource": "Codex网页检索",
+      "discoveryUrl": "https://www.fenbi.com/page/exam-information-detail/470426637069312",
+      "discoveryQuery": "文博人才 2026年12月 招聘 博物馆 考古 实习 after:2026-12-22",
+      "publishedDate": "",
+      "deadline": "",
+      "targetPage": "intern",
+      "opportunityType": "internship",
+      "verificationSource": "",
+      "verificationStatus": "pending",
+      "verificationPageType": "",
+      "decision": "pending",
+      "decisionReason": "detail_page_verification_required",
+      "missStage": "search_not_recalled",
+      "discoverySourceType": "web_search",
+      "queryFamily": "recruitment-registered_radar",
+      "candidateId": "recruit-a3ce7319bde5",
+      "duplicateProvenance": [],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28"
+    },
+    {
+      "institution": "浙江大学艺术与考古博物馆",
+      "position": "2026浙江大学艺术与考古博物馆实习生招募- 杭州本地宝",
+      "recruitmentBatch": "",
+      "announcementTitle": "2026浙江大学艺术与考古博物馆实习生招募- 杭州本地宝",
+      "discoveredAt": "2026-12-28T13:12:41+08:00",
+      "discoverySource": "Codex网页检索",
+      "discoveryUrl": "https://hz.bendibao.com/job/2026123/168639.shtm",
+      "discoveryQuery": "浙江 宁波 杭州 博物馆 文博 2026年12月 2027年1月 招聘 实习 after:2026-12-18",
+      "publishedDate": "",
+      "deadline": "",
+      "targetPage": "intern",
+      "opportunityType": "internship",
+      "verificationSource": "",
+      "verificationStatus": "pending",
+      "verificationPageType": "",
+      "decision": "pending",
+      "decisionReason": "detail_page_verification_required",
+      "missStage": "search_not_recalled",
+      "discoverySourceType": "web_search",
+      "queryFamily": "recruitment-zhejiang_regional",
+      "candidateId": "recruit-c6646a5490fa",
+      "duplicateProvenance": [],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28"
+    },
+    {
+      "institution": "浦东美术馆",
+      "position": "展览执行实习生",
+      "recruitmentBatch": "",
+      "announcementTitle": "展览执行实习生 浦东美术馆实习岗位详情_得早学就创（大学生一站式成长服务平台）",
+      "discoveredAt": "2026-12-28T13:12:41+08:00",
+      "discoverySource": "Codex网页检索",
+      "discoveryUrl": "https://deizao.cn/index/index/shixixq/jobid/321606",
+      "discoveryQuery": "博物馆 美术馆 实习 招募 2026年12月 敦煌当代美术馆 上海 浦东美术馆 策展",
+      "publishedDate": "",
+      "deadline": "",
+      "targetPage": "intern",
+      "opportunityType": "internship",
+      "verificationSource": "",
+      "verificationStatus": "pending",
+      "verificationPageType": "",
+      "decision": "pending",
+      "decisionReason": "第三方详情资料列岗位与工作要求，尚未核实可用投递入口与当前募集状态。",
+      "missStage": "search_not_recalled",
+      "discoverySourceType": "web_search",
+      "queryFamily": "recruitment-internship",
+      "candidateId": "recruit-0ae56c290c29",
+      "duplicateProvenance": [],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28"
+    },
+    {
+      "institution": "邵阳市美术馆",
+      "position": "见习岗位",
+      "recruitmentBatch": "",
+      "announcementTitle": "邵阳市美术馆招聘见习岗位-湖南-邵阳市-事业单位-2026-实习生-邵阳市美术馆-粉笔资讯",
+      "discoveredAt": "2026-12-28T13:12:41+08:00",
+      "discoverySource": "Codex网页检索",
+      "discoveryUrl": "https://fenbi.com/page/exam-information-detail/471040530084864",
+      "discoveryQuery": "博物馆 美术馆 2026年12月 2027年1月 招聘 实习 学生 就业网",
+      "publishedDate": "",
+      "deadline": "",
+      "targetPage": "intern",
+      "opportunityType": "internship",
+      "verificationSource": "",
+      "verificationStatus": "pending",
+      "verificationPageType": "",
+      "decision": "pending",
+      "decisionReason": "detail_page_verification_required",
+      "missStage": "search_not_recalled",
+      "discoverySourceType": "web_search",
+      "queryFamily": "recruitment-school_employment",
+      "candidateId": "recruit-6ccbb5185eb6",
+      "duplicateProvenance": [],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待核验文博机构",
@@ -1033,7 +1265,7 @@
       "candidateId": "recruit-626b72f8a578",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-06",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "云南省文化和旅游厅",
@@ -1061,7 +1293,7 @@
       "candidateId": "recruit-74adcdcd05e2",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-08",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "年渭南市澄城县博物馆",
@@ -1085,7 +1317,7 @@
       "candidateId": "recruit-396ee36a9fa0",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -1120,7 +1352,7 @@
         }
       ],
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -1170,7 +1402,7 @@
         }
       ],
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -1199,7 +1431,7 @@
       "candidateId": "recruit-5d03f4d42296",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -1228,7 +1460,7 @@
       "candidateId": "recruit-2ebb644fdde0",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -1257,7 +1489,7 @@
       "candidateId": "recruit-97f93704009b",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -1286,7 +1518,7 @@
       "candidateId": "recruit-16a8bbb3ee8d",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "甘肃炳灵寺文物保护研究所",
@@ -1315,7 +1547,7 @@
       "candidateId": "recruit-2ab223828790",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "山西省晋江市博物馆",
@@ -1343,7 +1575,7 @@
       "candidateId": "recruit-507e5ebc68dd",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-10",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -1377,7 +1609,7 @@
         }
       ],
       "firstSeen": "2026-09-10",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -1405,7 +1637,7 @@
       "candidateId": "recruit-d3cb3861462a",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-10",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "上海博物馆",
@@ -1431,14 +1663,14 @@
       "candidateId": "recruit-17c23da1edf1",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "东莞市博物馆",
       "position": "公告岗位待展开",
       "recruitmentBatch": "",
       "announcementTitle": "东莞市博物馆 — 招聘公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "中国陈列展览网文博招聘",
       "discoveryUrl": "https://www.chinaclzl.com/djgz_1/55.html",
       "discoveryQuery": "",
@@ -1462,16 +1694,22 @@
         "报名时间及方式 请将个人电子材料合并成一个PDF文档，发送至邮箱bysjy2023@163.com"
       ],
       "candidateId": "recruit-442031bdb68d",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-442031bdb68d",
+          "discoveryUrl": "https://www.chinaclzl.com/djgz_1/55.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "信宜市博物馆",
       "position": "公告岗位待展开",
       "recruitmentBatch": "",
       "announcementTitle": "信宜市博物馆 — 招聘公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "中国陈列展览网文博招聘",
       "discoveryUrl": "https://www.chinaclzl.com/djgz_1/55.html",
       "discoveryQuery": "",
@@ -1495,16 +1733,22 @@
         "报名时间及方式 报名时间：自本公告即日起开始报名，具体截止时间由招募单位确定，额满即止，截止时间不能超过2026年12月31日"
       ],
       "candidateId": "recruit-6d66c36d5ee7",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-6d66c36d5ee7",
+          "discoveryUrl": "https://www.chinaclzl.com/djgz_1/55.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
       "position": "/ 事业单位公开招聘",
       "recruitmentBatch": "",
       "announcementTitle": "/ 事业单位公开招聘",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "上海市人社局招聘公告",
       "discoveryUrl": "https://rsj.sh.gov.cn/tsydwgkzp_17406/index.html",
       "discoveryQuery": "",
@@ -1521,16 +1765,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://rsj.sh.gov.cn/tzpgg_17408/",
       "candidateId": "recruit-beae81b84039",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-beae81b84039",
+          "discoveryUrl": "https://rsj.sh.gov.cn/tsydwgkzp_17406/index.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "清华大学艺术博物馆",
       "position": "工作人员",
       "recruitmentBatch": "",
       "announcementTitle": "清华大学艺术博物馆招聘工作人员",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "清华艺博招聘须知",
       "discoveryUrl": "https://mp.weixin.qq.com/s/zIor4c-O3Yom9puVTJXT8g",
       "discoveryQuery": "",
@@ -1547,16 +1797,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://www.artmuseum.tsinghua.edu.cn/lxwm/zp/zpxz/",
       "candidateId": "recruit-8bc14f33b6ac",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-8bc14f33b6ac",
+          "discoveryUrl": "https://mp.weixin.qq.com/s/zIor4c-O3Yom9puVTJXT8g",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "北京市文物局",
       "position": "工作人员",
       "recruitmentBatch": "2026年第一批",
       "announcementTitle": "北京市文物局局属事业单位2026年第一批公开招聘24名工作人员公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "高校人才网博物馆岗位",
       "discoveryUrl": "https://www.gaoxiaojob.com/announcement/detail/386715.html",
       "discoveryQuery": "",
@@ -1575,14 +1831,14 @@
       "candidateId": "recruit-27717046125a",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "年陕西省文物局",
       "position": "拟聘工作人员",
       "recruitmentBatch": "2026年",
       "announcementTitle": "2026年陕西省文物局所属事业单位公开招聘拟聘工作人员公示",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "陕西省文物局人事招聘",
       "discoveryUrl": "https://wwj.shaanxi.gov.cn/zfxxgk/fdzdgknr/zkly/202606/t20260609_3645874.html",
       "discoveryQuery": "",
@@ -1599,16 +1855,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/",
       "candidateId": "recruit-226810e9deef",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-226810e9deef",
+          "discoveryUrl": "https://wwj.shaanxi.gov.cn/zfxxgk/fdzdgknr/zkly/202606/t20260609_3645874.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "年陕西省文物局",
       "position": "（统招面试）2026年陕西省文物局直属事业单位公开招聘面试公告",
       "recruitmentBatch": "2026年",
       "announcementTitle": "（统招面试）2026年陕西省文物局直属事业单位公开招聘面试公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "陕西省文物局人事招聘",
       "discoveryUrl": "https://wwj.shaanxi.gov.cn/zfxxgk/fdzdgknr/zkly/202605/t20260514_3638111.html",
       "discoveryQuery": "",
@@ -1625,16 +1887,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/",
       "candidateId": "recruit-0c1a2d88614c",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-0c1a2d88614c",
+          "discoveryUrl": "https://wwj.shaanxi.gov.cn/zfxxgk/fdzdgknr/zkly/202605/t20260514_3638111.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
       "position": "事业编制工作人员",
       "recruitmentBatch": "2026年",
       "announcementTitle": "敦煌研究院2026年公开招聘13名事业编制工作人员公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "高校人才网博物馆岗位",
       "discoveryUrl": "https://www.gaoxiaojob.com/announcement/detail/427051.html",
       "discoveryQuery": "",
@@ -1653,14 +1921,14 @@
       "candidateId": "recruit-a560f8968f0d",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "成都博物馆",
       "position": "工作人员",
       "recruitmentBatch": "2026年3月",
       "announcementTitle": "成都博物馆2026年3月公开考核招聘1名工作人员公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "高校人才网博物馆岗位",
       "discoveryUrl": "https://www.gaoxiaojob.com/announcement/detail/384791.html",
       "discoveryQuery": "",
@@ -1679,7 +1947,7 @@
       "candidateId": "recruit-e1863a4c01ac",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "汉景帝阳陵博物院",
@@ -1705,14 +1973,14 @@
       "candidateId": "recruit-7beb45816d20",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "福耀科技大学博物馆",
       "position": "福耀科技大学博物馆藏品研究岗招聘公告",
       "recruitmentBatch": "",
       "announcementTitle": "福耀科技大学博物馆藏品研究岗招聘公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "高校人才网博物馆岗位",
       "discoveryUrl": "https://www.gaoxiaojob.com/announcement/detail/358905.html",
       "discoveryQuery": "",
@@ -1731,7 +1999,7 @@
       "candidateId": "recruit-5b155aa82050",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "秦始皇帝陵博物院",
@@ -1757,7 +2025,7 @@
       "candidateId": "recruit-8415b99a79aa",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "陕西历史博物馆",
@@ -1783,14 +2051,14 @@
       "candidateId": "recruit-72d8d03f29ee",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "陕西省考古研究院",
       "position": "陕西省考古研究院博士后科研工作站2026年度博士后研究人员招收公告",
       "recruitmentBatch": "2026年",
       "announcementTitle": "陕西省考古研究院博士后科研工作站2026年度博士后研究人员招收公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "陕西省文物局人事招聘",
       "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202606/t20260623_3649881.html",
       "discoveryQuery": "",
@@ -1807,16 +2075,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/",
       "candidateId": "recruit-64a514413132",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-64a514413132",
+          "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202606/t20260623_3649881.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "陕西考古博物馆",
       "position": "陕西考古博物馆讲解员招聘公告",
       "recruitmentBatch": "",
       "announcementTitle": "陕西考古博物馆讲解员招聘公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "陕西省文物局人事招聘",
       "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202603/t20260311_3619330.html",
       "discoveryQuery": "",
@@ -1833,9 +2107,15 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/",
       "candidateId": "recruit-d75ece57f5cb",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-d75ece57f5cb",
+          "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202603/t20260311_3619330.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "黑龙江省文物考古研究所",
@@ -1867,7 +2147,7 @@
         }
       ],
       "firstSeen": "2026-09-16",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "中国国家博物馆",
@@ -1893,7 +2173,7 @@
       "candidateId": "recruit-7c1ff42c72ce",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-17",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "中国港口博物馆",
@@ -1919,7 +2199,33 @@
       "candidateId": "recruit-686b3cfc0612",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-17",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
+    },
+    {
+      "institution": "宁波博物院",
+      "position": "编外工作人员",
+      "recruitmentBatch": "",
+      "announcementTitle": "宁波博物院（宁波博物馆、宁波帮博物馆）招聘编外工作人员公告-浙江-宁波市-事业单位-派遣/临时/购买服务等-2026-劳务派遣-宁波博物院-粉笔资讯",
+      "discoveredAt": "2026-12-28T13:12:41+08:00",
+      "discoverySource": "Codex网页检索",
+      "discoveryUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/23/3818/470977388508160",
+      "discoveryQuery": "浙江 宁波 杭州 博物馆 文博 2026年12月 2027年1月 招聘 实习 after:2026-12-18",
+      "publishedDate": "",
+      "deadline": "",
+      "targetPage": "jobs",
+      "opportunityType": "employment",
+      "verificationSource": "",
+      "verificationStatus": "pending",
+      "verificationPageType": "",
+      "decision": "pending",
+      "decisionReason": "detail_page_verification_required",
+      "missStage": "search_not_recalled",
+      "discoverySourceType": "web_search",
+      "queryFamily": "recruitment-zhejiang_regional",
+      "candidateId": "recruit-a0eed2e5b7c4",
+      "duplicateProvenance": [],
+      "firstSeen": "2026-09-17",
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "宁波博物院",
@@ -1945,7 +2251,7 @@
       "candidateId": "recruit-381370711782",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-17",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "年下半年云南省文化和旅游厅",
@@ -1971,7 +2277,7 @@
       "candidateId": "recruit-df75ff5e1054",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-17",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "故宫博物院",
@@ -1997,7 +2303,7 @@
       "candidateId": "recruit-4aae76e3761e",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-17",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "湖南省博物馆",
@@ -2023,7 +2329,7 @@
       "candidateId": "recruit-6e81c3b2a559",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-17",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "首都博物馆",
@@ -2049,7 +2355,7 @@
       "candidateId": "recruit-1fcc788cebda",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-17",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "考古学及博物馆",
@@ -2075,7 +2381,7 @@
       "candidateId": "recruit-a05c737a4c61",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "黑龙江省文化和旅游厅",
@@ -2101,14 +2407,14 @@
       "candidateId": "recruit-e734e8cc8429",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "上海世界技能博物馆",
       "position": "工作人员",
       "recruitmentBatch": "",
       "announcementTitle": "上海世界技能博物馆公开招聘工作人员公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "上海市人社局招聘公告",
       "discoveryUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261204/t0035_1445051.html",
       "discoveryQuery": "",
@@ -2125,16 +2431,22 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://rsj.sh.gov.cn/tzpgg_17408/",
       "candidateId": "recruit-20cf6854f3f5",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-20cf6854f3f5",
+          "discoveryUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261204/t0035_1445051.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "汉中市博物馆",
       "position": "汉中市博物馆讲解员招聘公告",
       "recruitmentBatch": "",
       "announcementTitle": "汉中市博物馆讲解员招聘公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "陕西省文物局人事招聘",
       "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202611/t20261123_3727405.html",
       "discoveryQuery": "",
@@ -2151,9 +2463,52 @@
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/",
       "candidateId": "recruit-337299375df5",
-      "duplicateProvenance": [],
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-337299375df5",
+          "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202611/t20261123_3727405.html",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
+    },
+    {
+      "institution": "上海市历史博物馆",
+      "position": "工作人员",
+      "recruitmentBatch": "2026年",
+      "announcementTitle": "上海市历史博物馆（上海革命历史博物馆）2026年公开招聘工作人员公告",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
+      "discoverySource": "上海市人社局招聘公告",
+      "discoveryUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+      "discoveryQuery": "",
+      "publishedDate": "",
+      "deadline": "",
+      "targetPage": "jobs",
+      "opportunityType": "employment",
+      "verificationSource": "",
+      "verificationStatus": "pending",
+      "verificationPageType": "",
+      "decision": "pending",
+      "decisionReason": "directory_lead_requires_detail_and_application_check",
+      "missStage": "search_not_recalled",
+      "discoverySourceType": "recruitment_directory",
+      "directoryUrl": "https://rsj.sh.gov.cn/tzpgg_17408/",
+      "candidateId": "recruit-d9b84d1dae0f",
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-d9b84d1dae0f",
+          "discoveryUrl": "https://hubei.fenbi.com/page/exam-information-detail/471152965221376",
+          "verificationSource": ""
+        },
+        {
+          "candidateId": "recruit-d9b84d1dae0f",
+          "discoveryUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+          "verificationSource": ""
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -2179,7 +2534,7 @@
       "candidateId": "recruit-738a615361f4",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -2205,7 +2560,7 @@
       "candidateId": "recruit-b2e159638a66",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "湖南省博物馆",
@@ -2231,7 +2586,7 @@
       "candidateId": "recruit-56c73826dd57",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -2257,7 +2612,7 @@
       "candidateId": "recruit-04650564d9d2",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -2283,14 +2638,14 @@
       "candidateId": "recruit-fafaceccad35",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
       "position": "文物保护与考古岗招聘",
       "recruitmentBatch": "",
       "announcementTitle": "文物保护与考古岗招聘",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T13:45:31+08:00",
       "discoverySource": "高校人才网考古专题",
       "discoveryUrl": "https://www.gaoxiaojob.com/rczhaopin/wenwubaohu",
       "discoveryQuery": "",
@@ -2309,7 +2664,7 @@
       "candidateId": "recruit-18fea4b08e83",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -2335,7 +2690,7 @@
       "candidateId": "recruit-d2f83ddf0262",
       "duplicateProvenance": [],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "四川大学博物馆",
@@ -2364,14 +2719,14 @@
       "duplicateProvenance": [],
       "editorialReviewedAt": "2026-12-22T07:40:25+08:00",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "四川大学博物馆",
       "position": "四川大学博物馆2026年12月编制外用工岗位招聘公告 2026/12/21 查看详情",
       "recruitmentBatch": "2026年12月",
       "announcementTitle": "四川大学博物馆2026年12月编制外用工岗位招聘公告 2026/12/21 查看详情",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "四川大学博物馆",
       "discoveryUrl": "https://sum.scu.edu.cn/info/1086/3884.htm",
       "discoveryQuery": "",
@@ -2379,19 +2734,24 @@
       "deadline": "",
       "targetPage": "jobs",
       "opportunityType": "employment",
-      "verificationSource": "https://sum.scu.edu.cn/info/1086/3884.htm",
+      "verificationSource": "",
       "verificationStatus": "pending",
       "verificationPageType": "",
       "decision": "pending",
-      "decisionReason": "官网正文核实研学教育、信息技术、办公室行政各1人，12月25日14:00截止。两份必交报名表下载均要求图形验证码，附件未核验。",
+      "decisionReason": "directory_lead_requires_detail_and_application_check",
       "missStage": "search_not_recalled",
       "discoverySourceType": "recruitment_directory",
       "directoryUrl": "https://sum.scu.edu.cn/",
       "candidateId": "recruit-a04ce2b5705c",
-      "duplicateProvenance": [],
-      "editorialReviewedAt": "2026-12-22T07:40:25+08:00",
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-a04ce2b5705c",
+          "discoveryUrl": "https://sum.scu.edu.cn/info/1086/3884.htm",
+          "verificationSource": ""
+        }
+      ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
@@ -2423,14 +2783,162 @@
       ],
       "editorialReviewedAt": "2026-12-22T07:40:25+08:00",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
+    },
+    {
+      "institution": "中国社会科学院考古研究所湖北工作队",
+      "position": "文物保护与修复",
+      "recruitmentBatch": "2026年12月",
+      "announcementTitle": "中国社会科学院考古研究所湖北工作队考古技师招聘启事-湖北-荆门市-事业单位-2026-体制内直签非编-中国社会科学院考古研究所湖北工作队-粉笔资讯",
+      "discoveredAt": "2026-12-28T13:12:41+08:00",
+      "discoverySource": "Codex网页检索",
+      "discoveryUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/15/1157/471199076610048",
+      "discoveryQuery": "\"中国社会科学院考古研究所湖北工作队考古技师招聘启事\" 2026 12月31日",
+      "publishedDate": "2026-12-16",
+      "deadline": "2026-12-31",
+      "targetPage": "jobs",
+      "opportunityType": "employment",
+      "verificationSource": "",
+      "verificationStatus": "pending",
+      "verificationPageType": "",
+      "decision": "pending",
+      "decisionReason": "粉笔与格木正文均列荆门、邮件投递和12月31日截止。未读取职位表与微信原文。",
+      "missStage": "search_not_recalled",
+      "discoverySourceType": "web_search",
+      "queryFamily": "recruitment-professional_recruitment",
+      "candidateId": "recruit-222666b83c29",
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-222666b83c29",
+          "discoveryUrl": "https://www.gemu.cn/zhaokao/160527.html",
+          "verificationSource": ""
+        }
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28"
+    },
+    {
+      "institution": "临泽县博物馆",
+      "position": "公益性岗位工作人员",
+      "recruitmentBatch": "2026年12月",
+      "announcementTitle": "2026年甘肃省张掖市临泽县博物馆公益性岗位工作人员招聘公告_甘肃中公教育网",
+      "discoveredAt": "2026-12-28T13:12:41+08:00",
+      "discoverySource": "Codex网页检索",
+      "discoveryUrl": "https://gs.offcn.com/html/2026/12/313926.html",
+      "discoveryQuery": "\"临泽县博物馆\" \"公益性岗位\" \"2026\" 招聘 现场 12月",
+      "publishedDate": "2026-12-25",
+      "deadline": "2026-12-31",
+      "targetPage": "jobs",
+      "opportunityType": "employment",
+      "verificationSource": "",
+      "verificationStatus": "pending",
+      "verificationPageType": "",
+      "decision": "pending",
+      "decisionReason": "已核两家招聘详情均列12月29日至31日及博物馆现场报名。微信原文和必填表未读取，需核实材料。",
+      "missStage": "search_not_recalled",
+      "discoverySourceType": "web_search",
+      "queryFamily": "recruitment-official_institution",
+      "candidateId": "recruit-2c600c8f1089",
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-2c600c8f1089",
+          "discoveryUrl": "https://www.52zhenti.cn/zhaopin/a-91347.html",
+          "verificationSource": ""
+        }
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28"
+    },
+    {
+      "institution": "宁波博物院",
+      "position": "编外工作人员",
+      "recruitmentBatch": "2026年12月",
+      "announcementTitle": "宁波博物院（宁波博物馆、宁波帮博物馆）2026年12月招聘1名编外工作人员公告-高校人才网|高才网",
+      "discoveredAt": "2026-12-28T13:12:41+08:00",
+      "discoverySource": "Codex网页检索",
+      "discoveryUrl": "https://m.gaoxiaojob.com/announcement/detail/451549.html",
+      "discoveryQuery": "浙江 宁波 杭州 博物馆 文博 2026年12月 2027年1月 招聘 实习 after:2026-12-18",
+      "publishedDate": "",
+      "deadline": "",
+      "targetPage": "jobs",
+      "opportunityType": "employment",
+      "verificationSource": "",
+      "verificationStatus": "pending",
+      "verificationPageType": "",
+      "decision": "pending",
+      "decisionReason": "detail_page_verification_required",
+      "missStage": "search_not_recalled",
+      "discoverySourceType": "web_search",
+      "queryFamily": "recruitment-zhejiang_regional",
+      "candidateId": "recruit-edda911f6556",
+      "duplicateProvenance": [],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28"
+    },
+    {
+      "institution": "待展开单位",
+      "position": "陕西省文物保护研究院（陕西省文物鉴定研究中心）博士后创新基地博士后研究人员招聘公告",
+      "recruitmentBatch": "",
+      "announcementTitle": "陕西省文物保护研究院（陕西省文物鉴定研究中心）博士后创新基地博士后研究人员招聘公告",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
+      "discoverySource": "陕西省文物局人事招聘",
+      "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202612/t20261224_3742184.html",
+      "discoveryQuery": "",
+      "publishedDate": "",
+      "deadline": "",
+      "targetPage": "jobs",
+      "opportunityType": "postdoc",
+      "verificationSource": "",
+      "verificationStatus": "pending",
+      "verificationPageType": "",
+      "decision": "pending",
+      "decisionReason": "directory_lead_requires_detail_and_application_check",
+      "missStage": "search_not_recalled",
+      "discoverySourceType": "recruitment_directory",
+      "directoryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/",
+      "candidateId": "recruit-4f059ba388d4",
+      "duplicateProvenance": [
+        {
+          "candidateId": "recruit-4f059ba388d4",
+          "discoveryUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202612/t20261224_3742184.html",
+          "verificationSource": ""
+        }
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28"
+    },
+    {
+      "institution": "成都市文化广电旅游局所属成都市文物考古研究院",
+      "position": "编外工作人员",
+      "recruitmentBatch": "2026年",
+      "announcementTitle": "成都市文化广电旅游局所属成都市文物考古研究院2026年公开考试招聘3名编外工作人员公告_四川中公教育网",
+      "discoveredAt": "2026-12-28T13:12:41+08:00",
+      "discoverySource": "Codex网页检索",
+      "discoveryUrl": "https://sc.offcn.com/html/2026/12/311057.html",
+      "discoveryQuery": "2026年12月 事业单位 公开招聘 文物局 博物馆 文旅 2027 报名 12月 after:2026-12-22",
+      "publishedDate": "",
+      "deadline": "",
+      "targetPage": "jobs",
+      "opportunityType": "employment",
+      "verificationSource": "",
+      "verificationStatus": "pending",
+      "verificationPageType": "",
+      "decision": "pending",
+      "decisionReason": "detail_page_verification_required",
+      "missStage": "search_not_recalled",
+      "discoverySourceType": "web_search",
+      "queryFamily": "recruitment-government_umbrella",
+      "candidateId": "recruit-c441d15e4c5b",
+      "duplicateProvenance": [],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "云南省腾冲市文化和旅游局",
       "position": "云南省腾冲市文化和旅游局所属事业单位2025年校园公开招聘2名紧缺专业技术人才公告",
       "recruitmentBatch": "2025年",
       "announcementTitle": "云南省腾冲市文化和旅游局所属事业单位2025年校园公开招聘2名紧缺专业技术人才公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "高校人才网博物馆岗位",
       "discoveryUrl": "https://www.gaoxiaojob.com/announcement/detail/306420.html",
       "discoveryQuery": "",
@@ -2449,14 +2957,14 @@
       "candidateId": "recruit-713a6619d85e",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "山东省文化和旅游厅",
       "position": "山东省文化和旅游厅所属事业单位2025年度公开招聘人员公告",
       "recruitmentBatch": "2025年",
       "announcementTitle": "山东省文化和旅游厅所属事业单位2025年度公开招聘人员公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "高校人才网博物馆岗位",
       "discoveryUrl": "https://www.gaoxiaojob.com/announcement/detail/346651.html",
       "discoveryQuery": "",
@@ -2475,14 +2983,14 @@
       "candidateId": "recruit-9ed8e114720a",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "待展开单位",
       "position": "博物馆（校史馆）专业技术人员",
       "recruitmentBatch": "2025年",
       "announcementTitle": "中山大学关于2025年公开招聘7名博物馆（校史馆）专业技术人员的启事",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "高校人才网博物馆岗位",
       "discoveryUrl": "https://www.gaoxiaojob.com/announcement/detail/323836.html",
       "discoveryQuery": "",
@@ -2501,14 +3009,14 @@
       "candidateId": "recruit-a3b8d3f0d5d8",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "成都金沙遗址博物馆",
       "position": "工作人员",
       "recruitmentBatch": "2024年9月",
       "announcementTitle": "成都金沙遗址博物馆2024年9月公开招聘4名工作人员公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "高校人才网博物馆岗位",
       "discoveryUrl": "https://www.gaoxiaojob.com/announcement/detail/254019.html",
       "discoveryQuery": "",
@@ -2527,14 +3035,14 @@
       "candidateId": "recruit-18acfe8bdd30",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     },
     {
       "institution": "湖北省文物考古研究院",
       "position": "工作人员",
       "recruitmentBatch": "2024年",
       "announcementTitle": "湖北省文物考古研究院2024年专项公开招聘11名工作人员公告",
-      "discoveredAt": "2026-12-22T07:36:43+08:00",
+      "discoveredAt": "2026-12-28T12:54:22+08:00",
       "discoverySource": "高校人才网博物馆岗位",
       "discoveryUrl": "https://www.gaoxiaojob.com/announcement/detail/273012.html",
       "discoveryQuery": "",
@@ -2553,7 +3061,7 @@
       "candidateId": "recruit-113d237ceb47",
       "duplicateProvenance": [],
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-28"
     }
   ]
 }

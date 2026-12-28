@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generated": "2026-12-27",
-  "asOf": "2026-12-27",
+  "generated": "2026-12-28",
+  "asOf": "2026-12-28",
   "start": "2026-05-30",
   "decay": 0.93,
   "methodology": {
@@ -8755,6 +8755,108 @@
         "duplicatesSkipped": 27,
         "scanStatus": "partial",
         "date": "2026-12-27"
+      },
+      {
+        "sourceId": "archaeology",
+        "mode": "operational",
+        "runType": "live",
+        "status": "success",
+        "checkedAt": "2026-12-28T10:04:37+08:00",
+        "candidateCount": 1,
+        "note": "",
+        "rawCount": 13,
+        "eligibleCount": 13,
+        "acceptedThisRun": 1,
+        "retainedExisting": 0,
+        "finalItemCount": 1,
+        "duplicatesSkipped": 0,
+        "scanStatus": "checked",
+        "date": "2026-12-28"
+      },
+      {
+        "sourceId": "cctv-wenbo",
+        "mode": "operational",
+        "runType": "live",
+        "status": "partial",
+        "checkedAt": "2026-12-28T10:48:38+08:00",
+        "candidateCount": 0,
+        "note": "央视网文博与央视新闻公开页可回溯部分栏目，完整历史索引仍待补齐。",
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "partial",
+        "date": "2026-12-28"
+      },
+      {
+        "sourceId": "cultural-relics-news",
+        "mode": "operational",
+        "runType": "live",
+        "status": "no_update",
+        "checkedAt": "2026-12-28T10:04:37+08:00",
+        "candidateCount": 0,
+        "note": "",
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "checked",
+        "date": "2026-12-28"
+      },
+      {
+        "sourceId": "museum-association",
+        "mode": "operational",
+        "runType": "live",
+        "status": "partial",
+        "checkedAt": "2026-12-28T10:04:38+08:00",
+        "candidateCount": 0,
+        "note": "中国博物馆协会公开资讯、行业资讯、公告和展览档案已回溯。",
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "partial",
+        "date": "2026-12-28"
+      },
+      {
+        "sourceId": "ncha",
+        "mode": "operational",
+        "runType": "live",
+        "status": "no_update",
+        "checkedAt": "2026-12-28T10:04:35+08:00",
+        "candidateCount": 0,
+        "note": "",
+        "rawCount": 6,
+        "eligibleCount": 6,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "checked",
+        "date": "2026-12-28"
+      },
+      {
+        "sourceId": "xinhua-wenbo",
+        "mode": "operational",
+        "runType": "live",
+        "status": "partial",
+        "checkedAt": "2026-12-28T13:52:18+08:00",
+        "candidateCount": 3,
+        "note": "自动栏目入口超时，定向补查并回读当日三条文博原文，只能确认部分覆盖。",
+        "rawCount": 3,
+        "eligibleCount": 3,
+        "acceptedThisRun": 3,
+        "retainedExisting": 0,
+        "finalItemCount": 3,
+        "duplicatesSkipped": 0,
+        "scanStatus": "partial",
+        "date": "2026-12-28"
       }
     ],
     "monitoringStart": "2026-05-30",
@@ -8771,42 +8873,42 @@
     }
   },
   "stats": {
-    "totalMonitoredRecords": 766,
-    "includedProvincialRecords": 230,
-    "provincialEvents": 196,
-    "nationalEvents": 52,
+    "totalMonitoredRecords": 772,
+    "includedProvincialRecords": 233,
+    "provincialEvents": 199,
+    "nationalEvents": 53,
     "internationalEvents": 1,
     "legacyBaselineRecords": 69,
     "archiveBackfillRecords": 418,
-    "fixedPanelMonitoringRecords": 279,
-    "operationalRecords": 279,
+    "fixedPanelMonitoringRecords": 285,
+    "operationalRecords": 285,
     "operationalRecordTypes": {
-      "live": 260,
+      "live": 266,
       "replay": 19,
       "unknown": 0
     },
     "provenanceRecords": {
       "legacy-daily-selection": 69,
       "archive-backfill": 418,
-      "fixed-panel-monitoring": 279
+      "fixed-panel-monitoring": 285
     },
     "otherProvenanceRecords": {},
     "provenanceReconciled": true,
-    "analysisRecords": 697,
+    "analysisRecords": 703,
     "analysisProvenanceRecords": {
       "archive-backfill": 418,
-      "fixed-panel-monitoring": 279
+      "fixed-panel-monitoring": 285
     },
     "excludedNonPanel": 0,
-    "unassigned": 385,
+    "unassigned": 387,
     "panelSourceCount": 6,
-    "coverageDays": 133,
+    "coverageDays": 134,
     "completeCoverageDays": 11,
-    "successfulSourceChecks": 385,
+    "successfulSourceChecks": 388,
     "coverageStatuses": {
-      "success": 152,
-      "no_update": 233,
-      "partial": 412,
+      "success": 153,
+      "no_update": 235,
+      "partial": 415,
       "failed": 1
     },
     "coverageByMode": {
@@ -8816,15 +8918,15 @@
         "days": 105
       },
       "operational": {
-        "checks": 168,
-        "good": 112,
-        "days": 28
+        "checks": 174,
+        "good": 115,
+        "days": 29
       }
     },
     "archiveBackfillCoverageChecks": 630,
-    "operationalCoverageChecks": 168,
+    "operationalCoverageChecks": 174,
     "archiveBackfillCoverageDays": 105,
-    "operationalCoverageDays": 28,
+    "operationalCoverageDays": 29,
     "operationalCoverageByRunType": {
       "replay": {
         "checks": 24,
@@ -8832,25 +8934,189 @@
         "days": 4
       },
       "live": {
-        "checks": 144,
-        "good": 88,
-        "days": 24
+        "checks": 150,
+        "good": 91,
+        "days": 25
       }
     },
-    "liveOperationalCoverageChecks": 144,
-    "liveOperationalCoverageDays": 24,
+    "liveOperationalCoverageChecks": 150,
+    "liveOperationalCoverageDays": 25,
     "replayOperationalCoverageChecks": 24,
     "replayOperationalCoverageDays": 4,
     "recordsBySource": {
-      "ncha": 111,
+      "ncha": 112,
       "cultural-relics-news": 158,
-      "archaeology": 265,
+      "archaeology": 266,
       "museum-association": 36,
-      "xinhua-wenbo": 101,
+      "xinhua-wenbo": 105,
       "cctv-wenbo": 26
     }
   },
   "events": [
+    {
+      "title": "中国艺术研究院大运河国家文化公园艺术展在京展出",
+      "firstDate": "2026-12-28",
+      "lastDate": "2026-12-28",
+      "primaryProvince": "北京",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 1.0,
+      "themes": [
+        "展览"
+      ],
+      "tags": [
+        "展览",
+        "北京"
+      ],
+      "impact": 80.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-28",
+          "title": "中国艺术研究院大运河国家文化公园艺术展在京展出",
+          "url": "https://www.news.cn/ci/20261228/3daf1427bbe84c4bbecedf69cfb9f291/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/ci/20261228/3daf1427bbe84c4bbecedf69cfb9f291/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-5bdf2d7901",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "重要",
+      "primaryTheme": "展览",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261228/3daf1427bbe84c4bbecedf69cfb9f291/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "文化中国行｜这座博物馆，藏着中国人的语言密码",
+      "firstDate": "2026-12-28",
+      "lastDate": "2026-12-28",
+      "primaryProvince": "江苏",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 1.0,
+      "themes": [
+        "博物馆"
+      ],
+      "tags": [
+        "博物馆",
+        "江苏"
+      ],
+      "impact": 60.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-28",
+          "title": "文化中国行｜这座博物馆，藏着中国人的语言密码",
+          "url": "https://www.news.cn/ci/20261228/a0f1b5f4f0874005bdd26d77c107e22e/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/ci/20261228/a0f1b5f4f0874005bdd26d77c107e22e/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-bcce1447d9",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "关注",
+      "primaryTheme": "博物馆",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261228/a0f1b5f4f0874005bdd26d77c107e22e/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "“珠阙千辉——莫卧儿王朝宫廷珍宝展”在河北博物院开展",
+      "firstDate": "2026-12-27",
+      "lastDate": "2026-12-27",
+      "primaryProvince": "河北",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 1.0,
+      "themes": [
+        "展览",
+        "博物馆"
+      ],
+      "tags": [
+        "展览",
+        "博物馆",
+        "河北"
+      ],
+      "impact": 45.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-27",
+          "title": "“珠阙千辉——莫卧儿王朝宫廷珍宝展”在河北博物院开展",
+          "url": "https://www.news.cn/photo/20261227/dcb519f5b089447381993e55ae6ed0d8/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/photo/20261227/dcb519f5b089447381993e55ae6ed0d8/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-2994ac0cfa",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "一般",
+      "primaryTheme": "展览",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/photo/20261227/dcb519f5b089447381993e55ae6ed0d8/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
     {
       "title": "从“看景”到“入戏” 丽江古城文化体验引客来",
       "firstDate": "2026-12-27",
@@ -20410,6 +20676,59 @@
     }
   ],
   "nationalEvents": [
+    {
+      "title": "国宝画重点｜古人到底有多会吃？藏在文物里的中华餐饮文化",
+      "firstDate": "2026-12-28",
+      "lastDate": "2026-12-28",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "national",
+      "locationConfidence": 1.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45.0,
+      "scope": "national",
+      "reports": [
+        {
+          "date": "2026-12-28",
+          "title": "国宝画重点｜古人到底有多会吃？藏在文物里的中华餐饮文化",
+          "url": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-9c667f2e42",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "一般",
+      "primaryTheme": "政策行业",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
     {
       "title": "文物行业3个集体、5名个人被授予全国杰出专业技术团队、全国技术能手称号",
       "firstDate": "2026-12-25",

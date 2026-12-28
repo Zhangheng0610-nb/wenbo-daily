@@ -796,6 +796,20 @@
         "application"
       ],
       "note": "官方招募页面核实报名日期及申请方式；不代表目前剩余名额。志愿服务非劳动岗位。"
+    },
+    {
+      "jobId": "job-f43fefd158ca48",
+      "signature": "fb9d15dd90fd2fd3279e86570f9cc42bf7750127d05f0a70b6216196a92e8b9d",
+      "checkedAt": "2026-12-28T13:46:35.261762+08:00",
+      "reviewAfter": "2026-12-31T13:46:35.261762+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.dunhuangartmuseum.com/pages/about-internships.html",
+      "method": "official_careers_and_internship_detail",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方工作机会页面直接链接六个实习岗位和邮件投递说明，未列关闭日期及当前剩余空缺。"
     }
   ]
 }

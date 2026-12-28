@@ -1,0 +1,2038 @@
+{
+  "schema": "daily-editorial-replay-v1",
+  "date": "2026-12-28",
+  "runType": "supplemental_discovery_editorial_review",
+  "revisionType": "same_day_editorial_revision",
+  "replayedAt": "2026-12-28T13:51:21+08:00",
+  "replayCutoff": "2026-12-28T13:51:21+08:00",
+  "baseDiscoveryAuditPath": "content/发现/2026-12-28.json",
+  "baseDiscoveryAuditHashMode": "lf-normalized-v1",
+  "baseDiscoveryAuditSha256": "a63206c46f69ab32a79282b44e89c17ebae7f16a8310ab72be2164ceca1819c2",
+  "discoveryAuditUnchanged": true,
+  "queryAudits": [
+    {
+      "queryFamily": "domestic_collection",
+      "actualQuery": "农安县博物馆 12月26日 2026 辽瓷 捐赠 皮囊壶",
+      "executedAt": "2026-12-28T13:43:09+08:00",
+      "backend": "codex-web-search",
+      "returnedResultCount": 5,
+      "success": true,
+      "hits": [
+        "文脉传承喜迎大冬 辽代官瓷归藏农安_搜狐网 (https://m.sohu.com/a/1120504724_362042)",
+        "文脉传承喜迎大冬 辽代官瓷归藏农安 (https://jl.people.com.cn/n2/2026/1226/c349771-41790759.html)",
+        "百年家藏辽瓷“归故里”，农安博物馆获赠孤品级官作白瓷皮囊壶 (https://kandian.sina.cn/article_3242792887_c14917b702001q197.html?from=collect)",
+        "#媒体原创 12月26日，“辽瓷归故里・文脉兴黄龙”四世家藏辽代藏品公益捐仪式暨黄龙府文化传承活动在吉林省长春市农安县博物馆举行。（记者 李杨 编审 崔起晨 复审 孙振余 终审 张立云）#农安县博物馆 #辽代瓷器 #黄龙府 #无偿捐赠文物 - 抖音 (https://www.douyin.com/video/7723512537404247311)",
+        "农安县博物馆开放时间、预约方式与展品介绍 - 博物馆 - The Museum (https://themuseum.cn/museum/nongan-museum)"
+      ],
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "domestic_exhibitions",
+      "actualQuery": "河北博物院 2026年12月27日 莫卧儿王朝 宫廷珍宝 展 新华",
+      "executedAt": "2026-12-28T13:43:09+08:00",
+      "backend": "codex-web-search",
+      "returnedResultCount": 11,
+      "success": true,
+      "hits": [
+        "(https://www.xinhuanet.com/photo/20261227/dcb519f5b089447381993e55ae6ed0d8/c.html)",
+        "“珠阙千辉——莫卧儿王朝宫廷珍宝展”在河北博物院开展(1)#_凤凰网 (https://news.ifeng.com/c/8zCQNRo2ux5)",
+        "“珠阙千辉——莫卧儿王朝宫廷珍宝展”在河北博物院开展(4)#_凤凰网 (https://news.ifeng.com/c/8zCQlazIUD6)",
+        "“珠阙千辉——莫卧儿王朝宫廷珍宝展”在河北博物院开展#_凤凰网 (https://news.ifeng.com/c/8zCQFi6Eh48)",
+        "“珠阙千辉——莫卧儿王朝宫廷珍宝展”在河北博物院开展 (https://www.hebtv.com/0/0rmhlm/qy/hbxwlb/lbhj/12664613.shtml)",
+        "最新热图_图片频道_新华网 (https://www.xinhuanet.com/photo/zxrt.htm)",
+        "国内_图片频道_新华网 (https://www.xinhuanet.com/photo/gn.htm)",
+        "新华社的个人主页 (https://mp.sohu.com/profile?_trans_=000014_bdss_dkgyxqsP3p%3ACP%3DGoogle+proxy+indexing%28TG%3Ae10838%29.nlx&xpt=c29odXptdHNiZ3E2ZnFAc29odS5jb20%3D)",
+        "故宫160件/套珍品赴冀“紫禁冀韵”展亮相 (https://he.people.com.cn/n2/2026/1212/c192235-41777476.html)",
+        "河北博物院2026年度展览计划_文化_文物_石窟 (https://www.sohu.com/a/974027545_121107011)",
+        "故宮160件/套珍品赴冀“紫禁冀韻”展亮相 (https://he.people.com.cn/BIG5/n2/2026/1212/c192235-41777476.html)"
+      ],
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "domestic_operations",
+      "actualQuery": "上海博物馆 东馆 2026年12月23日 延时 开放 21时",
+      "executedAt": "2026-12-28T13:43:09+08:00",
+      "backend": "codex-web-search",
+      "returnedResultCount": 12,
+      "success": true,
+      "hits": [
+        "新闻列表 (https://cmp.whlyj.sh.gov.cn/CMP/news_view.ac?id=9cd9afc6ff1c40c89a2ecba19e44562a)",
+        "上海博物馆东馆延时开放及导赏直播活动公告（附五楼开放调整信息）_上观新闻 (https://www.shobserver.cn/sgh/detail?id=4116842)",
+        "上海博物馆东馆延时开放及导赏直播活动公告（附五楼开放调整信息）_上观新闻 (https://www.shobserver.com/sgh/detail?id=4116842)",
+        "上博东馆今起加开夜场，“八大山人”等你下班来看_上观新闻 (https://www.jfdaily.com.cn/staticsg/res/html/web/newsDetail.html?id=1235211)",
+        "上海博物馆 (https://www.shanghaimuseum.net/mu/frontend/pg/service/visit-east)",
+        "想晚上看展？上博东馆明起延至 21 点，屋顶花园暂闭 (https://www.sina.cn/news/detail/5379041105284982.html)",
+        "上海博物馆东馆明起延时开放，将举行“八大山人”导赏直播_古代艺术_澎湃新闻-The Paper (https://www.thepaper.cn/newsDetail_forward_34763099)",
+        "文汇视讯｜上博东馆八大山人展开启夜场，热播电视剧带火《萱草双犬图页》_上观新闻 (https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1235864)",
+        "上海博物馆东馆明起至明年1月3日延长开放时间至21:00_时讯_看看新闻网 (https://www.kankanews.com/detail/dZ2e8adrewR)",
+        "下班后去上博东馆，遇见八大山人，遇见夜场的安静 (https://www.sina.cn/news/detail/5379227333166169.html)",
+        "“八大山人艺术展”有夜场了！上海博物馆东馆今起延时开放 (https://sh.people.com.cn/n2/2026/1223/c134768-41787995.html)",
+        "上海博物馆东馆延时开放及导赏直播活动公告（附五楼开放调整信息）_上观新闻 (https://www.jfdaily.com/sgh/detail?id=4116842)"
+      ],
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "international_archaeology",
+      "actualQuery": "Failaka Al-Qusour 23 December 2026 archaeological mission church Kuwait",
+      "executedAt": "2026-12-28T13:43:09+08:00",
+      "backend": "codex-web-search",
+      "returnedResultCount": 19,
+      "success": true,
+      "hits": [
+        "Kuwaiti-French mission unearths ancient church on Failaka island | Kuwait Times Newspaper (https://kuwaittimes.com/article/56073/kuwait/other-news/kuwaiti-french-mission-unearths-ancient-church-on-failaka-island/)",
+        "# Kuwait Times (https://kuwaittimes.com/uploads/pdf/2026/12/24/kt_pdf-20261224-1.pdf?ts=225845#page=1)",
+        "Kuwaiti-French archaeological mission discovers ancient church on Failaka Island - Times Kuwait (https://timeskuwait.com/kuwaiti-french-archaeological-mission-discovers-ancient-church-on-failaka-island/)",
+        "# Kuwait Times — Local (https://kuwaittimes.com/uploads/pdf/2026/12/24/kt_pdf-20261224-1.pdf?ts=225845#page=2)",
+        "# The Times Kuwait (https://www.timeskuwait.com/Pdf/20261227.pdf#page=5)",
+        "Kuwait Government Online News (https://e.gov.kw/sites/kgoenglish/Pages/ApplicationPages/NewsDetail.aspx?nid=34678822)",
+        "Failaka’s Al-Qusur site gives up an older, smaller church – Kuwait One (https://kwt.one/en/failaka-qusur-church/)",
+        "Remains of a church discovered in 'Failaka' — Press coverage | Alqyas (https://alqyas.com/en/story/QBS_5973893)",
+        "Remains of a 7th-century AD church found on Failaka Island — Alqyas (https://alqyas.com/en/article/JRD_154366)",
+        "Syriac, Umayyad, Abbasid artifacts found on Failaka | Kuwait Times Newspaper (https://kuwaittimes.com/article/37618/kuwait/other-news/syriac-umayyad-abbasid-artifacts-found-on-failaka/)",
+        "Exploration Mission | NCCAL (https://www.nccal.gov.kw/en/exploration-mission-0)",
+        "Failaka Island Church Uncovered by Kuwaiti-French Mission (https://mkvdigitalgulfbulletin.com/kuwait/kuwaiti-french-mission-uncovers-ancient-church-at-al-qusour-site-on-failaka-island)",
+        "The Kuwaiti-French archaeological mission reveals a church… — Alqyas (https://alqyas.com/en/article/RAI_10886845)",
+        "Kuwaiti-French archaeological mission discovers remains of a church dating to the early Islamic era in Failaka · ijra (https://www.ijra.ai/en?e=k57a0yj1rykhvk99dcccqc96ph8mmdrw)",
+        "Kuwait reports 1,300-year-old church remains on Failaka | Hoopoe Post (https://hoopoepost.com/en/news/2012-kuwait-1300-year-old-church-failaka-island)",
+        "Matej Ruttkay – Branislav Kovár – Karol Pieta (Eds.) (https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/Failaka%26Kuwait-Ruttkay2019.pdf#page=71)",
+        "ArcheoSciences (https://journals.openedition.org/archeosciences/pdf/1491#page=2)",
+        "Al-Qusur: Latest results from the French–Kuwaiti Archaeological Mission in Failaka (2011–2015) 129 (https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/Failaka%26Kuwait-Ruttkay2019.pdf#page=129)",
+        "Île de Failaka (https://fr.wikipedia.org/wiki/%C3%8Ele_de_Failaka)"
+      ],
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "international_conservation",
+      "actualQuery": "Mula culmina recuperación Los Villaricos 23 diciembre 2026 villa romana",
+      "executedAt": "2026-12-28T13:43:09+08:00",
+      "backend": "codex-web-search",
+      "returnedResultCount": 18,
+      "success": true,
+      "hits": [
+        "CULTURA | Mula culmina la recuperación de la Villa Romana de Los Villaricos con una inversión de más de 2,8 millones de euros - Ayuntamiento de Mula (https://mula.es/web/cultura-mula-culmina-la-recuperacion-de-la-villa-romana-de-los-villaricos-con-una-inversion-de-mas-de-28-millones-de-euros/)",
+        "TURISMO | La Villa Romana de Los Villaricos abre sus puertas para dar a conocer su extraordinaria transformación - Ayuntamiento de Mula (https://mula.es/web/turismo-la-villa-romana-de-los-villaricos-abre-sus-puertas-para-dar-a-conocer-su-extraordinaria-transformacion/)",
+        "Mula culmina la recuperación de la Villa Romana de Los Villaricos con una inversión de más de 2,8 millones de euros (https://www.europapress.es/murcia/noticia-mula-culmina-recuperacion-villa-romana-villaricos-inversion-mas-28-millones-euros-20261225181453.html)",
+        "Los Villaricos – Web Oficial de Turismo de Mula (https://turismodemula.es/ver-y-hacer/cultura-y-patrimonio/yacimientos-arqueologicos/los-villaricos/)",
+        "Mula culmina la recuperación de la Villa Romana de Los Villaricos con una inversión de más de 2,8 millones de euros (https://cadenaser.com/murcia/2026/12/25/mula-culmina-la-recuperacion-de-la-villa-romana-de-los-villaricos-con-una-inversion-de-mas-de-28-millones-de-euros-radio-murcia/)",
+        "La Villa Romana de Los Villaricos de Mula revela sus secretos tras una inversión de más de 2,8 millones para su recuperación | Murcia Plaza (https://murciaplaza.com/murciaplaza/cultura-murcia/la-villa-romana-de-los-villaricos-de-mula-abre-sus-puertas-tras-una-inversion-de-mas-de-28-millones-para-su-recuperacion)",
+        "Mula reabre la villa romana de Los Villaricos tras 2,8 millones – La Boquera de Murcia (https://laboquerademurcia.es/villa-romana-villaricos-mula-visitas/)",
+        "Noticias - Ayuntamiento de Mula (https://mula.es/web/noticias/)",
+        "Mula culmina la recuperación de la Villa Romana de Los Villaricos con 2,8 millones (https://lasnoticiasrm.es/2026/12/mula-culmina-recuperacion-los-villaricos/)",
+        "Mula culmina la recuperación de la Villa Romana de Los Villaricos con una inversión de más de 2,8 millones de euros - EUROPAPRESS (https://fotos.europapress.es/fotonoticia/f8050415)",
+        "Mula presenta sus proyectos de patrimonio y vivienda en un encuentro regional de alcaldes (https://lasnoticiasrm.es/2026/12/mula-presenta-proyectos-patrimonio/)",
+        "Los Villaricos: la villa romana de Mula (Murcia) (https://dariomadrid.com/villa-romana-los-villaricos-mula/)",
+        "Anuncio de formalización de contrato (https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=WXtDEtktxx5uUbSig4KHJNHyL3PZFQQKao%2BGGFtkxZsPBUr%2B6PhV%2BjkZrlThUTGdjmPdivVb4%2FBRrhc3UDgZdutJ0Q2mBIFcHFt4nhYpjBr3GVhXrFFqN7yFncy7YfRK&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D#page=1)",
+        "# Anexo. Decreto de declaración de bien de interés cultural, con categoría de zona arqueológica, del yacimiento de los Villaricos de Mula (https://transparencia.carm.es/wres/transparencia/doc/Consejo_Gobierno/2020-03-18/punto_12_Villaricos_Mula.pdf#page=28)",
+        "El Gobierno central invierte 7,6 millones para la recuperación y puesta en valor de monumentos como el Hornillo de Águilas o el Castillejo de Murcia (https://cadenaser.com/murcia/2024/12/26/el-gobierno-central-invierte-76-millones-para-la-recuperacion-y-puesta-en-valor-de-monumentos-como-el-hornillo-de-aguilas-o-el-castillejo-de-murcia-radio-murcia/)",
+        "La última gran batalla de un castillo: convertirse en un salvavidas en la España rural (https://elpais.com/cultura/2024-09-04/la-ultima-gran-batalla-de-un-castillo-convertirse-en-un-salvavidas-en-la-espana-rural.html)",
+        "Mula propone un verano lleno de experiencias para saborear, caminar y descubrir su historia: rutas nocturnas, arqueología viva, música y gastronomía (https://cadenaser.com/murcia/2025/07/01/mula-propone-un-verano-lleno-de-experiencias-para-saborear-caminar-y-descubrir-su-historia-rutas-nocturnas-arqueologia-viva-musica-y-gastronomia-radio-murcia/)",
+        "El Festival de Guitarra y Villaricos, dos joyas de Mula en el escaparate de La Radio al Sol (https://cadenaser.com/murcia/2025/07/16/el-verano-tambien-se-vive-en-mula-con-la-radio-al-sol-radio-murcia/)"
+      ],
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "international_museum_operations",
+      "actualQuery": "Museo de Villena reabre 23 diciembre 2026 museo réplica ayuntamiento",
+      "executedAt": "2026-12-28T13:43:09+08:00",
+      "backend": "codex-web-search",
+      "returnedResultCount": 16,
+      "success": true,
+      "hits": [
+        "El Museo de Villena reabre casi cuatro meses después del robo del Tesoro y a la espera de sus réplicas | Alicante Plaza (https://alicanteplaza.es/alicanteplaza/elda-vinalopo-mitja/el-museo-de-villena-reabre-casi-cuatro-meses-despues-del-robo-del-tesoro-y-a-la-espera-de-sus-replicas)",
+        "Villena abre el MUVI el 23 de diciembre tras el robo del Tesoro - Portada.info - Periódico digital de Villena y Comarca (https://www.portada.info/villena-abre-el-muvi-el-23-de-diciembre-tras-el-robo-del-tesoro)",
+        "El Museu de Villena reobri dimecres mentre treballen en la rèplica del Tresor - À Punt (https://www.apuntmedia.es/noticies/societat/museu-villena-reobri-dimecres-treballen-replica-tresor_1_1917214.html)",
+        "VILLENA CIERRA LA COMISIÓN SOBRE EL ROBO DEL TESORO Y ANUNCIA LA REAPERTURA DEL MUVI ESTE MIÉRCOLES - MQR Villena (https://www.mqrvillena.com/villena-cierra-la-comision-sobre-el-robo-del-tesoro-y-anuncia-la-reapertura-del-muvi-este-miercoles-cierra-la-comision-sobre-el-robo-del-tesoro-y-anuncia-la-reapertura-del-muvi-este-miercoles/)",
+        "El MUVI reabrirá sus puertas el 23 de diciembre, casi cuatro meses después del robo del Tesoro de Villena | Alicante Plaza (https://alicanteplaza.es/alicanteplaza/elda-vinalopo-mitja/el-muvi-reabrira-sus-puertas-el-23-de-diciembre-casi-cuatro-meses-despues-del-robo-del-tesoro-de-villena)",
+        "El Museo de Villena reabre con la Sala del Tesoro cerrada tras el robo de agosto | El Diario de Málaga (https://www.eldiariodemalaga.es/cultura/el-museo-de-villena-reabre-con-la-sala-del-tesoro-cerrada-tras-el-robo-de-agosto/)",
+        "Reabre el Museo de Villena mientras se licita una réplica de las piezas robadas (https://www.larazon.es/comunidad-valenciana/reabre-museo-villena-mientras-licita-replica-piezas-robadas_202612236b2bb858ca3ee244ee0a6649.html)",
+        "El Museu de Villena reobri amb la sala del Tresor tancada (https://www.diarilaveu.cat/societat/el-museu-de-villena-reobri-amb-la-sala-del-tresor-tancada-663431/)",
+        "El Museo de Villena reabre el 23 de diciembre tras el robo del Tesoro (https://elperiodicodevillena.com/museo-villena-muvi-reapertura-23-diciembre-robo-tesoro/)",
+        "El Museo de Villena reabre este miércoles y contará con una réplica completa del Tesoro - Valle de las Uvas Aspe Noticias (https://valledelasuvas.es/2026/12/22/el-museo-de-villena-reabre-este-miercoles-y-contara-con-una-replica-completa-del-tesoro/)",
+        "Museo de Villena reabre tras el robo del Tesoro de Villena (https://infinews.com/eventos/museo-de-villena-reabre-tras-el-robo-del-tesoro-de-villena)",
+        "El Muvi reabre este miércoles tras el robo del Tesoro de Villena y a la espera de contar con una réplica del mismo | Onda Cero Radio (https://www.ondacero.es/emisoras/comunidad-valenciana/elche/noticias/muvi-reabre-este-miercoles-robo-tesoro-villena-espera-contar-replica-mismo_202612216b2936c2ca3ee244ee0907ab.html)",
+        "El Ayuntamiento anuncia la reapertura del MUVI y la elaboración de una réplica completa del Tesoro (https://cadenaser.com/comunitat-valenciana/2026/12/21/el-ayuntamiento-anuncia-la-reapertura-del-muvi-y-la-elaboracion-de-una-replica-completa-del-tesoro-radio-villena/)",
+        "El Museo de Villena reabre sus puertas cuatro meses después del robo del Tesoro (https://cadenaser.com/comunitat-valenciana/2026/12/23/sociedad-radio-villena/)",
+        "Tres meses después del robo del Tesoro de Villena, no hay pistas sobre los autores ni el paradero de las piezas (https://cadenaser.com/comunitat-valenciana/2026/11/27/tres-meses-despues-del-robo-del-tesoro-de-villena-no-hay-pistas-sobre-los-autores-ni-el-paradero-de-las-piezas-radio-valencia/)",
+        "Abren diligencias al alcalde de Villena y la directora del Museo por el robo del Tesoro (https://cadenaser.com/comunitat-valenciana/2026/09/29/abren-diligencias-al-alcalde-de-villena-y-la-directora-del-museo-por-el-robo-del-tesoro-radio-villena/)"
+      ],
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "international_repatriation",
+      "actualQuery": "Honolulu Museum of Art 23 December 2026 repatriation kapa Federal Register",
+      "executedAt": "2026-12-28T13:43:09+08:00",
+      "backend": "codex-web-search",
+      "returnedResultCount": 18,
+      "success": true,
+      "hits": [
+        "Federal Register, Volume 91 Issue 245 (Wednesday, December 23, 2026) (https://www.govinfo.gov/content/pkg/FR-2026-12-23/html/2026-26156.htm)",
+        "Federal Register / Vol. 91, No. 245 / Wednesday, December 23, 2026 / Notices (https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26159.pdf#page=2)",
+        "Federal Register, Wednesday, December 9, 2026 (https://www.govinfo.gov/content/pkg/FR-2026-12-09/xhtml/FR-2026-12-09.html)",
+        "Notice of Intended Repatriation: Honolulu Museum of Art, Honolulu, HI | Federal & State Law (https://federalstatelaw.com/federal-register/2026-26156)",
+        "Federal Register Vol. 91, Issue 245, Wednesday, December 23, 2026 | Govinfo (https://www.govinfo.gov/app/frtoc/2026-12-23)",
+        "Notice of Intended Repatriation: Honolulu Museum of Art, ... — Notice (2026-26156) | Interior Department | FRTracker (https://frtracker.app/fr/2026-26156)",
+        "SEC filings as they are published — Shamrock Wire (https://shamrockwire.com/filings?before=MTc5ODAwMjAwMDAwMDAwMHxmZWRlcmFsX3JlZ2lzdGVyfDIwMjYtMjYyMjM)",
+        "Federal Register Daily Dec 23, 2026 | PolicyQuant (https://policyquant.com/federal-register/)",
+        "Federal Register Volume 91 Issue 245 (Wednesday, December 23, 2026) (https://thefederalregister.org/issues/2026/12/23)",
+        "Notice of Intended Repatriation: Honolulu Museum of Art, Honolulu, HI | Notice | FedLedger (https://fedledger.io/r/fr-2026-26156)",
+        "Notice of Intended Repatriation: Honolulu Museum of Art, ... — Notice (2026-26156) | Interior Department | FRTracker (https://frtracker.app/fr/2026-26156?view=official)",
+        "NHA Federal Register NAGPRA Research Feed — Pilot (https://nativehistoryassociation.org/nagpra_research_feed.html)",
+        "Federal Register, Volume 91 Issue 235 (Wednesday, December 9, 2026) (https://www.govinfo.gov/content/pkg/FR-2026-12-09/html/2026-24944.htm)",
+        "Federal Register / Vol. 91, No. 173 / Wednesday, September 9, 2026 / Notices (https://www.govinfo.gov/content/pkg/FR-2026-09-09/pdf/FR-2026-09-09.pdf#page=130)",
+        "66734",
+        "Federal Register / Vol. 91, No. 209 / Friday, October 30, 2026 / Notices (https://www.govinfo.gov/content/pkg/FR-2026-10-30/pdf/2026-22160.pdf#page=1)",
+        "A famed NYC museum is closing two Native American halls. Harvard and others have taken similar steps (https://apnews.com/article/216a486a0d17b04699016513e47a0ad1)",
+        "American Museum of Natural History Closes Certain Displays Amid New Federal Regulations (https://time.com/6589334/natural-history-museum-native-american-displays-federal-regulations/)"
+      ],
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "international_institutions",
+      "actualQuery": "UNESCO ICOM ICOMOS ICCROM cultural heritage latest news December 23 24 25 26 27 2026",
+      "executedAt": "2026-12-28T13:43:09+08:00",
+      "backend": "codex-web-search",
+      "returnedResultCount": 21,
+      "success": true,
+      "hits": [
+        "News (https://whc.unesco.org/en/news/?index=1&maxrows=25&mode=list)",
+        "UNESCO and ICOMOS strengthen Ukraine’s capacity to integrate heritage protection into recovery and development processes (https://whc.unesco.org/en/news/2948/)",
+        "News (https://whc.unesco.org/en/news/calendarmode%3Dyear%26mode%3Dlist%26action%3Dhome%26maxrows%3D37)",
+        "News (https://whc.unesco.org/en/news/%26calendarmode%3Dyear%26index%3D1%26maxrows%3D65)",
+        "News (https://whc.unesco.org/en/news/?index=1&maxrows=119)",
+        "News (https://whc.unesco.org/en/news/?index=1&maxrows=89)",
+        "News (https://whc.unesco.org/en/news/%26calendarmode%3Dyear%26index%3D1%26maxrows%3D101)",
+        "News (https://whc.unesco.org/en/news/%3Fdate%3D2022-12-01%26calendarmode%3Dyear%26maxrows%3D45)",
+        "Creative Cities Network: News | UNESCO (https://www.unesco.org/en/creative-cities/news?hub=80094&page=0)",
+        "Creative Cities Network: News | UNESCO (https://www.unesco.org/en/creative-cities/news?hub=80094)",
+        "Search News | ICCROM (https://www.iccrom.org/news-events/news)",
+        "UNESCO and ICOMOS strengthen Ukraine's capacity to integrate heritage protection into recovery and development processes - EIN Presswire (https://www.einnews.com/pr_news/964301947/unesco-and-icomos-strengthen-ukraine-s-capacity-to-integrate-heritage-protection-into-recovery-and-development-processes)",
+        "Operational Guidelines for the Implementation of the World Heritage Convention (WHC.26/01) - 29 July 2026 (https://www.unesco.de/assets/dokumente/Kultur/02_Welterbe/OG_2026_document-57-59.pdf#page=18)",
+        "Report of the Advisory Bodies (https://whc.unesco.org/document/226078#page=6)",
+        "Report of the Advisory Bodies (https://whc.unesco.org/document/226078#page=9)",
+        "Report of the Advisory Bodies (https://whc.unesco.org/document/226078#page=10)",
+        "Las gárgolas 'empaladas' del Hostal dividen al Icomos: debate abierto sobre el futuro de los caños (https://cadenaser.com/galicia/2026/11/17/las-gargolas-empaladas-del-hostal-dividen-al-icomos-debate-abierto-sobre-el-futuro-de-los-canos-radio-galicia/)",
+        "Icomos, órgano consultivo de la Unesco, defiende retirar los tubos de las gárgolas \"sodomizadas\" de Santiago (https://elpais.com/espana/galicia/2026-11-06/icomos-organo-consultivo-de-la-unesco-defiende-retirar-los-tubos-de-las-gargolas-sodomizadas-de-santiago.html)",
+        "UNESCO adds Black Christ pilgrimage and Maya cooking traditions to cultural heritage list (https://apnews.com/article/fa97125692b0d774cf87218c67b6a80d)",
+        "La Unesco frena la candidatura de la Ribeira Sacra a Patrimonio de la Humanidad (https://elpais.com/espana/galicia/2026-07-27/la-unesco-frena-la-candidatura-de-la-ribeira-sacra-a-patrimonio-de-la-humanidad.html)",
+        "UNESCO adds France's D-Day landing beaches, Greece's Mount Olympus to World Heritage List (https://apnews.com/article/1d3fabaa482d9384b1cb0b5c917ce5d5)"
+      ],
+      "acceptedRawCount": 0
+    },
+    {
+      "queryFamily": "international_institution_source_check",
+      "actualQuery": "open:https://www.unesco.org/en/culture",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 0,
+      "result": "查看文化栏目"
+    },
+    {
+      "queryFamily": "international_institution_source_check",
+      "actualQuery": "open:https://whc.unesco.org/en/news/",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 0,
+      "result": "查看世界遗产中心新闻索引"
+    },
+    {
+      "queryFamily": "international_institution_source_check",
+      "actualQuery": "open:https://icom.museum/en/news/",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 0,
+      "result": "查看ICOM新闻索引"
+    },
+    {
+      "queryFamily": "international_institution_source_check",
+      "actualQuery": "open:https://www.icomos.org/en/news/",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 0,
+      "result": "查看ICOMOS新闻索引"
+    },
+    {
+      "queryFamily": "international_institution_source_check",
+      "actualQuery": "open:https://www.iccrom.org/news-events/news",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": false,
+      "returnedResultCount": 0,
+      "acceptedRawCount": 0,
+      "result": "网页回读错误，保留覆盖缺口"
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.suzhou.gov.cn/szsrmzf/szyw/202612/46092e14034b47e3a6f7617b7892ba20.shtml",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:http://www.cq.xinhuanet.com/20261223/6098e284aaec4d6687fa9fc5c1a877c7/c.html",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.news.cn/photo/20261227/dcb519f5b089447381993e55ae6ed0d8/c.html",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.chinanews.com.cn/sh/2026/12-26/10755321.shtml",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www3.xinhuanet.com/politics/20261226/c7a6610a40d141a4892d089f16279b2c/c.html",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.shanghaimuseum.net/mu/frontend/pg/m/en/service/visit-east",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://kuwaittimes.com/article/56073/kuwait/other-news/kuwaiti-french-mission-unearths-ancient-church-on-failaka-island/",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://mula.es/web/cultura-mula-culmina-la-recuperacion-de-la-villa-romana-de-los-villaricos-con-una-inversion-de-mas-de-28-millones-de-euros/",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://cadenaser.com/comunitat-valenciana/2026/12/23/sociedad-radio-villena/",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.govinfo.gov/content/pkg/FR-2026-12-23/html/2026-26156.htm",
+      "executedAt": "2026-12-28T13:51:21+08:00",
+      "backend": "codex-web-source-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    }
+  ],
+  "supplementalDiscoveryRecords": [
+    {
+      "eventId": "event-b8d9c8be5ae6",
+      "title": "苏州成立南方文物建筑保护修缮技术培训基地",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202612/46092e14034b47e3a6f7617b7892ba20.shtml",
+      "scope": "domestic",
+      "publishedDate": "2026-12-25",
+      "publisher": "苏州市人民政府",
+      "discoveredVia": "direct_source_review",
+      "discoveryQuery": "原文回读：https://www.suzhou.gov.cn/szsrmzf/szyw/202612/46092e14034b47e3a6f7617b7892ba20.shtml",
+      "discoveredAt": "2026-12-28T13:51:21+08:00",
+      "queryFamily": "supplemental_source_review",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "国家文物局布局的区域技能基地揭牌并开班，把修缮培训与保护工程实践衔接。"
+    },
+    {
+      "eventId": "event-7b73e5166620",
+      "title": "川渝共同揭晓九项年度重要考古发现",
+      "url": "http://www.cq.xinhuanet.com/20261223/6098e284aaec4d6687fa9fc5c1a877c7/c.html",
+      "scope": "domestic",
+      "publishedDate": "2026-12-23",
+      "publisher": "新华网重庆频道",
+      "discoveredVia": "direct_source_review",
+      "discoveryQuery": "原文回读：http://www.cq.xinhuanet.com/20261223/6098e284aaec4d6687fa9fc5c1a877c7/c.html",
+      "discoveredAt": "2026-12-28T13:51:21+08:00",
+      "queryFamily": "supplemental_source_review",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "川渝同行评议形成年度公布行动，报选的金沙与中堡都包含具体新材料。 同期新华系出处分别证明跨馆借展、藏品上展、川渝考古公布或中柬发掘，事件和事实依据各自独立。"
+    },
+    {
+      "eventId": "event-5cbafcc85a53",
+      "title": "河北博物院与科威特伊斯兰珍宝馆合办莫卧儿宫廷展",
+      "url": "https://www.news.cn/photo/20261227/dcb519f5b089447381993e55ae6ed0d8/c.html",
+      "scope": "domestic",
+      "publishedDate": "2026-12-27",
+      "publisher": "新华网",
+      "discoveredVia": "web_search",
+      "discoveryQuery": "河北博物院 2026年12月27日 莫卧儿王朝 宫廷珍宝 展 新华",
+      "discoveredAt": "2026-12-28T13:43:09+08:00",
+      "queryFamily": "domestic_exhibitions",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "省级博物馆引入跨境收藏，展品组合可具体呈现南亚宫廷物质文化。 同期新华系出处分别证明跨馆借展、藏品上展、川渝考古公布或中柬发掘，事件和事实依据各自独立。"
+    },
+    {
+      "eventId": "event-71f492dff077",
+      "title": "农安县博物馆接收家族捐赠的辽代白瓷皮囊壶",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755321.shtml",
+      "scope": "domestic",
+      "publishedDate": "2026-12-26",
+      "publisher": "中国新闻网",
+      "discoveredVia": "web_search",
+      "discoveryQuery": "农安县博物馆 12月26日 2026 辽瓷 捐赠 皮囊壶",
+      "discoveredAt": "2026-12-28T13:43:09+08:00",
+      "queryFamily": "domestic_collection",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "家族藏品完成正式移交并进入地方博物馆展陈，增补农安辽金收藏的可研究实物。"
+    },
+    {
+      "eventId": "event-27a008ad5a1a",
+      "title": "温州博物馆将公众捐赠的靖康通宝补入宋钱展",
+      "url": "https://www3.xinhuanet.com/politics/20261226/c7a6610a40d141a4892d089f16279b2c/c.html",
+      "scope": "domestic",
+      "publishedDate": "2026-12-26",
+      "publisher": "新华社",
+      "discoveredVia": "direct_source_review",
+      "discoveryQuery": "原文回读：https://www3.xinhuanet.com/politics/20261226/c7a6610a40d141a4892d089f16279b2c/c.html",
+      "discoveredAt": "2026-12-28T13:51:21+08:00",
+      "queryFamily": "supplemental_source_review",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "公众捐赠经馆方鉴定后填补在展的钱币谱系缺口，出现可核实的展陈变更。 同期新华系出处分别证明跨馆借展、藏品上展、川渝考古公布或中柬发掘，事件和事实依据各自独立。"
+    },
+    {
+      "eventId": "event-5841e87386fe",
+      "title": "上海博物馆东馆阶段性延时至21时",
+      "url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/en/service/visit-east",
+      "scope": "domestic",
+      "publishedDate": "2026-12-22",
+      "publisher": "上海博物馆",
+      "discoveredVia": "web_search",
+      "discoveryQuery": "上海博物馆 东馆 2026年12月23日 延时 开放 21时",
+      "discoveredAt": "2026-12-28T13:43:09+08:00",
+      "queryFamily": "domestic_operations",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "在两周窗口内改变东馆现场开放安排，夜间服务涉及展厅开放和专项预约两类规则。"
+    },
+    {
+      "eventId": "event-d83fbfaa2aea",
+      "title": "中柬联合考古队公布拜林孔雀地遗址阶段性成果",
+      "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "scope": "international",
+      "publishedDate": "2026-12-27",
+      "publisher": "国家文物局",
+      "discoveredVia": "direct_source_review",
+      "discoveryQuery": "原文回读：http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "discoveredAt": "2026-12-28T13:51:21+08:00",
+      "queryFamily": "supplemental_source_review",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "中柬首次史前考古合作公布现场工作阶段成果，明确遗迹、采样环节与研究问题。 同期新华系出处分别证明跨馆借展、藏品上展、川渝考古公布或中柬发掘，事件和事实依据各自独立。"
+    },
+    {
+      "eventId": "event-0513743438f9",
+      "title": "科威特菲莱卡岛公布一处较早的教堂遗迹",
+      "url": "https://kuwaittimes.com/article/56073/kuwait/other-news/kuwaiti-french-mission-unearths-ancient-church-on-failaka-island/",
+      "scope": "international",
+      "publishedDate": "2026-12-23",
+      "publisher": "Kuwait Times",
+      "discoveredVia": "web_search",
+      "discoveryQuery": "Failaka Al-Qusour 23 December 2026 archaeological mission church Kuwait",
+      "discoveredAt": "2026-12-28T13:43:09+08:00",
+      "queryFamily": "international_archaeology",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "新揭露的建筑结构及改造痕迹为修道院扩建阶段提供独立物证。"
+    },
+    {
+      "eventId": "event-c94fb6629acd",
+      "title": "西班牙穆拉公布洛斯比利亚里科斯罗马别墅保护工程成果",
+      "url": "https://mula.es/web/cultura-mula-culmina-la-recuperacion-de-la-villa-romana-de-los-villaricos-con-una-inversion-de-mas-de-28-millones-de-euros/",
+      "scope": "international",
+      "publishedDate": "2026-12-23",
+      "publisher": "穆拉市政府",
+      "discoveredVia": "web_search",
+      "discoveryQuery": "Mula culmina recuperación Los Villaricos 23 diciembre 2026 villa romana",
+      "discoveredAt": "2026-12-28T13:43:09+08:00",
+      "queryFamily": "international_conservation",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "已公布完成阶段与公众可验证的开放安排，属于保护项目的具体里程碑。"
+    },
+    {
+      "eventId": "event-2e69c18290e6",
+      "title": "西班牙比列纳博物馆闭馆四个月后重新开放",
+      "url": "https://cadenaser.com/comunitat-valenciana/2026/12/23/sociedad-radio-villena/",
+      "scope": "international",
+      "publishedDate": "2026-12-23",
+      "publisher": "Cadena SER",
+      "discoveredVia": "web_search",
+      "discoveryQuery": "Museo de Villena reabre 23 diciembre 2026 museo réplica ayuntamiento",
+      "discoveredAt": "2026-12-28T13:43:09+08:00",
+      "queryFamily": "international_museum_operations",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "复馆已由当地媒体现场报道确认，市政府文件说明复馆期间的展陈安排。 8月已刊暂停事件，本次核实恢复开放与完整复制计划。"
+    },
+    {
+      "eventId": "event-1be77e8e5160",
+      "title": "檀香山艺术博物馆公示两片夏威夷树皮布拟返还",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/html/2026-26156.htm",
+      "scope": "international",
+      "publishedDate": "2026-12-23",
+      "publisher": "美国《联邦公报》",
+      "discoveredVia": "web_search",
+      "discoveryQuery": "Honolulu Museum of Art 23 December 2026 repatriation kapa Federal Register",
+      "discoveredAt": "2026-12-28T13:43:09+08:00",
+      "queryFamily": "international_repatriation",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "具体实物拟返还公示已发布，可区分馆方认定、申请程序与正式交接。"
+    },
+    {
+      "eventId": "event-79f3de002be1",
+      "title": "中柬联合史前考古工作取得重要进展",
+      "url": "http://hb.xinhuanet.com/20261226/b40366e7e1d94fc19dc81a29473705eb/c.html",
+      "duplicateOf": "event-d83fbfaa2aea",
+      "duplicateStatus": "same_day_duplicate",
+      "supplementalTriage": "rejected",
+      "supplementalTriageReason": "与12月24日金边阶段成果发布为同一事件，已合并新华社正文作辅证。",
+      "discoveredVia": "automated_source_scan"
+    }
+  ],
+  "highAndMediumPriorityReview": [
+    {
+      "eventId": "event-b8d9c8be5ae6",
+      "title": "南方文物建筑保护修缮技术培训基地在苏州成立",
+      "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "reviewDecision": "selected",
+      "reviewReason": "国家文物局布局的区域技能基地揭牌并开班，把修缮培训与保护工程实践衔接。"
+    },
+    {
+      "eventId": "event-ade72700bf22",
+      "title": "Hayden Museum lands grants for depot rehab, newspaper digitization",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEtLVFhJYVQ2SVVJOWJsNVQ2UkgtSWcwOFpmYTllN0dFMF9EbnRBMk9rbE9jdUpzLVZhT3luckdJdkJ0MG4yNjJEZTl2eC1mZDFGRFlIVnpqUTlILVZtdFFfeFI3b2pnX0xrNVRjTjhJdlk4N0Z5elROend6RjFnUGFJZWptN2R5ekZ6d2g2cF95OTZya3hMeV8ydDFHRkFPNnNQZQ?oc=5",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "地方原报道访问受限，已读行业报道援引馆方访谈，尚未核实拨款发布原文。"
+    },
+    {
+      "eventId": "event-97895a7b7904",
+      "title": "《陕西省文物事业发展“十五五”规划》印发",
+      "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "reviewDecision": "rejected",
+      "reviewReason": "国家文物局摘编确认12月21日印发，超出窗口。"
+    },
+    {
+      "eventId": "event-d83fbfaa2aea",
+      "title": "武汉大学中柬联合考古队在柬开展史前考古合作",
+      "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "reviewDecision": "selected",
+      "reviewReason": "中柬首次史前考古合作公布现场工作阶段成果，明确遗迹、采样环节与研究问题。 同期新华系出处分别证明跨馆借展、藏品上展、川渝考古公布或中柬发掘，事件和事实依据各自独立。"
+    },
+    {
+      "eventId": "event-2932d2c41ea4",
+      "title": "贵州印发5个褒扬纪念工作指引 规范烈士纪念设施保护管理 - https://www.gzastv.cn/",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fdmZGX1dBWk82c091dmRoNFF1UDdUWng1Sjc1dU5sTUNYel9LWk5GMHZYSm5USGZGeVRXZ1ZDaWp2T01Ub3RGNFBlak1Ia1BnaUJVT2FOOWhxUU5G?oc=5",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "仅查到转载或非本次指引的主管部门页面，尚无可核验的当期正式发布依据。"
+    },
+    {
+      "eventId": "event-a7d4204da5ec",
+      "title": "日照两城镇遗址博物馆面向社会开放",
+      "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "reviewDecision": "rejected",
+      "reviewReason": "12月20日开放已于12月21日刊发。"
+    },
+    {
+      "eventId": "event-eba44b8ea831",
+      "title": "2026年湖熟文化学术成果专家论证会举办",
+      "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "论证会举办日为12月19日，超出本期窗口。"
+    },
+    {
+      "eventId": "event-f4367a04131d",
+      "title": "第三届费尔干纳—洛阳田野考古技术实训班举办",
+      "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "主管部门摘编仅称近日，开班日期尚未确认。"
+    },
+    {
+      "eventId": "event-18b5dea2458b",
+      "title": "漂泊海外80载 珍贵帛书“完璧归国” - 湖南省人民政府",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OalhJbS1lVjc1VS1QWXNmUm4wMTAzM3V4OFhtUC1fN182clctSnFDWVd0SXdaSGU1eEs0R2tnelhxeFRtcG85TUVmMDFwclNiUGI5QVFNQXZCSy1IWHlZcWRfTFRSMVh6OVhtcjdHRlhBQWNxczNaeHFySQ?oc=5",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-a1e1bb21ed14",
+      "title": "新时代文物追索返还工作取得显著成就",
+      "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-355521fa304d",
+      "title": "益山世界遗产中心：从百济遗址地图到屋顶观景台",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80RzBwZk8yQUJfd21tTDlLSmozWDBCOHF2N2x3WlZnSDlNSEZJdG9nS1dNb2xOWmNDQ3pWdktHdzJmUGIyZjdHeU9rZG5KQm9seEZIWGM0UTFIU001RDhjcjdYZkJxeXphRnh0OUNaWmFKdw?oc=5",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-34fb57580e47",
+      "title": "深度｜流失美国的子弹库帛书三卷全部回归，已运至湖南",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6VFNHclBZajZPc1dXQWdtMXJQdm5OdkVOdVhSUl9qR3N5RVlmaGh0SnUtLWJVRkhnbS1GLVk3eVN4QTBjUE9zOUZyUWhHMVNLanlWNHpxd29abEpReGtDMA?oc=5",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-b624645ba477",
+      "title": "子弹库帛书全部归国，国家文物局高度赞赏赛克勒基金会",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoeEZDYUJRRnNfanBPZVZKbG8yNjcyOEZPZWhsVkVuMTM0UDNkclNmTWp1dG1aS3RFVFdzVnJ3SUExeFJ0ZkNWcnJuaDB6bURRLVhIQW84ci1FWFpWZUg1Yw?oc=5",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-a517cda87d5e",
+      "title": "三卷终合璧！流失80载子弹库帛书第一卷完整归国 - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HazBIdWtDRHdKakFRTzh5WUpwbGM1X09IYVRiaDk0cTJwb1FQbmhla1RCWE5Rb21lM2s3WEZMVDBUTnNMOVRhd0g0M1U1dGFmRVBrdDM5RTZHUQ?oc=5",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-c267114cce54",
+      "title": "2026年度川渝地区重要考古发现揭晓",
+      "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-dff590a77c69",
+      "title": "子弹库战国帛书（第一卷）回归祖国新闻发布会在京召开",
+      "url": "http://www.ncha.gov.cn/art/2026/12/25/art_722_206617.html",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-415f066b15c1",
+      "title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+      "url": "http://www.ncha.gov.cn/art/2026/12/25/art_722_206615.html",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-1ec896b3076a",
+      "title": "东西问丨段勇：法国颁布文物返还法律对中国有何现实机遇？",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SVzMyQ3NTbDNZaENwbENMNkpZdjJ4OTVha0RPRXdrOS0wSjY3eEZaNzZ2dkJudUhSa0RzMHJsRDhhMmo3emstS1BDRERjLVZXZzdLZzF6ejlZR0J0amVndkllVFhSdUI3SVE?oc=5",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-0fe19d8e90f9",
+      "title": "钱学森与武汉生物工程学院博物馆焕新开馆 - 中国教育在线",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oYW80Q29OS3FYX2ZpUU45V0Y0RVlJZDNHNWRnOEZNcW5PZFFaN2UtbEtBZmk2WHpEdVNHRmcyamlKenhyNjd0TUUxeUNBRGN0VmJMb056THdPUE1INVZCVXR2RjV5aUlE?oc=5",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-f1091a6e7396",
+      "title": "国宝重器“拍CT” 湖北曾侯乙建鼓座研究成果发布",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-25/10755003.shtml",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-140a8f42c4cc",
+      "title": "【溯源甘肃】礼县四角坪遗址考古发现",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84Y3N6VWFEOU5xbjFiUnZ6YkI4VGxEeGNQS0pzd09EcmxTNEJaMUdod1V0OFhyaGprVVRfd0RGMXZwV2tmaU1kVW9jbm5Xdjg4ZUI0UUg3aVQ2RWJQQnZ4alF1TkNzeFdVYVBGSHhmTnFmMWM?oc=5",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-e6728a471f2d",
+      "title": "PM: Exceptional archaeological discovery in south Saqqara highlights Egypt’s rich heritage - الهيئة العامة للاستعلامات",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZG1vb0lybkYzb0RVXy1WMHlqS0NjWG9McGJIU3VZMEVsbERPb0lPRXFHakp3b2tsY3dwaUJ4Z0hsN3VYMmZKVzlLMEM3bkdEcERSUjNiRFhQR3BaOHMwYUNmdmpPcDZFdlF1UWhfTkVSOHAyazM1SGNpM1NTNlMxQnRqTnRpQUZwNFV6akdkVlVMT0gwZFNHbnItSzFucmFzdkJhZHE5VFcxWjdNUjVjOEdPZC11UmZtdHJhbkZYNVVHYzBPOF9JVXZn?oc=5",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    },
+    {
+      "eventId": "event-fc570971e54d",
+      "title": "安徽建立“大思政课”馆校协同育人实践基地",
+      "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "reviewDecision": "needs_verification",
+      "reviewReason": "在广域发现证据队列留存，尚无实际核验达到发布标准的近期正文。"
+    }
+  ],
+  "evidenceQualification": {
+    "status": "completed",
+    "method": "保留固定入口与常规检索审计，独立检索并逐条回读入选正文、时间和动作。",
+    "automaticResolverStatus": "原例行运行证据回溯长时间未产出，回退采集保留真实入口和RSS查询，由人工逐条完成出版证据回读。"
+  },
+  "finalEditorialPool": {
+    "status": "completed",
+    "rawQualifiedEvents": 19,
+    "canonicalUniqueEvents": 19,
+    "editoriallyReviewed": 19,
+    "events": [
+      {
+        "eventId": "event-b8d9c8be5ae6",
+        "title": "苏州成立南方文物建筑保护修缮技术培训基地",
+        "representativeTitle": "苏州成立南方文物建筑保护修缮技术培训基地",
+        "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202612/46092e14034b47e3a6f7617b7892ba20.shtml",
+        "publishedDate": "2026-12-25",
+        "scope": "domestic",
+        "reportCount": 5,
+        "sourceDomains": [
+          "ncha.gov.cn",
+          "www.ncha.gov.cn",
+          "凤凰网"
+        ],
+        "publisherDomains": [
+          "feng.ifeng.com",
+          "ncha.gov.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "candidateDisposition": "evidence_qualified",
+        "claimRisk": "ordinary",
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "filterReasons": [
+          "discovery_only_needs_evidence_upgrade"
+        ],
+        "editorialPriorityScore": 90,
+        "editorialPriorityLabel": "high",
+        "editorialReasons": [
+          "national_or_industry_policy",
+          "sustained_public_attention",
+          "primary_freshness",
+          "routine_or_peripheral_activity_penalty",
+          "verified_recent_action",
+          "manual_editorial_review"
+        ],
+        "highLevelCulturalDiplomacy": false,
+        "museumCollectionOrPublicIncident": false,
+        "publicSalience": {
+          "level": "sustained_public_attention",
+          "independentCoverageCount": 2,
+          "publisherDiversity": 2,
+          "sourceTypeDiversity": 2,
+          "coverageDates": [
+            "2026-12-24",
+            "2026-12-27"
+          ],
+          "sourceTypes": [
+            "official_institution",
+            "other_publisher"
+          ],
+          "reason": "sustained_public_attention"
+        },
+        "independentCoverageCount": 2,
+        "editorialPriorityRank": 2,
+        "evidenceQueueClass": "priority",
+        "nearThresholdRescueEligible": false,
+        "nearThresholdRescueAttempted": null,
+        "previousEditorialRejection": false,
+        "previousEditorialRejectionDate": null,
+        "previousEditorialRejectionOf": null,
+        "previousEditorialRejectionReason": null,
+        "previousEditorialRejectionLedgerPath": null,
+        "evidenceUpgradeStatus": "queued",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceFailureReason": null,
+        "evidenceFailureType": null,
+        "evidenceSources": [
+          {
+            "name": "苏州市人民政府",
+            "publisher": "苏州市人民政府",
+            "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202612/46092e14034b47e3a6f7617b7892ba20.shtml",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-25"
+          }
+        ],
+        "evidenceUpgradeQueries": null,
+        "evidenceUpgradeSourcesChecked": null,
+        "evidenceResolutionAttempts": null,
+        "contentItemId": "digest-b74326547b73b9855040",
+        "isDigestItem": true,
+        "sourceDocumentTitle": "一周文物动态摘编（12.19-12.26）",
+        "publicationDateBasis": "digest_publication",
+        "eventDate": null,
+        "eventDateStatus": "requires_editorial_verification",
+        "sourceRegionLabel": "",
+        "topic": "文物保护 · 江苏",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "国家文物局布局的区域技能基地揭牌并开班，把修缮培训与保护工程实践衔接。",
+        "discoveredAt": "2026-12-28T13:51:21+08:00",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "原文回读：https://www.suzhou.gov.cn/szsrmzf/szyw/202612/46092e14034b47e3a6f7617b7892ba20.shtml",
+        "discoverySourceType": "direct_source_review"
+      },
+      {
+        "eventId": "event-7b73e5166620",
+        "title": "川渝共同揭晓九项年度重要考古发现",
+        "representativeTitle": "川渝共同揭晓九项年度重要考古发现",
+        "url": "http://www.cq.xinhuanet.com/20261223/6098e284aaec4d6687fa9fc5c1a877c7/c.html",
+        "publishedDate": "2026-12-23",
+        "scope": "domestic",
+        "reportCount": 1,
+        "sourceDomains": [
+          "www.cq.xinhuanet.com"
+        ],
+        "publisherDomains": [
+          "cq.xinhuanet.com"
+        ],
+        "freshnessTier": "backfill_3_7d",
+        "candidateDisposition": "evidence_qualified",
+        "claimRisk": "ordinary",
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "filterReasons": [],
+        "editorialPriorityScore": 22,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "backfill_freshness",
+          "verified_recent_action",
+          "manual_editorial_review"
+        ],
+        "highLevelCulturalDiplomacy": false,
+        "museumCollectionOrPublicIncident": false,
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-23"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "editorialPriorityRank": 1145,
+        "evidenceQueueClass": "not_eligible",
+        "nearThresholdRescueEligible": false,
+        "nearThresholdRescueAttempted": null,
+        "previousEditorialRejection": false,
+        "previousEditorialRejectionDate": null,
+        "previousEditorialRejectionOf": null,
+        "previousEditorialRejectionReason": null,
+        "previousEditorialRejectionLedgerPath": null,
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceFailureReason": null,
+        "evidenceFailureType": null,
+        "evidenceSources": [
+          {
+            "name": "新华网重庆频道",
+            "publisher": "新华网重庆频道",
+            "url": "http://www.cq.xinhuanet.com/20261223/6098e284aaec4d6687fa9fc5c1a877c7/c.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-23"
+          }
+        ],
+        "evidenceUpgradeQueries": null,
+        "evidenceUpgradeSourcesChecked": null,
+        "evidenceResolutionAttempts": null,
+        "contentItemId": null,
+        "isDigestItem": null,
+        "sourceDocumentTitle": null,
+        "publicationDateBasis": null,
+        "eventDate": null,
+        "eventDateStatus": null,
+        "sourceRegionLabel": null,
+        "topic": "考古 · 川渝",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "川渝同行评议形成年度公布行动，报选的金沙与中堡都包含具体新材料。 同期新华系出处分别证明跨馆借展、藏品上展、川渝考古公布或中柬发掘，事件和事实依据各自独立。",
+        "discoveredAt": "2026-12-28T13:51:21+08:00",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "原文回读：http://www.cq.xinhuanet.com/20261223/6098e284aaec4d6687fa9fc5c1a877c7/c.html",
+        "discoverySourceType": "direct_source_review"
+      },
+      {
+        "eventId": "event-5cbafcc85a53",
+        "title": "河北博物院与科威特伊斯兰珍宝馆合办莫卧儿宫廷展",
+        "representativeTitle": "河北博物院与科威特伊斯兰珍宝馆合办莫卧儿宫廷展",
+        "url": "https://www.news.cn/photo/20261227/dcb519f5b089447381993e55ae6ed0d8/c.html",
+        "publishedDate": "2026-12-27",
+        "scope": "domestic",
+        "topic": "展览 · 河北",
+        "candidateDisposition": "evidence_qualified",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceSources": [
+          {
+            "name": "新华网",
+            "publisher": "新华网",
+            "url": "https://www.news.cn/photo/20261227/dcb519f5b089447381993e55ae6ed0d8/c.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-27"
+          },
+          {
+            "name": "河北广播电视台",
+            "publisher": "河北广播电视台",
+            "url": "https://www.hebtv.com/0/0rmhlm/qy/hbxwlb/lbhj/12664613.shtml",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "corroborating",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-27",
+            "provisionalScope": "article_only"
+          }
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "省级博物馆引入跨境收藏，展品组合可具体呈现南亚宫廷物质文化。 同期新华系出处分别证明跨馆借展、藏品上展、川渝考古公布或中柬发掘，事件和事实依据各自独立。",
+        "editorialReasons": [
+          "verified_recent_action",
+          "manual_editorial_review"
+        ],
+        "discoveredAt": "2026-12-28T13:43:09+08:00",
+        "discoveredVia": "web_search",
+        "discoveryQuery": "河北博物院 2026年12月27日 莫卧儿王朝 宫廷珍宝 展 新华",
+        "discoverySourceType": "web_search"
+      },
+      {
+        "eventId": "event-71f492dff077",
+        "title": "农安县博物馆接收家族捐赠的辽代白瓷皮囊壶",
+        "representativeTitle": "农安县博物馆接收家族捐赠的辽代白瓷皮囊壶",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755321.shtml",
+        "publishedDate": "2026-12-26",
+        "scope": "domestic",
+        "topic": "博物馆 · 吉林",
+        "candidateDisposition": "evidence_qualified",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceSources": [
+          {
+            "name": "中国新闻网",
+            "publisher": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755321.shtml",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-26"
+          }
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "家族藏品完成正式移交并进入地方博物馆展陈，增补农安辽金收藏的可研究实物。",
+        "editorialReasons": [
+          "verified_recent_action",
+          "manual_editorial_review"
+        ],
+        "discoveredAt": "2026-12-28T13:43:09+08:00",
+        "discoveredVia": "web_search",
+        "discoveryQuery": "农安县博物馆 12月26日 2026 辽瓷 捐赠 皮囊壶",
+        "discoverySourceType": "web_search"
+      },
+      {
+        "eventId": "event-27a008ad5a1a",
+        "title": "温州博物馆将公众捐赠的靖康通宝补入宋钱展",
+        "representativeTitle": "温州博物馆将公众捐赠的靖康通宝补入宋钱展",
+        "url": "https://www3.xinhuanet.com/politics/20261226/c7a6610a40d141a4892d089f16279b2c/c.html",
+        "publishedDate": "2026-12-26",
+        "scope": "domestic",
+        "reportCount": 1,
+        "sourceDomains": [
+          "www.zj.xinhuanet.com"
+        ],
+        "publisherDomains": [
+          "zj.xinhuanet.com"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "candidateDisposition": "evidence_qualified",
+        "claimRisk": "ordinary",
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "filterReasons": [],
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness",
+          "verified_recent_action",
+          "manual_editorial_review"
+        ],
+        "highLevelCulturalDiplomacy": false,
+        "museumCollectionOrPublicIncident": false,
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-26"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "editorialPriorityRank": 382,
+        "evidenceQueueClass": "not_eligible",
+        "nearThresholdRescueEligible": false,
+        "nearThresholdRescueAttempted": null,
+        "previousEditorialRejection": false,
+        "previousEditorialRejectionDate": null,
+        "previousEditorialRejectionOf": null,
+        "previousEditorialRejectionReason": null,
+        "previousEditorialRejectionLedgerPath": null,
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceFailureReason": null,
+        "evidenceFailureType": null,
+        "evidenceSources": [
+          {
+            "name": "新华社",
+            "publisher": "新华社",
+            "url": "https://www3.xinhuanet.com/politics/20261226/c7a6610a40d141a4892d089f16279b2c/c.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-26"
+          }
+        ],
+        "evidenceUpgradeQueries": null,
+        "evidenceUpgradeSourcesChecked": null,
+        "evidenceResolutionAttempts": null,
+        "contentItemId": null,
+        "isDigestItem": null,
+        "sourceDocumentTitle": null,
+        "publicationDateBasis": null,
+        "eventDate": null,
+        "eventDateStatus": null,
+        "sourceRegionLabel": null,
+        "topic": "博物馆 · 浙江",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "公众捐赠经馆方鉴定后填补在展的钱币谱系缺口，出现可核实的展陈变更。 同期新华系出处分别证明跨馆借展、藏品上展、川渝考古公布或中柬发掘，事件和事实依据各自独立。",
+        "discoveredAt": "2026-12-28T13:51:21+08:00",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "原文回读：https://www3.xinhuanet.com/politics/20261226/c7a6610a40d141a4892d089f16279b2c/c.html",
+        "discoverySourceType": "direct_source_review"
+      },
+      {
+        "eventId": "event-5841e87386fe",
+        "title": "上海博物馆东馆阶段性延时至21时",
+        "representativeTitle": "上海博物馆东馆阶段性延时至21时",
+        "url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/en/service/visit-east",
+        "publishedDate": "2026-12-22",
+        "scope": "domestic",
+        "topic": "博物馆 · 上海",
+        "candidateDisposition": "evidence_qualified",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceSources": [
+          {
+            "name": "上海博物馆",
+            "publisher": "上海博物馆",
+            "url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/en/service/visit-east",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publicationDateBasis": "undated_service_page_event_dates_in_body"
+          },
+          {
+            "name": "澎湃新闻",
+            "publisher": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34763099",
+            "tier": "B",
+            "articleVerified": true,
+            "sourceRelationship": "corroborating",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-22"
+          }
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "在两周窗口内改变东馆现场开放安排，夜间服务涉及展厅开放和专项预约两类规则。",
+        "editorialReasons": [
+          "verified_recent_action",
+          "manual_editorial_review"
+        ],
+        "discoveredAt": "2026-12-28T13:43:09+08:00",
+        "discoveredVia": "web_search",
+        "discoveryQuery": "上海博物馆 东馆 2026年12月23日 延时 开放 21时",
+        "discoverySourceType": "web_search"
+      },
+      {
+        "eventId": "event-d83fbfaa2aea",
+        "title": "中柬联合考古队公布拜林孔雀地遗址阶段性成果",
+        "representativeTitle": "中柬联合考古队公布拜林孔雀地遗址阶段性成果",
+        "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+        "publishedDate": "2026-12-27",
+        "scope": "international",
+        "reportCount": 2,
+        "sourceDomains": [
+          "ncha.gov.cn",
+          "www.ncha.gov.cn"
+        ],
+        "publisherDomains": [
+          "ncha.gov.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "candidateDisposition": "evidence_qualified",
+        "claimRisk": "ordinary",
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "filterReasons": [
+          "discovery_only_needs_evidence_upgrade"
+        ],
+        "editorialPriorityScore": 82,
+        "editorialPriorityLabel": "high",
+        "editorialReasons": [
+          "substantive_archaeological_discovery_or_new_knowledge",
+          "meaningful_institutional_or_international_cooperation",
+          "primary_freshness",
+          "verified_recent_action",
+          "manual_editorial_review"
+        ],
+        "highLevelCulturalDiplomacy": false,
+        "museumCollectionOrPublicIncident": false,
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-27"
+          ],
+          "sourceTypes": [
+            "official_institution"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "editorialPriorityRank": 5,
+        "evidenceQueueClass": "priority",
+        "nearThresholdRescueEligible": false,
+        "nearThresholdRescueAttempted": null,
+        "previousEditorialRejection": false,
+        "previousEditorialRejectionDate": null,
+        "previousEditorialRejectionOf": null,
+        "previousEditorialRejectionReason": null,
+        "previousEditorialRejectionLedgerPath": null,
+        "evidenceUpgradeStatus": "queued",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceFailureReason": null,
+        "evidenceFailureType": null,
+        "evidenceSources": [
+          {
+            "name": "国家文物局",
+            "publisher": "国家文物局",
+            "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-27",
+            "contentItemId": "digest-7f3d129150d301b5eecd",
+            "publicationDateBasis": "source_collection_with_dated_individual_event"
+          },
+          {
+            "name": "新华社",
+            "publisher": "新华社",
+            "url": "http://hb.xinhuanet.com/20261226/b40366e7e1d94fc19dc81a29473705eb/c.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "corroborating",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-26"
+          }
+        ],
+        "evidenceUpgradeQueries": null,
+        "evidenceUpgradeSourcesChecked": null,
+        "evidenceResolutionAttempts": null,
+        "contentItemId": "digest-7f3d129150d301b5eecd",
+        "isDigestItem": true,
+        "sourceDocumentTitle": "一周文物动态摘编（12.19-12.26）",
+        "publicationDateBasis": "digest_publication",
+        "eventDate": null,
+        "eventDateStatus": "requires_editorial_verification",
+        "sourceRegionLabel": "湖北",
+        "topic": "国际交流 · 柬埔寨",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "中柬首次史前考古合作公布现场工作阶段成果，明确遗迹、采样环节与研究问题。 同期新华系出处分别证明跨馆借展、藏品上展、川渝考古公布或中柬发掘，事件和事实依据各自独立。",
+        "discoveredAt": "2026-12-28T13:51:21+08:00",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "原文回读：http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+        "discoverySourceType": "direct_source_review"
+      },
+      {
+        "eventId": "event-0513743438f9",
+        "title": "科威特菲莱卡岛公布一处较早的教堂遗迹",
+        "representativeTitle": "科威特菲莱卡岛公布一处较早的教堂遗迹",
+        "url": "https://kuwaittimes.com/article/56073/kuwait/other-news/kuwaiti-french-mission-unearths-ancient-church-on-failaka-island/",
+        "publishedDate": "2026-12-23",
+        "scope": "international",
+        "topic": "考古 · 科威特",
+        "candidateDisposition": "evidence_qualified",
+        "evidenceTierAfterUpgrade": "provisional_B",
+        "evidenceSources": [
+          {
+            "name": "Kuwait Times",
+            "publisher": "Kuwait Times",
+            "url": "https://kuwaittimes.com/article/56073/kuwait/other-news/kuwaiti-french-mission-unearths-ancient-church-on-failaka-island/",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-23",
+            "provisionalScope": "article_only"
+          },
+          {
+            "name": "The Times Kuwait",
+            "publisher": "The Times Kuwait",
+            "url": "https://timeskuwait.com/kuwaiti-french-archaeological-mission-discovers-ancient-church-on-failaka-island/",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "corroborating",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-23",
+            "provisionalScope": "article_only"
+          }
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "新揭露的建筑结构及改造痕迹为修道院扩建阶段提供独立物证。",
+        "editorialReasons": [
+          "verified_recent_action",
+          "manual_editorial_review"
+        ],
+        "discoveredAt": "2026-12-28T13:43:09+08:00",
+        "discoveredVia": "web_search",
+        "discoveryQuery": "Failaka Al-Qusour 23 December 2026 archaeological mission church Kuwait",
+        "discoverySourceType": "web_search"
+      },
+      {
+        "eventId": "event-c94fb6629acd",
+        "title": "西班牙穆拉公布洛斯比利亚里科斯罗马别墅保护工程成果",
+        "representativeTitle": "西班牙穆拉公布洛斯比利亚里科斯罗马别墅保护工程成果",
+        "url": "https://mula.es/web/cultura-mula-culmina-la-recuperacion-de-la-villa-romana-de-los-villaricos-con-una-inversion-de-mas-de-28-millones-de-euros/",
+        "publishedDate": "2026-12-23",
+        "scope": "international",
+        "topic": "文物保护 · 西班牙",
+        "candidateDisposition": "evidence_qualified",
+        "evidenceTierAfterUpgrade": "provisional_B",
+        "evidenceSources": [
+          {
+            "name": "穆拉市政府",
+            "publisher": "穆拉市政府",
+            "url": "https://mula.es/web/cultura-mula-culmina-la-recuperacion-de-la-villa-romana-de-los-villaricos-con-una-inversion-de-mas-de-28-millones-de-euros/",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-23",
+            "provisionalScope": "article_only"
+          },
+          {
+            "name": "穆拉市政府开放日公告",
+            "publisher": "穆拉市政府开放日公告",
+            "url": "https://mula.es/web/turismo-la-villa-romana-de-los-villaricos-abre-sus-puertas-para-dar-a-conocer-su-extraordinaria-transformacion/",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "corroborating",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-22",
+            "provisionalScope": "article_only"
+          }
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "已公布完成阶段与公众可验证的开放安排，属于保护项目的具体里程碑。",
+        "editorialReasons": [
+          "verified_recent_action",
+          "manual_editorial_review"
+        ],
+        "discoveredAt": "2026-12-28T13:43:09+08:00",
+        "discoveredVia": "web_search",
+        "discoveryQuery": "Mula culmina recuperación Los Villaricos 23 diciembre 2026 villa romana",
+        "discoverySourceType": "web_search"
+      },
+      {
+        "eventId": "event-2e69c18290e6",
+        "title": "西班牙比列纳博物馆闭馆四个月后重新开放",
+        "representativeTitle": "西班牙比列纳博物馆闭馆四个月后重新开放",
+        "url": "https://cadenaser.com/comunitat-valenciana/2026/12/23/sociedad-radio-villena/",
+        "publishedDate": "2026-12-23",
+        "scope": "international",
+        "topic": "博物馆 · 西班牙",
+        "candidateDisposition": "evidence_qualified",
+        "evidenceTierAfterUpgrade": "provisional_B",
+        "evidenceSources": [
+          {
+            "name": "Cadena SER",
+            "publisher": "Cadena SER",
+            "url": "https://cadenaser.com/comunitat-valenciana/2026/12/23/sociedad-radio-villena/",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-23",
+            "provisionalScope": "article_only"
+          },
+          {
+            "name": "比列纳市政府",
+            "publisher": "比列纳市政府",
+            "url": "https://www.villena.es/noticia/el-ayuntamiento-anuncia-la-reapertura-del-muvi-y-la-elaboracion-de-una-replica-completa-del-tesoro/",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "corroborating",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-21",
+            "provisionalScope": "article_only"
+          }
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "复馆已由当地媒体现场报道确认，市政府文件说明复馆期间的展陈安排。 8月已刊暂停事件，本次核实恢复开放与完整复制计划。",
+        "editorialReasons": [
+          "verified_recent_action",
+          "manual_editorial_review"
+        ],
+        "discoveredAt": "2026-12-28T13:43:09+08:00",
+        "discoveredVia": "web_search",
+        "discoveryQuery": "Museo de Villena reabre 23 diciembre 2026 museo réplica ayuntamiento",
+        "discoverySourceType": "web_search"
+      },
+      {
+        "eventId": "event-1be77e8e5160",
+        "title": "檀香山艺术博物馆公示两片夏威夷树皮布拟返还",
+        "representativeTitle": "檀香山艺术博物馆公示两片夏威夷树皮布拟返还",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/html/2026-26156.htm",
+        "publishedDate": "2026-12-23",
+        "scope": "international",
+        "topic": "文物追索 · 美国",
+        "candidateDisposition": "evidence_qualified",
+        "evidenceTierAfterUpgrade": "provisional_B",
+        "evidenceSources": [
+          {
+            "name": "美国《联邦公报》",
+            "publisher": "美国《联邦公报》",
+            "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/html/2026-26156.htm",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2026-12-28T13:51:21+08:00",
+            "verificationMethod": "回读已打开的公告、报道正文或机构服务页面，逐项核对事实和事件日期",
+            "publishedDate": "2026-12-23",
+            "provisionalScope": "article_only"
+          }
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "具体实物拟返还公示已发布，可区分馆方认定、申请程序与正式交接。",
+        "editorialReasons": [
+          "verified_recent_action",
+          "manual_editorial_review"
+        ],
+        "discoveredAt": "2026-12-28T13:43:09+08:00",
+        "discoveredVia": "web_search",
+        "discoveryQuery": "Honolulu Museum of Art 23 December 2026 repatriation kapa Federal Register",
+        "discoverySourceType": "web_search"
+      },
+      {
+        "eventId": "event-b30d4597753c",
+        "title": "新发现 | 山东菏泽牡丹区南华遗址发现金元明清时期州城城址",
+        "representativeTitle": "新发现 | 山东菏泽牡丹区南华遗址发现金元明清时期州城城址",
+        "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261224_6086746.shtml",
+        "publishedDate": "2026-12-24",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "kaogu.cssn.cn"
+        ],
+        "publisherDomains": [
+          "kaogu.cssn.cn"
+        ],
+        "freshnessTier": "backfill_3_7d",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 56,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "substantive_archaeological_discovery_or_new_knowledge",
+          "backfill_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-24"
+          ],
+          "sourceTypes": [
+            "other_publisher"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261224_6086746.shtml",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "新发现 | 山东菏泽牡丹区南华遗址发现金元明清时期州城城址",
+            "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261224_6086746.shtml",
+            "publishedDate": "2026-12-24",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "中国考古网固定源监测",
+            "sourceDomain": "kaogu.cssn.cn",
+            "sourcePublisherUrl": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261224_6086746.shtml",
+            "duplicateStatus": "unique_event",
+            "notes": "固定源语义标签：考古、山东",
+            "monitoringRecordId": "operational-20261224-archaeology-0019-6086746shtml",
+            "monitoringPath": "content/监测/2026-12-24.json",
+            "originalSourceUrl": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261224_6086746.shtml",
+            "monitoringScope": "province",
+            "monitoringLocationTier": "title",
+            "monitoringPrimaryProvince": "山东",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "kaogu.cssn.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "这批南华州城成果已于2月列入山东年度考古发现，本次发布详述旧成果。"
+      },
+      {
+        "eventId": "event-06a80804a2f4",
+        "title": "新发现 | 沿河而居 窑火相续——山东滕州冯河遗址2025年考古发掘收获",
+        "representativeTitle": "新发现 | 沿河而居 窑火相续——山东滕州冯河遗址2025年考古发掘收获",
+        "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261222_6085693.shtml",
+        "publishedDate": "2026-12-22",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "kaogu.cssn.cn"
+        ],
+        "publisherDomains": [
+          "kaogu.cssn.cn"
+        ],
+        "freshnessTier": "backfill_3_7d",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 56,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "substantive_archaeological_discovery_or_new_knowledge",
+          "backfill_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-22"
+          ],
+          "sourceTypes": [
+            "other_publisher"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261222_6085693.shtml",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "新发现 | 沿河而居 窑火相续——山东滕州冯河遗址2025年考古发掘收获",
+            "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261222_6085693.shtml",
+            "publishedDate": "2026-12-22",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "中国考古网固定源监测",
+            "sourceDomain": "kaogu.cssn.cn",
+            "sourcePublisherUrl": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261222_6085693.shtml",
+            "duplicateStatus": "unique_event",
+            "notes": "固定源语义标签：考古、山东",
+            "monitoringRecordId": "operational-20261222-archaeology-0008-6085693shtml",
+            "monitoringPath": "content/监测/2026-12-22.json",
+            "originalSourceUrl": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261222_6085693.shtml",
+            "monitoringScope": "province",
+            "monitoringLocationTier": "title",
+            "monitoringPrimaryProvince": "山东",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "kaogu.cssn.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "正文总结2025年发掘收获，没有近七日独立的现场成果公布节点。"
+      },
+      {
+        "eventId": "event-9ffb132a767d",
+        "title": "石柱黄连生产系统纳入全球重要农业文化遗产候选名单",
+        "representativeTitle": "石柱黄连生产系统纳入全球重要农业文化遗产候选名单",
+        "url": "http://cq.news.cn/20261224/07ef5b46743b4de0978cbe7d6bce74a4/c.html",
+        "publishedDate": "2026-12-24",
+        "scope": "international",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "cq.news.cn"
+        ],
+        "publisherDomains": [
+          "cq.news.cn"
+        ],
+        "freshnessTier": "backfill_3_7d",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 42,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "meaningful_institutional_or_international_cooperation",
+          "backfill_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-24"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "http://cq.news.cn/20261224/07ef5b46743b4de0978cbe7d6bce74a4/c.html",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "石柱黄连生产系统纳入全球重要农业文化遗产候选名单",
+            "url": "http://cq.news.cn/20261224/07ef5b46743b4de0978cbe7d6bce74a4/c.html",
+            "publishedDate": "2026-12-24",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "新华网文博固定源监测",
+            "sourceDomain": "cq.news.cn",
+            "sourcePublisherUrl": "http://cq.news.cn/20261224/07ef5b46743b4de0978cbe7d6bce74a4/c.html",
+            "duplicateStatus": "unique_event",
+            "notes": "固定源语义标签：文化遗产、国际交流、政策行业、重庆",
+            "monitoringRecordId": "operational-20261224-xinhua-wenbo-0022-bce74a4chtml",
+            "monitoringPath": "content/监测/2026-12-24.json",
+            "originalSourceUrl": "http://cq.news.cn/20261224/07ef5b46743b4de0978cbe7d6bce74a4/c.html",
+            "monitoringScope": "province",
+            "monitoringLocationTier": "title",
+            "monitoringPrimaryProvince": "重庆",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "cq.news.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "农业文化遗产候选事项侧重传统生产系统，未显示本期文物、博物馆或考古工作的新动作。"
+      },
+      {
+        "eventId": "event-5681ed008709",
+        "title": "文化中国行｜这座博物馆，藏着中国人的语言密码",
+        "representativeTitle": "文化中国行｜这座博物馆，藏着中国人的语言密码",
+        "url": "https://www.news.cn/ci/20261228/a0f1b5f4f0874005bdd26d77c107e22e/c.html",
+        "publishedDate": "2026-12-28",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "news.cn"
+        ],
+        "publisherDomains": [
+          "news.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-28"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://www.news.cn/ci/20261228/a0f1b5f4f0874005bdd26d77c107e22e/c.html",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "文化中国行｜这座博物馆，藏着中国人的语言密码",
+            "url": "https://www.news.cn/ci/20261228/a0f1b5f4f0874005bdd26d77c107e22e/c.html",
+            "publishedDate": "2026-12-28",
+            "discoveredVia": "xinhua-cultural",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "news.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "news.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "博物馆常设馆情介绍，未见机构新动作。"
+      },
+      {
+        "eventId": "event-2800c85c705f",
+        "title": "国宝画重点｜古人到底有多会吃？藏在文物里的中华餐饮文化",
+        "representativeTitle": "国宝画重点｜古人到底有多会吃？藏在文物里的中华餐饮文化",
+        "url": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html",
+        "publishedDate": "2026-12-28",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "news.cn"
+        ],
+        "publisherDomains": [
+          "news.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-28"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "国宝画重点｜古人到底有多会吃？藏在文物里的中华餐饮文化",
+            "url": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html",
+            "publishedDate": "2026-12-28",
+            "discoveredVia": "xinhua-cultural",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "news.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "news.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "以器物介绍饮食文化的内容栏目，无近期行业动作。"
+      },
+      {
+        "eventId": "event-3ceda40c3344",
+        "title": "中国社会科学院考古研究所召开离退休干部工作领导小组会议",
+        "representativeTitle": "中国社会科学院考古研究所召开离退休干部工作领导小组会议",
+        "url": "http://kaogu.cssn.cn/xwzx/bszx/bsdt/202612/t20261228_6087373.shtml",
+        "publishedDate": "2026-12-28",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "kaogu.cssn.cn"
+        ],
+        "publisherDomains": [
+          "kaogu.cssn.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-28"
+          ],
+          "sourceTypes": [
+            "other_publisher"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "http://kaogu.cssn.cn/xwzx/bszx/bsdt/202612/t20261228_6087373.shtml",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "中国社会科学院考古研究所召开离退休干部工作领导小组会议",
+            "url": "http://kaogu.cssn.cn/xwzx/bszx/bsdt/202612/t20261228_6087373.shtml",
+            "publishedDate": "2026-12-28",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "中国考古网固定源监测",
+            "sourceDomain": "kaogu.cssn.cn",
+            "sourcePublisherUrl": "http://kaogu.cssn.cn/xwzx/bszx/bsdt/202612/t20261228_6087373.shtml",
+            "duplicateStatus": "unique_event",
+            "notes": "固定源语义标签：考古、政策行业",
+            "monitoringRecordId": "operational-20261228-archaeology-0019-6087373shtml",
+            "monitoringPath": "content/监测/2026-12-28.json",
+            "originalSourceUrl": "http://kaogu.cssn.cn/xwzx/bszx/bsdt/202612/t20261228_6087373.shtml",
+            "monitoringScope": "unassigned",
+            "monitoringLocationTier": "unassigned",
+            "monitoringPrimaryProvince": "",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "kaogu.cssn.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "研究所内部工作会议，口述史采集为工作要求，未公告项目新增节点。"
+      },
+      {
+        "eventId": "event-cf7af00546a9",
+        "title": "-焦点访谈丨跨越山海，遗珍归来！带你了解文物背后的回归故事",
+        "representativeTitle": "-焦点访谈丨跨越山海，遗珍归来！带你了解文物背后的回归故事",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755485.shtml",
+        "publishedDate": "2026-12-27",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 2,
+        "sourceDomains": [
+          "chinanews.com.cn",
+          "中国新闻网"
+        ],
+        "publisherDomains": [
+          "chinanews.com.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-27"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755485.shtml",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "-焦点访谈丨跨越山海，遗珍归来！带你了解文物背后的回归故事",
+            "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755485.shtml",
+            "publishedDate": "2026-12-27",
+            "discoveredVia": "chinanews-cultural",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "chinanews.com.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "chinanews.com.cn"
+          },
+          {
+            "title": "焦点访谈丨跨越山海，遗珍归来！带你了解文物背后的回归故事 - 中国新闻网",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50SEFlOGlxQ2VFUUIzSks1a2VYY3ZhUHE3a015eWQybEloVEV6WjRuakxHZ0lCbHNFdnJUUkpudHNKU3NQVm5OTEFZN1otSmhWMmZSc3p2V2ZZbTBOX3JLU01mWVExOHJzT0E?oc=5",
+            "publishedDate": "2026-12-27",
+            "discoveredVia": "google-news-rss",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "site:chinanews.com.cn 博物馆 展览 after:2026-12-22 before:2026-12-29",
+            "queryFamily": "museum-public-culture",
+            "sourceDomain": "中国新闻网",
+            "sourcePublisherUrl": "https://www.chinanews.com.cn",
+            "duplicateStatus": "same_day_duplicate",
+            "publisherDomain": "chinanews.com.cn",
+            "transportUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50SEFlOGlxQ2VFUUIzSks1a2VYY3ZhUHE3a015eWQybEloVEV6WjRuakxHZ0lCbHNFdnJUUkpudHNKU3NQVm5OTEFZN1otSmhWMmZSc3p2V2ZZbTBOX3JLU01mWVExOHJzT0E?oc=5"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "主题回顾与12月27日已刊国博返还成果展重合，未新增返还或移交节点。"
+      },
+      {
+        "eventId": "event-f0aff49397d8",
+        "title": "滕州大韩村遗址公园入选2026年山东省新型公共文化空间推广项目",
+        "representativeTitle": "滕州大韩村遗址公园入选2026年山东省新型公共文化空间推广项目",
+        "url": "http://www.sd.xinhuanet.com/20261224/7960d866773f4323ba620ae2c3ab0903/c.html",
+        "publishedDate": "2026-12-24",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "www.sd.xinhuanet.com"
+        ],
+        "publisherDomains": [
+          "sd.xinhuanet.com"
+        ],
+        "freshnessTier": "backfill_3_7d",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 22,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "backfill_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-24"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "http://www.sd.xinhuanet.com/20261224/7960d866773f4323ba620ae2c3ab0903/c.html",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "滕州大韩村遗址公园入选2026年山东省新型公共文化空间推广项目",
+            "url": "http://www.sd.xinhuanet.com/20261224/7960d866773f4323ba620ae2c3ab0903/c.html",
+            "publishedDate": "2026-12-24",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "新华网文博固定源监测",
+            "sourceDomain": "www.sd.xinhuanet.com",
+            "sourcePublisherUrl": "http://www.sd.xinhuanet.com/20261224/7960d866773f4323ba620ae2c3ab0903/c.html",
+            "duplicateStatus": "unique_event",
+            "notes": "固定源语义标签：考古、文物保护、文化遗产、山东",
+            "monitoringRecordId": "operational-20261224-xinhua-wenbo-0023-3ab0903chtml",
+            "monitoringPath": "content/监测/2026-12-24.json",
+            "originalSourceUrl": "http://www.sd.xinhuanet.com/20261224/7960d866773f4323ba620ae2c3ab0903/c.html",
+            "monitoringScope": "province",
+            "monitoringLocationTier": "title",
+            "monitoringPrimaryProvince": "山东",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "sd.xinhuanet.com"
+          }
+        ],
+        "finalEditorialDecision": "deferred",
+        "finalEditorialReason": "已核原文公布入选及2025年开园，报告只称近日，待核省文旅厅正式公布日期。"
+      }
+    ]
+  }
+}
