@@ -1185,6 +1185,20 @@
         "application"
       ],
       "note": "馆方官网存在长期志愿、实习说明与查询或报名邮件，未列具体批次及实时缺额。"
+    },
+    {
+      "jobId": "job-21e36bbb06d436",
+      "signature": "c79ddbd20a68a192d5912f815b79e5b491470fd633cec8d052cde294283cad3f",
+      "checkedAt": "2026-12-29T10:10:02.423732+08:00",
+      "reviewAfter": "2027-01-01T10:10:02.423732+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/13/3648/471289703461888",
+      "method": "public_job_detail_and_application_form",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "已读招聘详情及其登记表xlsx，核对报名日程、现场地址、材料及岗位。云南人才网复载与之相符。"
     }
   ]
 }

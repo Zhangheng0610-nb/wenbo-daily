@@ -1,114 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T13:55:00.537274+08:00",
+  "generatedAt": "2026-12-29T10:26:11.165001+08:00",
   "items": [
     {
-      "id": "job-d117cc62b6f253",
+      "id": "job-21e36bbb06d436",
       "kind": "jobs",
-      "institution": "上海市历史博物馆（上海革命历史博物馆）",
-      "position": "文博宣传 1名",
-      "deadline": "2026-12-15 至 2026-12-28 17:00（北京时间）",
-      "deadlineAt": "2026-12-28T17:00:00+08:00",
-      "opensAt": "2026-12-15T00:00:00+08:00",
+      "institution": "昭通市博物馆",
+      "position": "工勤服务辅助岗 1名",
+      "deadline": "2026-12-18 至 2027-01-10 17:00（北京时间）",
+      "deadlineAt": "2027-01-10T17:00:00+08:00",
+      "opensAt": "2026-12-18T00:00:00+08:00",
       "timeStatus": "open",
       "evidence": {
-        "jobId": "job-d117cc62b6f253",
-        "signature": "1d448d78dc138f28cd381e9fe734273846f8f952c618e4f1d0847bc53dfe7237",
-        "checkedAt": "2026-12-28T01:44:00+00:00",
-        "reviewAfter": "2026-12-31T01:44:00+00:00",
+        "jobId": "job-21e36bbb06d436",
+        "signature": "c79ddbd20a68a192d5912f815b79e5b491470fd633cec8d052cde294283cad3f",
+        "checkedAt": "2026-12-29T10:10:02.423732+08:00",
+        "reviewAfter": "2027-01-01T10:10:02.423732+08:00",
         "outcome": "supported",
-        "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
-        "method": "public_web_extraction",
+        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/13/3648/471289703461888",
+        "method": "public_job_detail_and_application_form",
         "fields": [
           "deadline",
           "application"
         ],
-        "note": "人社局公告核对4个专业技术岗位，12月28日17时截止及微信人才考试报名方法；未操作微信系统。",
+        "note": "已读招聘详情及其登记表xlsx，核对报名日程、现场地址、材料及岗位。云南人才网复载与之相符。",
         "state": "recent",
         "label": "报名窗口与入口已核对"
       },
-      "url": "jobs.html?status=all#job-d117cc62b6f253"
-    },
-    {
-      "id": "job-de20090cffc20b",
-      "kind": "jobs",
-      "institution": "上海市历史博物馆（上海革命历史博物馆）",
-      "position": "展览设计与实施 1名",
-      "deadline": "2026-12-15 至 2026-12-28 17:00（北京时间）",
-      "deadlineAt": "2026-12-28T17:00:00+08:00",
-      "opensAt": "2026-12-15T00:00:00+08:00",
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-de20090cffc20b",
-        "signature": "be654d3724c7c0dc3ae54d0abc26aa7e2d0e2610136c4958f0b1417608f2e189",
-        "checkedAt": "2026-12-28T01:44:00+00:00",
-        "reviewAfter": "2026-12-31T01:44:00+00:00",
-        "outcome": "supported",
-        "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
-        "method": "public_web_extraction",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "人社局公告核对4个专业技术岗位，12月28日17时截止及微信人才考试报名方法；未操作微信系统。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-de20090cffc20b"
-    },
-    {
-      "id": "job-8500920bcb7796",
-      "kind": "jobs",
-      "institution": "上海市历史博物馆（上海革命历史博物馆）",
-      "position": "信息科技与数字化 1名",
-      "deadline": "2026-12-15 至 2026-12-28 17:00（北京时间）",
-      "deadlineAt": "2026-12-28T17:00:00+08:00",
-      "opensAt": "2026-12-15T00:00:00+08:00",
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-8500920bcb7796",
-        "signature": "cf4b46275b48c10c3b2fbca07f0beb46580ebff8dc94662020258fef6492961e",
-        "checkedAt": "2026-12-28T01:44:00+00:00",
-        "reviewAfter": "2026-12-31T01:44:00+00:00",
-        "outcome": "supported",
-        "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
-        "method": "public_web_extraction",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "人社局公告核对4个专业技术岗位，12月28日17时截止及微信人才考试报名方法；未操作微信系统。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-8500920bcb7796"
-    },
-    {
-      "id": "job-c6a48da6298c64",
-      "kind": "jobs",
-      "institution": "上海市历史博物馆（上海革命历史博物馆）",
-      "position": "纸质文物修复 1名",
-      "deadline": "2026-12-15 至 2026-12-28 17:00（北京时间）",
-      "deadlineAt": "2026-12-28T17:00:00+08:00",
-      "opensAt": "2026-12-15T00:00:00+08:00",
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-c6a48da6298c64",
-        "signature": "8672342d88a3c2d9f2fef19386ed544e68d41d457b7cc393e0b81973982ad120",
-        "checkedAt": "2026-12-28T01:44:00+00:00",
-        "reviewAfter": "2026-12-31T01:44:00+00:00",
-        "outcome": "supported",
-        "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
-        "method": "public_web_extraction",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "人社局公告核对4个专业技术岗位，12月28日17时截止及微信人才考试报名方法；未操作微信系统。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-c6a48da6298c64"
+      "url": "jobs.html?status=all#job-21e36bbb06d436"
     },
     {
       "id": "job-f7cff97724bfbe",
@@ -379,6 +298,114 @@
         "label": "核验记录已过复核期"
       },
       "url": "jobs.html?status=all#job-ca6f0233aecd25"
+    },
+    {
+      "id": "job-d117cc62b6f253",
+      "kind": "jobs",
+      "institution": "上海市历史博物馆（上海革命历史博物馆）",
+      "position": "文博宣传 1名",
+      "deadline": "2026-12-15 至 2026-12-28 17:00（北京时间）",
+      "deadlineAt": "2026-12-28T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-d117cc62b6f253",
+        "signature": "1d448d78dc138f28cd381e9fe734273846f8f952c618e4f1d0847bc53dfe7237",
+        "checkedAt": "2026-12-28T01:44:00+00:00",
+        "reviewAfter": "2026-12-31T01:44:00+00:00",
+        "outcome": "supported",
+        "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "人社局公告核对4个专业技术岗位，12月28日17时截止及微信人才考试报名方法；未操作微信系统。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-d117cc62b6f253"
+    },
+    {
+      "id": "job-de20090cffc20b",
+      "kind": "jobs",
+      "institution": "上海市历史博物馆（上海革命历史博物馆）",
+      "position": "展览设计与实施 1名",
+      "deadline": "2026-12-15 至 2026-12-28 17:00（北京时间）",
+      "deadlineAt": "2026-12-28T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-de20090cffc20b",
+        "signature": "be654d3724c7c0dc3ae54d0abc26aa7e2d0e2610136c4958f0b1417608f2e189",
+        "checkedAt": "2026-12-28T01:44:00+00:00",
+        "reviewAfter": "2026-12-31T01:44:00+00:00",
+        "outcome": "supported",
+        "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "人社局公告核对4个专业技术岗位，12月28日17时截止及微信人才考试报名方法；未操作微信系统。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-de20090cffc20b"
+    },
+    {
+      "id": "job-8500920bcb7796",
+      "kind": "jobs",
+      "institution": "上海市历史博物馆（上海革命历史博物馆）",
+      "position": "信息科技与数字化 1名",
+      "deadline": "2026-12-15 至 2026-12-28 17:00（北京时间）",
+      "deadlineAt": "2026-12-28T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-8500920bcb7796",
+        "signature": "cf4b46275b48c10c3b2fbca07f0beb46580ebff8dc94662020258fef6492961e",
+        "checkedAt": "2026-12-28T01:44:00+00:00",
+        "reviewAfter": "2026-12-31T01:44:00+00:00",
+        "outcome": "supported",
+        "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "人社局公告核对4个专业技术岗位，12月28日17时截止及微信人才考试报名方法；未操作微信系统。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-8500920bcb7796"
+    },
+    {
+      "id": "job-c6a48da6298c64",
+      "kind": "jobs",
+      "institution": "上海市历史博物馆（上海革命历史博物馆）",
+      "position": "纸质文物修复 1名",
+      "deadline": "2026-12-15 至 2026-12-28 17:00（北京时间）",
+      "deadlineAt": "2026-12-28T17:00:00+08:00",
+      "opensAt": "2026-12-15T00:00:00+08:00",
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-c6a48da6298c64",
+        "signature": "8672342d88a3c2d9f2fef19386ed544e68d41d457b7cc393e0b81973982ad120",
+        "checkedAt": "2026-12-28T01:44:00+00:00",
+        "reviewAfter": "2026-12-31T01:44:00+00:00",
+        "outcome": "supported",
+        "sourceUrl": "https://rsj.sh.gov.cn/tzpgg_17408/20261210/t0035_1445151.html",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "人社局公告核对4个专业技术岗位，12月28日17时截止及微信人才考试报名方法；未操作微信系统。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-c6a48da6298c64"
     },
     {
       "id": "job-aa67e6b1ba43c9",
@@ -2160,8 +2187,8 @@
     "job-d3f8f544020b5b"
   ],
   "counts": {
-    "total": 102,
-    "recentEvidence": 27,
+    "total": 103,
+    "recentEvidence": 28,
     "reviewNeeded": 37
   }
 }

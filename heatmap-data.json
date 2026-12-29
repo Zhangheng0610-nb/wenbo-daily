@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generated": "2026-12-28",
-  "asOf": "2026-12-28",
+  "generated": "2026-12-29",
+  "asOf": "2026-12-29",
   "start": "2026-05-30",
   "decay": 0.93,
   "methodology": {
@@ -8857,6 +8857,108 @@
         "duplicatesSkipped": 0,
         "scanStatus": "partial",
         "date": "2026-12-28"
+      },
+      {
+        "sourceId": "archaeology",
+        "mode": "operational",
+        "runType": "live",
+        "status": "no_update",
+        "checkedAt": "2026-12-29T07:31:52+08:00",
+        "candidateCount": 0,
+        "note": "",
+        "rawCount": 10,
+        "eligibleCount": 10,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "checked",
+        "date": "2026-12-29"
+      },
+      {
+        "sourceId": "cctv-wenbo",
+        "mode": "operational",
+        "runType": "live",
+        "status": "partial",
+        "checkedAt": "2026-12-29T07:32:19+08:00",
+        "candidateCount": 0,
+        "note": "央视网文博与央视新闻公开页可回溯部分栏目，完整历史索引仍待补齐。",
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "partial",
+        "date": "2026-12-29"
+      },
+      {
+        "sourceId": "cultural-relics-news",
+        "mode": "operational",
+        "runType": "live",
+        "status": "no_update",
+        "checkedAt": "2026-12-29T07:31:52+08:00",
+        "candidateCount": 0,
+        "note": "",
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "checked",
+        "date": "2026-12-29"
+      },
+      {
+        "sourceId": "museum-association",
+        "mode": "operational",
+        "runType": "live",
+        "status": "partial",
+        "checkedAt": "2026-12-29T07:31:54+08:00",
+        "candidateCount": 0,
+        "note": "中国博物馆协会公开资讯、行业资讯、公告和展览档案已回溯。",
+        "rawCount": 0,
+        "eligibleCount": 0,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "partial",
+        "date": "2026-12-29"
+      },
+      {
+        "sourceId": "ncha",
+        "mode": "operational",
+        "runType": "live",
+        "status": "no_update",
+        "checkedAt": "2026-12-29T07:31:51+08:00",
+        "candidateCount": 0,
+        "note": "",
+        "rawCount": 6,
+        "eligibleCount": 6,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 0,
+        "scanStatus": "checked",
+        "date": "2026-12-29"
+      },
+      {
+        "sourceId": "xinhua-wenbo",
+        "mode": "operational",
+        "runType": "live",
+        "status": "partial",
+        "checkedAt": "2026-12-29T07:31:55+08:00",
+        "candidateCount": 0,
+        "note": "新华网文博与文化频道公开页可回溯部分栏目，完整历史索引仍待补齐。",
+        "rawCount": 220,
+        "eligibleCount": 18,
+        "acceptedThisRun": 0,
+        "retainedExisting": 0,
+        "finalItemCount": 0,
+        "duplicatesSkipped": 30,
+        "scanStatus": "partial",
+        "date": "2026-12-29"
       }
     ],
     "monitoringStart": "2026-05-30",
@@ -8873,42 +8975,42 @@
     }
   },
   "stats": {
-    "totalMonitoredRecords": 772,
-    "includedProvincialRecords": 233,
-    "provincialEvents": 199,
+    "totalMonitoredRecords": 778,
+    "includedProvincialRecords": 238,
+    "provincialEvents": 203,
     "nationalEvents": 53,
     "internationalEvents": 1,
     "legacyBaselineRecords": 69,
     "archiveBackfillRecords": 418,
-    "fixedPanelMonitoringRecords": 285,
-    "operationalRecords": 285,
+    "fixedPanelMonitoringRecords": 291,
+    "operationalRecords": 291,
     "operationalRecordTypes": {
-      "live": 266,
+      "live": 272,
       "replay": 19,
       "unknown": 0
     },
     "provenanceRecords": {
       "legacy-daily-selection": 69,
       "archive-backfill": 418,
-      "fixed-panel-monitoring": 285
+      "fixed-panel-monitoring": 291
     },
     "otherProvenanceRecords": {},
     "provenanceReconciled": true,
-    "analysisRecords": 703,
+    "analysisRecords": 709,
     "analysisProvenanceRecords": {
       "archive-backfill": 418,
-      "fixed-panel-monitoring": 285
+      "fixed-panel-monitoring": 291
     },
     "excludedNonPanel": 0,
-    "unassigned": 387,
+    "unassigned": 388,
     "panelSourceCount": 6,
-    "coverageDays": 134,
+    "coverageDays": 135,
     "completeCoverageDays": 11,
-    "successfulSourceChecks": 388,
+    "successfulSourceChecks": 391,
     "coverageStatuses": {
       "success": 153,
-      "no_update": 235,
-      "partial": 415,
+      "no_update": 238,
+      "partial": 418,
       "failed": 1
     },
     "coverageByMode": {
@@ -8918,15 +9020,15 @@
         "days": 105
       },
       "operational": {
-        "checks": 174,
-        "good": 115,
-        "days": 29
+        "checks": 180,
+        "good": 118,
+        "days": 30
       }
     },
     "archiveBackfillCoverageChecks": 630,
-    "operationalCoverageChecks": 174,
+    "operationalCoverageChecks": 180,
     "archiveBackfillCoverageDays": 105,
-    "operationalCoverageDays": 29,
+    "operationalCoverageDays": 30,
     "operationalCoverageByRunType": {
       "replay": {
         "checks": 24,
@@ -8934,13 +9036,13 @@
         "days": 4
       },
       "live": {
-        "checks": 150,
-        "good": 91,
-        "days": 25
+        "checks": 156,
+        "good": 94,
+        "days": 26
       }
     },
-    "liveOperationalCoverageChecks": 150,
-    "liveOperationalCoverageDays": 25,
+    "liveOperationalCoverageChecks": 156,
+    "liveOperationalCoverageDays": 26,
     "replayOperationalCoverageChecks": 24,
     "replayOperationalCoverageDays": 4,
     "recordsBySource": {
@@ -8948,7 +9050,7 @@
       "cultural-relics-news": 158,
       "archaeology": 266,
       "museum-association": 36,
-      "xinhua-wenbo": 105,
+      "xinhua-wenbo": 111,
       "cctv-wenbo": 26
     }
   },
@@ -9000,6 +9102,62 @@
         {
           "name": "新华网文博",
           "url": "https://www.news.cn/ci/20261228/3daf1427bbe84c4bbecedf69cfb9f291/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "文化中国行｜云湖遗址：改写先民涉海史的时间坐标",
+      "firstDate": "2026-12-28",
+      "lastDate": "2026-12-28",
+      "primaryProvince": "浙江",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "考古",
+        "文化遗产"
+      ],
+      "tags": [
+        "考古",
+        "文化遗产",
+        "浙江"
+      ],
+      "impact": 80.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-28",
+          "title": "文化中国行｜云湖遗址：改写先民涉海史的时间坐标",
+          "url": "https://www.news.cn/ci/20261228/017356f497bc443886227771ff3ebd6b/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/ci/20261228/017356f497bc443886227771ff3ebd6b/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-ef8b9e0e94",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "重要",
+      "primaryTheme": "考古",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261228/017356f497bc443886227771ff3ebd6b/c.html",
           "host": "news.cn",
           "tier": "A",
           "blocked": false,
@@ -9062,6 +9220,242 @@
       ]
     },
     {
+      "title": "江苏：以“去看塔”共读共创推动文化遗产保护全民参与",
+      "firstDate": "2026-12-28",
+      "lastDate": "2026-12-28",
+      "primaryProvince": "江苏",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "文化遗产",
+        "国际交流",
+        "政策行业"
+      ],
+      "tags": [
+        "文化遗产",
+        "国际交流",
+        "政策行业",
+        "江苏"
+      ],
+      "impact": 60.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-28",
+          "title": "江苏：以“去看塔”共读共创推动文化遗产保护全民参与",
+          "url": "http://js.news.cn/20261228/7aca426d4b9649c2a84c4f57dcc9623d/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "http://js.news.cn/20261228/7aca426d4b9649c2a84c4f57dcc9623d/c.html",
+              "host": "js.news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-111bd070c8",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "关注",
+      "primaryTheme": "文化遗产",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "http://js.news.cn/20261228/7aca426d4b9649c2a84c4f57dcc9623d/c.html",
+          "host": "js.news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "首部专门保护中医药传统知识的行政法规明年起施行",
+      "firstDate": "2026-12-28",
+      "lastDate": "2026-12-28",
+      "primaryProvince": "山东",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业",
+        "山东"
+      ],
+      "impact": 60.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-28",
+          "title": "首部专门保护中医药传统知识的行政法规明年起施行",
+          "url": "https://www.news.cn/legal/20261228/cf38461df4e54ca6b54930a4e69a6540/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/legal/20261228/cf38461df4e54ca6b54930a4e69a6540/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-34231b07b5",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "关注",
+      "primaryTheme": "政策行业",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/legal/20261228/cf38461df4e54ca6b54930a4e69a6540/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "从“看景”到“入戏” 丽江古城文化体验引客来",
+      "firstDate": "2026-12-27",
+      "lastDate": "2026-12-28",
+      "primaryProvince": "云南",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "文化遗产"
+      ],
+      "tags": [
+        "文化遗产",
+        "云南"
+      ],
+      "impact": 45.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-28",
+          "title": "从“看景”到“入戏” 丽江古城文化体验引客来",
+          "url": "https://www.news.cn/ci/20261228/b27b8cabac274549b2582c2f275c27bb/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/ci/20261228/b27b8cabac274549b2582c2f275c27bb/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "title": "从“看景”到“入戏” 丽江古城文化体验引客来",
+          "url": "https://www.news.cn/local/20261227/8ad2ea61310d4fd19549857fd7d9e404/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/local/20261227/8ad2ea61310d4fd19549857fd7d9e404/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-109dd2a64f",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 2,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "一般",
+      "primaryTheme": "文化遗产",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261228/b27b8cabac274549b2582c2f275c27bb/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
+      "title": "聚焦商标注册与保护 最高法发布第50批指导性案例",
+      "firstDate": "2026-12-27",
+      "lastDate": "2026-12-27",
+      "primaryProvince": "北京",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业",
+        "北京"
+      ],
+      "impact": 60.0,
+      "scope": "province",
+      "reports": [
+        {
+          "date": "2026-12-27",
+          "title": "聚焦商标注册与保护 最高法发布第50批指导性案例",
+          "url": "https://www.news.cn/legal/20261227/5e4d1a56925d4b17be30201d7c0e1eff/c.html",
+          "sourceTier": "A",
+          "sources": [
+            {
+              "name": "新华网文博",
+              "url": "https://www.news.cn/legal/20261227/5e4d1a56925d4b17be30201d7c0e1eff/c.html",
+              "host": "news.cn",
+              "tier": "A",
+              "blocked": false,
+              "sourceId": "xinhua-wenbo"
+            }
+          ]
+        }
+      ],
+      "eventId": "evt-2f588423d2",
+      "sourceTier": "A",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "evidence": 100,
+      "breadth": 40,
+      "impactLabel": "关注",
+      "primaryTheme": "政策行业",
+      "sources": [
+        {
+          "name": "新华网文博",
+          "url": "https://www.news.cn/legal/20261227/5e4d1a56925d4b17be30201d7c0e1eff/c.html",
+          "host": "news.cn",
+          "tier": "A",
+          "blocked": false,
+          "sourceId": "xinhua-wenbo"
+        }
+      ]
+    },
+    {
       "title": "“珠阙千辉——莫卧儿王朝宫廷珍宝展”在河北博物院开展",
       "firstDate": "2026-12-27",
       "lastDate": "2026-12-27",
@@ -9110,60 +9504,6 @@
         {
           "name": "新华网文博",
           "url": "https://www.news.cn/photo/20261227/dcb519f5b089447381993e55ae6ed0d8/c.html",
-          "host": "news.cn",
-          "tier": "A",
-          "blocked": false,
-          "sourceId": "xinhua-wenbo"
-        }
-      ]
-    },
-    {
-      "title": "从“看景”到“入戏” 丽江古城文化体验引客来",
-      "firstDate": "2026-12-27",
-      "lastDate": "2026-12-27",
-      "primaryProvince": "云南",
-      "relatedProvinces": [],
-      "locationTier": "title",
-      "locationConfidence": 0.62,
-      "themes": [
-        "文化遗产"
-      ],
-      "tags": [
-        "文化遗产",
-        "云南"
-      ],
-      "impact": 45.0,
-      "scope": "province",
-      "reports": [
-        {
-          "date": "2026-12-27",
-          "title": "从“看景”到“入戏” 丽江古城文化体验引客来",
-          "url": "https://www.news.cn/local/20261227/8ad2ea61310d4fd19549857fd7d9e404/c.html",
-          "sourceTier": "A",
-          "sources": [
-            {
-              "name": "新华网文博",
-              "url": "https://www.news.cn/local/20261227/8ad2ea61310d4fd19549857fd7d9e404/c.html",
-              "host": "news.cn",
-              "tier": "A",
-              "blocked": false,
-              "sourceId": "xinhua-wenbo"
-            }
-          ]
-        }
-      ],
-      "eventId": "evt-109dd2a64f",
-      "sourceTier": "A",
-      "sourceCount": 1,
-      "reportCount": 1,
-      "evidence": 100,
-      "breadth": 40,
-      "impactLabel": "一般",
-      "primaryTheme": "文化遗产",
-      "sources": [
-        {
-          "name": "新华网文博",
-          "url": "https://www.news.cn/local/20261227/8ad2ea61310d4fd19549857fd7d9e404/c.html",
           "host": "news.cn",
           "tier": "A",
           "blocked": false,

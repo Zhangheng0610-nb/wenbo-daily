@@ -1,9 +1,29 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "scope": "published_reporting_latest_issue_minus_13_days",
   "countUnit": "editorial_event",
   "items": [
+    {
+      "eventId": "event-0fe19d8e90f9",
+      "title": "武汉生物工程学院博物馆改陈后重新开馆",
+      "summary": "12月26日，钱学森与武汉生物工程学院博物馆在为期五个月的室内改陈后重新开馆。馆方更新钱学森生平与校史两组展陈，增加序厅数字人，重新布置办公室和书房等复原场景，并展出曾随神舟十号飞行的校旗。",
+      "reportDate": "2026-12-29",
+      "publishedDate": "2026-12-28",
+      "reportUrl": "reports/2026-12-29.html#item3",
+      "sources": [
+        {
+          "title": "教育在线",
+          "url": "https://hubei.eol.cn/hubgd/202612/t20261228_2811371.shtml"
+        }
+      ],
+      "topics": [
+        "AI、三维扫描与科技考古"
+      ],
+      "matchedKeywords": [
+        "数字人"
+      ]
+    },
     {
       "eventId": "event-cb8b70de64e2",
       "title": "湖北省博物馆发布曾侯乙建鼓座数字复原成果，厘清42条龙",

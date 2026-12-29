@@ -164,6 +164,127 @@
       "observationScope": "targeted_public_source_followup"
     },
     {
+      "recordId": "operational-20261228-xinhua-wenbo-0032-75c27bbchtml",
+      "date": "2026-12-28",
+      "title": "从“看景”到“入戏” 丽江古城文化体验引客来",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261228/b27b8cabac274549b2582c2f275c27bb/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "云南",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "文化遗产"
+      ],
+      "tags": [
+        "文化遗产",
+        "云南"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-29T07:31:51+08:00",
+      "observationDate": "2026-12-29"
+    },
+    {
+      "recordId": "operational-20261228-xinhua-wenbo-0004-d6ae7e4chtml",
+      "date": "2026-12-28",
+      "title": "国宝画重点｜古人到底有多会吃？藏在文物里的中华餐饮文化",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html"
+        }
+      ],
+      "scope": "national",
+      "primaryProvince": null,
+      "relatedProvinces": [],
+      "locationTier": "national",
+      "locationConfidence": 1.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observationDate": "2026-12-28",
+      "observedAt": "2026-12-28T13:52:18+08:00",
+      "observationScope": "targeted_public_source_followup"
+    },
+    {
+      "recordId": "operational-20261228-xinhua-wenbo-0033-0c74b83chtml",
+      "date": "2026-12-28",
+      "title": "探访墨西哥城历史文化街区",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/culture/20261228/cb9b645844784d4c86a237d8e0c74b83/c.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-29T07:31:51+08:00",
+      "observationDate": "2026-12-29"
+    },
+    {
+      "recordId": "operational-20261228-xinhua-wenbo-0028-f3ebd6bchtml",
+      "date": "2026-12-28",
+      "title": "文化中国行｜云湖遗址：改写先民涉海史的时间坐标",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261228/017356f497bc443886227771ff3ebd6b/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "浙江",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "考古",
+        "文化遗产"
+      ],
+      "tags": [
+        "考古",
+        "文化遗产",
+        "浙江"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-29T07:31:51+08:00",
+      "observationDate": "2026-12-29"
+    },
+    {
       "recordId": "operational-20261228-xinhua-wenbo-0003-107e22echtml",
       "date": "2026-12-28",
       "title": "文化中国行｜这座博物馆，藏着中国人的语言密码",
@@ -195,34 +316,68 @@
       "observationScope": "targeted_public_source_followup"
     },
     {
-      "recordId": "operational-20261228-xinhua-wenbo-0004-d6ae7e4chtml",
+      "recordId": "operational-20261228-xinhua-wenbo-0027-cc9623dchtml",
       "date": "2026-12-28",
-      "title": "国宝画重点｜古人到底有多会吃？藏在文物里的中华餐饮文化",
+      "title": "江苏：以“去看塔”共读共创推动文化遗产保护全民参与",
       "sources": [
         {
           "sourceId": "xinhua-wenbo",
           "name": "新华网文博",
-          "url": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html"
+          "url": "http://js.news.cn/20261228/7aca426d4b9649c2a84c4f57dcc9623d/c.html"
         }
       ],
-      "scope": "national",
-      "primaryProvince": null,
+      "scope": "province",
+      "primaryProvince": "江苏",
       "relatedProvinces": [],
-      "locationTier": "national",
-      "locationConfidence": 1.0,
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "文化遗产",
+        "国际交流",
+        "政策行业"
+      ],
+      "tags": [
+        "文化遗产",
+        "国际交流",
+        "政策行业",
+        "江苏"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-29T07:31:51+08:00",
+      "observationDate": "2026-12-29"
+    },
+    {
+      "recordId": "operational-20261228-xinhua-wenbo-0034-69a6540chtml",
+      "date": "2026-12-28",
+      "title": "首部专门保护中医药传统知识的行政法规明年起施行",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/legal/20261228/cf38461df4e54ca6b54930a4e69a6540/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "山东",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
       "themes": [
         "政策行业"
       ],
       "tags": [
-        "政策行业"
+        "政策行业",
+        "山东"
       ],
-      "impact": 45,
+      "impact": 60,
       "selectedForDaily": false,
       "origin": "fixed-panel-monitoring",
       "runType": "live",
-      "observationDate": "2026-12-28",
-      "observedAt": "2026-12-28T13:52:18+08:00",
-      "observationScope": "targeted_public_source_followup"
+      "observedAt": "2026-12-29T07:31:51+08:00",
+      "observationDate": "2026-12-29"
     }
   ],
   "runType": "live",
