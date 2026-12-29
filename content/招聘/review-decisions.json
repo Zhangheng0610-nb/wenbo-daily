@@ -277,6 +277,78 @@
         "https://www.nanchangrcw.cn/sydwzpDetails_1D93485B276E611E.shtml"
       ],
       "reviewedAt": "2026-12-21T07:24:33+08:00"
+    },
+    {
+      "signature": "38cc9ad19e7ceea4af4a52276696ace7249995bc8d21132caa330064f276ab67",
+      "decision": "rejected",
+      "reason": "温州人才网原公告载明10月28日17:00截止。",
+      "evidence": [
+        "https://cn.wzrc.net/index.php?a=news_show&c=news&id=19862&m="
+      ],
+      "reviewedAt": "2026-12-30T07:27:33+08:00"
+    },
+    {
+      "signature": "490f4c28d1ddca1658b8a623c045f550e253a2276308d6d9501f6892f56e9579",
+      "decision": "duplicate",
+      "reason": "同一昭通市博物馆公益性岗位已于12月29日上架。",
+      "evidence": [
+        "https://henan.fenbi.com/page/exam-information-detail/471289703461888"
+      ],
+      "reviewedAt": "2026-12-30T07:27:33+08:00"
+    },
+    {
+      "signature": "6586b4669a4485ad21caa2098b9944ff15382b698979cb3b5b482661a098b2ca",
+      "decision": "duplicate",
+      "reason": "云南人才网公告复载已作为昭通岗位的辅助来源。",
+      "evidence": [
+        "https://www.chinaynrc.com/sydwzpDetails_A1BE6B1055B01272.shtml"
+      ],
+      "reviewedAt": "2026-12-30T07:27:33+08:00"
+    },
+    {
+      "signature": "a6ce77952c94ab7a4b70040c729e6da8628cae81c3c405790e8e71d4f449b4c1",
+      "decision": "rejected",
+      "reason": "同批岳阳见习岗公开详情显示报名已于12月18日结束。",
+      "evidence": [
+        "https://www.shanganclaw.com/announcements/221977/"
+      ],
+      "reviewedAt": "2026-12-30T07:27:33+08:00"
+    },
+    {
+      "signature": "b488df312c2a6d7a31c77ac4bbb799b04d8e4efd9d1995ad6daee3611ad326bc",
+      "decision": "rejected",
+      "reason": "同批岳阳见习岗公开详情显示报名已于12月18日结束。",
+      "evidence": [
+        "https://www.shanganclaw.com/announcements/221977/jobs/"
+      ],
+      "reviewedAt": "2026-12-30T07:27:33+08:00"
+    },
+    {
+      "signature": "480d287efcff261c960568dde126330992a258924709818e2e79b22602c79b03",
+      "decision": "rejected",
+      "reason": "同批温州市文物考古研究所临编岗位已于10月28日17:00截止。",
+      "evidence": [
+        "https://www.gaoxiaojob.com/announcement/detail/439600.html"
+      ],
+      "reviewedAt": "2026-12-30T07:27:33+08:00"
+    },
+    {
+      "signature": "985db0dd6ae11d1f7c01b22abcfbbc7f505dea6530b14b162a1bd25be96d388e",
+      "decision": "duplicate",
+      "reason": "敦煌当代美术馆同一官网实习入口已上架。",
+      "evidence": [
+        "https://www.dunhuangartmuseum.com/pages/about-internships.html"
+      ],
+      "reviewedAt": "2026-12-30T07:27:33+08:00"
+    },
+    {
+      "signature": "60825803fdb409001b6238617276ebe76c7efa8700bf5d1a7b5a1042126b683a",
+      "decision": "duplicate",
+      "reason": "已刊融美术馆五个岗位，官网申请日期为12月31日。",
+      "evidence": [
+        "https://www.rongmuseumofart.org.cn/careers/"
+      ],
+      "reviewedAt": "2026-12-30T07:27:33+08:00"
     }
   ]
 }

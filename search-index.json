@@ -13446,6 +13446,173 @@
     ]
   },
   {
+    "type": "daily",
+    "path": "reports/2026-12-30.html",
+    "title": "🏛️ 每日文博资讯 | 2026年12月30日（周三）",
+    "date": "2026-12-30",
+    "weekday": "周三",
+    "domestic_count": 3,
+    "international_count": 5,
+    "items": [
+      {
+        "id": "item1",
+        "number": 1,
+        "title": "湖北省博物馆发布音乐文物十年征集计划",
+        "body": "12月29日，湖北省博物馆发布2026至2035年音乐文物征集计划，将通过机构合作、社会捐赠、定向邀约等渠道征集乐器、乐谱和档案。馆内同日开幕的周代曾、楚古琴展展出四件考古出土古琴，包括完成修复的旁晨琴。",
+        "commentary": "曾侯乙编钟等出土乐器构成湖北省博物馆的收藏基础。征集计划把乐器与制作工艺、演奏资料和传承档案纳入同一套收藏范围，补充了考古器物难以记录的制作和演奏过程。这也给馆方提出了具体的编目问题，如何让实物和相关声音、影像及传承记录长期保持关联。",
+        "tags": [
+          "博物馆",
+          "湖北"
+        ],
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756745.shtml"
+          },
+          {
+            "name": "极目新闻",
+            "url": "https://news.ifeng.com/c/8zFVxb0VZCt"
+          }
+        ]
+      },
+      {
+        "id": "item2",
+        "number": 2,
+        "title": "良渚博物院以三国至隋唐玉器与类玉材料办展",
+        "body": "12月29日，良渚博物院开幕“斯宝兼美——三国至隋唐宝玉石器”展，汇集26家文博单位的142件（组）展品。展陈将玉器与玻璃、玛瑙、水晶等并置。同日，中华玉文化中心年会及古代玉器与传统文化学术讨论会在馆内开幕。",
+        "commentary": "良渚博物院这次把视线从新石器时代玉器延伸到三国至隋唐。玻璃、玛瑙和水晶进入同一条展线后，观众可以比较外观近似的材料在器形、工艺和用途上的差异。展览与同日研讨会提供了两种比较尺度，一种从实物入手，另一种把两个相距甚远的用玉时期放在一起讨论。",
+        "tags": [
+          "展览",
+          "浙江"
+        ],
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261229/ab1cbfd9ba41421faec5a3b421237867/c.html"
+          }
+        ]
+      },
+      {
+        "id": "item3",
+        "number": 3,
+        "title": "甘肃省博物馆新馆引入首个专题展，展出故宫明代御窑瓷器",
+        "body": "12月26日，甘肃省博物馆与故宫博物院合办的明代御窑瓷器展在兰州开幕。这是甘肃省博物馆新馆开放后引进的首个专题展，展出100件故宫藏品，配有三维影像，展至2027年10月11日。",
+        "commentary": "展览按明代早、中、晚三阶段组织宫廷旧藏，将釉彩、器形和纹饰放到御窑制度及官民窑技术交流中解释。展厅中段和末端的三维影像承担展示功能。把影像中的纹饰或器形细节指回有明确年代的原件，可以帮助观众辨认三个阶段之间的工艺变化。",
+        "tags": [
+          "数字化",
+          "甘肃"
+        ],
+        "sources": [
+          {
+            "name": "兰州日报",
+            "url": "https://gansu.gansudaily.com.cn/system/2026/12/28/031480095.shtml"
+          }
+        ]
+      },
+      {
+        "id": "item4",
+        "number": 4,
+        "title": "印度特伦甘纳邦为海得拉巴邦立博物馆安排改造资金",
+        "body": "12月29日，据《德干纪事报》报道，印度特伦甘纳邦政府为海得拉巴的YSR邦立博物馆公布2.7亿卢比资金安排，用于保护修复和展陈更新。邦文物部门负责人介绍，拟设置钱币、兵器和化石专题展厅，并改进访客管理。",
+        "commentary": "上次整体改陈在2004年。此次计划把藏品保护与钱币等专题陈列纳入同一项目，也把入口安排提上议程。该馆目前会在邦议会开会期间限制参观，临街入口仍是建议。工程是否改善公众使用条件，除了看展厅更新，还要看入口安排最终如何落实。",
+        "tags": [
+          "博物馆",
+          "印度"
+        ],
+        "sources": [
+          {
+            "name": "Deccan Chronicle",
+            "url": "https://www.deccanchronicle.com/southern-states/telangana/state-museum-finally-gets-funding-for-upkeep-2018550"
+          }
+        ]
+      },
+      {
+        "id": "item5",
+        "number": 5,
+        "title": "西班牙坎塔布里亚新考古博物馆启动展陈施工招标",
+        "body": "12月28日，西班牙坎塔布里亚自治区启动新史前与考古博物馆的展陈施工招标，预算700万欧元，合同工期18个月。新馆预计最早于2028年秋季开放。此次招标涉及展陈结构、家具和照明等，互动设备与藏品安装将另行招标。",
+        "commentary": "展陈施工、互动设备和藏品安装分别采购，解释了主体建筑完工与新馆开放之间的间隔。新馆还为公众开放库房预留了空间。对馆方来说，展柜、照明和参观动线的施工验收，需要与后续藏品上展和开放库房的管理要求衔接。",
+        "tags": [
+          "博物馆",
+          "西班牙"
+        ],
+        "sources": [
+          {
+            "name": "埃菲社",
+            "url": "https://efe.com/agencia-efe-comunidad-cantabria/2026-12-28/el-nuevo-mupac-no-se-inaugurara-antes-de-otono-de-2028/"
+          }
+        ]
+      },
+      {
+        "id": "item6",
+        "number": 6,
+        "title": "德国巴特舍恩博恩公布凯尔特聚落旁的罗马行军营地",
+        "body": "12月28日，德国斯图加特行政区政府公布，考古人员在巴特舍恩博恩一处拟建用地的勘探中，发现晚期凯尔特聚落及毗邻的罗马行军营地。这是当地首次确认此类罗马营地。勘探已辨认出两道壕沟及约160米和90米长的两侧边界。",
+        "commentary": "营地和晚期凯尔特聚落处在同一片较高地带，附近低地过去较为湿润。两处遗存的位置关系，让考古人员可以比较先后占用这片地形的方式。双壕沟为追查营地边界提供了线索，现阶段只测到部分边线，营地面积与驻军规模仍待进一步发掘。",
+        "tags": [
+          "考古",
+          "德国"
+        ],
+        "sources": [
+          {
+            "name": "斯图加特行政区政府",
+            "url": "https://rps.baden-wuerttemberg.de/tr/presse/artikel/archaeologische-sensationen-in-bad-schoenborn-landkreis-karlsruhe/"
+          },
+          {
+            "name": "西南德广播公司",
+            "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/karlsruhe/roemisches-lager-bei-bauarbeiten-in-bad-schoenborn-entdeckt-100.html"
+          }
+        ]
+      },
+      {
+        "id": "item7",
+        "number": 7,
+        "title": "希腊公布古特涅亚两入口神庙的发掘成果",
+        "body": "12月29日，希腊文化部公布古特涅亚年度发掘成果，包括一座古风时期神庙。神庙位于高地，东面正立面设有两个入口。考古队还在项目范围内记录了古风时期铺石道路、罗马时期墓葬和建筑遗存。",
+        "commentary": "古特涅亚首次发现古风时期神庙，双入口使研究者有了可以与其他希腊神庙比较的平面特征。高地位置和下方古道也让宗教建筑与交通路线能够放在同一片地形上考察。类似入口布局与地下神祇祭祀的关联可作比较，神庙供奉对象仍待材料确认。",
+        "tags": [
+          "考古",
+          "希腊"
+        ],
+        "sources": [
+          {
+            "name": "Archaeology Magazine",
+            "url": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/"
+          },
+          {
+            "name": "To Vima",
+            "url": "https://www.tovima.gr/2026/12/29/culture/tenea-arxaikos-naos-sta-766-metra-kai-polyteles-romaiko-ktirio-sti-fetini-anaskafi/"
+          },
+          {
+            "name": "HeritageDaily",
+            "url": "https://www.heritagedaily.com/2026/12/excavations-at-tenea-reveal-archaic-greek-temple-and-luxurious-roman-building/160524"
+          }
+        ]
+      },
+      {
+        "id": "item8",
+        "number": 8,
+        "title": "埃及公布亚历山大西部墓地的托勒密与罗马时期墓葬",
+        "body": "12月29日，埃及方面公布亚历山大古城西部墓地的发掘结果。考古队发现托勒密和罗马时期的集体墓与单人墓，其中包括岩凿墓室、墓壁安葬龛和石棺。一处墓葬保存四件盛放火化遗骸的陶罐。",
+        "commentary": "同一发掘地段同时出现墓壁安葬龛、石棺和火葬容器，便于把墓室结构、遗体处理和随葬器物结合比较。西部墓地经历多个使用阶段，下一步建筑测绘与数字记录可以帮助区分哪些做法曾在同一时期并存，哪些反映了墓地用途随时间变化。",
+        "tags": [
+          "考古",
+          "埃及"
+        ],
+        "sources": [
+          {
+            "name": "《金字塔报》英文网",
+            "url": "https://english.ahram.org.eg/NewsContentP/9/586927/Antiquities/Egyptian-mission-uncovers-Ptolemaic%2C-Roman-tombs-i.aspx"
+          },
+          {
+            "name": "HeritageDaily",
+            "url": "https://www.heritagedaily.com/2026/12/ptolemaic-and-roman-tombs-containing-rare-funerary-artefacts-unearthed-in-alexandria/160527"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "type": "weekly",
     "path": "reports/weekly-2026-08-09.html",
     "title": "📰 文博资讯周报 | 2026年8月3日 — 8月9日",
@@ -23001,9 +23168,81 @@
     "type": "intern",
     "path": "intern.html?status=all",
     "title": "实习与志愿服务",
-    "date": "2026-12-28",
+    "date": "2026-12-30",
     "text": "",
     "items": [
+      {
+        "id": "job-1ade2088266b9e",
+        "title": "UCCA尤伦斯当代艺术中心 — 观众体验部实习生",
+        "body": "本科在读及以上。每周至少到岗4天（含周末），可连续实习3个月以上。 · 北京朝阳区798艺术区，UCCA北京 · 官网招聘列表仍列，未公布截止日期或实时空缺 · 将简历发至 recruiting@ucca.org.cn。邮件注明应聘职位和姓名。 · 参与观众接待、中英文导览、志愿者管理与会员活动。 岗位编号375。",
+        "tags": [
+          "UCCA北京实习申请"
+        ],
+        "sources": [
+          {
+            "name": "馆方岗位详情",
+            "url": "https://www.ucca.org.cn/job/ve%E5%AE%9E%E4%B9%A0%E7%94%9F/"
+          },
+          {
+            "name": "馆方当前招聘列表",
+            "url": "https://ucca.org.cn/careers/"
+          }
+        ]
+      },
+      {
+        "id": "job-cf384cc776e701",
+        "title": "UCCA尤伦斯当代艺术中心 — 公共实践实习生",
+        "body": "艺术或人文社科相关专业本科在读，硕士及以上优先。要求相关实习经验及中英文沟通能力，每周到岗5天（含周末），实习至少3个月。 · 北京朝阳区798艺术区，UCCA北京 · 官网招聘列表仍列，未公布截止日期或实时空缺 · 将简历发至 yiyao.wu@ucca.org.cn。标题写姓名、岗位、可入职时间及可实习时长。 · 协助公共项目调研、活动与直播执行、资料整理和归档。 岗位编号379。",
+        "tags": [
+          "UCCA北京实习申请"
+        ],
+        "sources": [
+          {
+            "name": "馆方岗位详情",
+            "url": "https://ucca.org.cn/job/%E5%85%AC%E5%85%B1%E5%AE%9E%E8%B7%B5%E5%AE%9E%E4%B9%A0%E7%94%9F/"
+          },
+          {
+            "name": "馆方当前招聘列表",
+            "url": "https://ucca.org.cn/careers/"
+          }
+        ]
+      },
+      {
+        "id": "job-c2f88b1db23f18",
+        "title": "UCCA尤伦斯当代艺术中心 — 中文编辑实习生",
+        "body": "在校本科生或研究生，艺术理论、文学、历史、哲学、外语等方向。具备文字编辑和英文阅读能力，每周至少到岗4个整日。 · 北京朝阳区798艺术区，UCCA北京 · 官网招聘列表仍列，未公布截止日期或实时空缺 · 将简历发至 rui.pang@ucca.org.cn。标题写姓名、岗位、可入职时间及可实习时长。 · 协助展览与项目文稿的中英文编辑、校对和翻译。 岗位编号348。",
+        "tags": [
+          "UCCA北京实习申请"
+        ],
+        "sources": [
+          {
+            "name": "馆方岗位详情",
+            "url": "https://ucca.org.cn/job/%E4%B8%AD%E6%96%87%E7%BC%96%E8%BE%91%E5%AE%9E%E4%B9%A0%E7%94%9F/"
+          },
+          {
+            "name": "馆方当前招聘列表",
+            "url": "https://ucca.org.cn/careers/"
+          }
+        ]
+      },
+      {
+        "id": "job-cd6af153f893b3",
+        "title": "UCCA尤伦斯当代艺术中心 — 展览部实习生（北京）",
+        "body": "本科生或研究生在读，具备中英文表达和写作能力。每周至少到岗4个整日，能到岗5天优先。 · 北京朝阳区798艺术区，UCCA北京 · 官网招聘列表仍列，未公布截止日期或实时空缺 · 将简历发至 ziyi.yang@ucca.org.cn。标题写姓名、岗位、可入职时间及可实习时长。 · 协助布展、作品维护，以及策展研究资料搜集与整理。 岗位编号372。",
+        "tags": [
+          "UCCA北京实习申请"
+        ],
+        "sources": [
+          {
+            "name": "馆方岗位详情",
+            "url": "https://ucca.org.cn/job/%E5%B1%95%E8%A7%88%E9%83%A8%E5%AE%9E%E4%B9%A0%E7%94%9F/"
+          },
+          {
+            "name": "馆方当前招聘列表",
+            "url": "https://ucca.org.cn/careers/"
+          }
+        ]
+      },
       {
         "id": "job-f43fefd158ca48",
         "title": "敦煌当代美术馆 — 实习申请入口（六个方向）",

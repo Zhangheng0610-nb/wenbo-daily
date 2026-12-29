@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T10:26:11.165001+08:00",
+  "generatedAt": "2026-12-30T07:28:04.471085+08:00",
   "items": [
     {
       "id": "job-21e36bbb06d436",
@@ -1305,6 +1305,114 @@
       "url": "jobs.html?status=all#job-0e5f1058a5cc6f"
     },
     {
+      "id": "job-1ade2088266b9e",
+      "kind": "intern",
+      "institution": "UCCA尤伦斯当代艺术中心",
+      "position": "观众体验部实习生",
+      "deadline": "官网招聘列表仍列，未公布截止日期或实时空缺",
+      "deadlineAt": null,
+      "opensAt": null,
+      "timeStatus": "check",
+      "evidence": {
+        "jobId": "job-1ade2088266b9e",
+        "signature": "476f26c5a815efa2e4d6af6d27f559e697644c35d8c21cb4f4bf7c6b75135485",
+        "checkedAt": "2026-12-30T07:20:18+08:00",
+        "reviewAfter": "2027-01-02T07:20:18+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.ucca.org.cn/job/ve%E5%AE%9E%E4%B9%A0%E7%94%9F/",
+        "method": "official_directory_and_job_detail",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "核对馆方招聘目录及岗位详情。未公布截止日期或实时空缺，详情列有投递邮箱。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-1ade2088266b9e"
+    },
+    {
+      "id": "job-cf384cc776e701",
+      "kind": "intern",
+      "institution": "UCCA尤伦斯当代艺术中心",
+      "position": "公共实践实习生",
+      "deadline": "官网招聘列表仍列，未公布截止日期或实时空缺",
+      "deadlineAt": null,
+      "opensAt": null,
+      "timeStatus": "check",
+      "evidence": {
+        "jobId": "job-cf384cc776e701",
+        "signature": "1079363617ea97d7c6523b1f8e1d0f06ac858f351360bdad43f9294b560dcd99",
+        "checkedAt": "2026-12-30T07:23:15+08:00",
+        "reviewAfter": "2027-01-02T07:23:15+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://ucca.org.cn/job/%E5%85%AC%E5%85%B1%E5%AE%9E%E8%B7%B5%E5%AE%9E%E4%B9%A0%E7%94%9F/",
+        "method": "official_directory_and_job_detail",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "核对馆方招聘目录及岗位详情。未公布截止日期或实时空缺，详情列有投递邮箱。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-cf384cc776e701"
+    },
+    {
+      "id": "job-c2f88b1db23f18",
+      "kind": "intern",
+      "institution": "UCCA尤伦斯当代艺术中心",
+      "position": "中文编辑实习生",
+      "deadline": "官网招聘列表仍列，未公布截止日期或实时空缺",
+      "deadlineAt": null,
+      "opensAt": null,
+      "timeStatus": "check",
+      "evidence": {
+        "jobId": "job-c2f88b1db23f18",
+        "signature": "1184ad760cf612a86c67e853a0a91d4ab1a63fc633226ba8c060612266ca7bc3",
+        "checkedAt": "2026-12-30T07:23:15+08:00",
+        "reviewAfter": "2027-01-02T07:23:15+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://ucca.org.cn/job/%E4%B8%AD%E6%96%87%E7%BC%96%E8%BE%91%E5%AE%9E%E4%B9%A0%E7%94%9F/",
+        "method": "official_directory_and_job_detail",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "核对馆方招聘目录及岗位详情。未公布截止日期或实时空缺，详情列有投递邮箱。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-c2f88b1db23f18"
+    },
+    {
+      "id": "job-cd6af153f893b3",
+      "kind": "intern",
+      "institution": "UCCA尤伦斯当代艺术中心",
+      "position": "展览部实习生（北京）",
+      "deadline": "官网招聘列表仍列，未公布截止日期或实时空缺",
+      "deadlineAt": null,
+      "opensAt": null,
+      "timeStatus": "check",
+      "evidence": {
+        "jobId": "job-cd6af153f893b3",
+        "signature": "54e51a2802093825ff04443f94ae6d17186c273a62dd67f2013b02a7c14dacf4",
+        "checkedAt": "2026-12-30T07:23:15+08:00",
+        "reviewAfter": "2027-01-02T07:23:15+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://ucca.org.cn/job/%E5%B1%95%E8%A7%88%E9%83%A8%E5%AE%9E%E4%B9%A0%E7%94%9F/",
+        "method": "official_directory_and_job_detail",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "核对馆方招聘目录及岗位详情。未公布截止日期或实时空缺，详情列有投递邮箱。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-cd6af153f893b3"
+    },
+    {
       "id": "job-f43fefd158ca48",
       "kind": "intern",
       "institution": "敦煌当代美术馆",
@@ -2187,8 +2295,8 @@
     "job-d3f8f544020b5b"
   ],
   "counts": {
-    "total": 103,
-    "recentEvidence": 28,
+    "total": 107,
+    "recentEvidence": 32,
     "reviewNeeded": 37
   }
 }

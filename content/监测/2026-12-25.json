@@ -38,7 +38,7 @@
       "mode": "archive-backfill",
       "status": "partial",
       "checkedAt": null,
-      "candidateCount": 0,
+      "candidateCount": 1,
       "note": "本次重叠窗口补收；没有该日实际巡检记录。",
       "checkedAtStatus": "unknown",
       "checkedAtNote": "仅有后续补收，没有原日检查时间。"
@@ -123,6 +123,35 @@
       "runType": "live",
       "observedAt": "2026-12-27T13:10:51+08:00",
       "observationDate": "2026-12-27"
+    },
+    {
+      "recordId": "operational-20261225-museum-association-0011-ntentid14897",
+      "date": "2026-12-25",
+      "title": "《中国博物馆》2026年第六期目录发布",
+      "sources": [
+        {
+          "sourceId": "museum-association",
+          "name": "中国博物馆协会",
+          "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=12&contentId=14897"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "博物馆"
+      ],
+      "tags": [
+        "博物馆"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-30T07:15:16+08:00",
+      "observationDate": "2026-12-30"
     },
     {
       "recordId": "operational-20261225-ncha-0030-22206615html",
