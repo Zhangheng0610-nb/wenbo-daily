@@ -8,21 +8,35 @@ from automation.product import safe_url
 from digital_trend import admission_for_record, classify_topics
 
 
+# A daily article has already passed editorial/source gates.  Preserve the
+# separate national monitoring denominator; allow a narrow explicit technical
+# signal from an editor-tagged digital report in this published-news feed only.
+EDITORIAL_DIGITAL_SIGNALS = {
+    '地质雷达': 'AI、三维扫描与科技考古',
+    '探地雷达': 'AI、三维扫描与科技考古',
+    '三维影像': '数字展览与沉浸式体验',
+}
+
+
 def digital_news(root, reports):
     items = []
     for event in reader_events(root, reports):
         if daily_scope_rejection(event):
             continue
         admission = admission_for_record(event['title'], event['summary'], allow_body_only=True)
-        if not admission:
+        text = event['title'] + ' ' + event['summary']
+        extra = [word for word in EDITORIAL_DIGITAL_SIGNALS if word in text] if '数字化' in event.get('tags', []) else []
+        if not admission and not extra:
             continue
+        topics = list(dict.fromkeys(classify_topics(text) + [EDITORIAL_DIGITAL_SIGNALS[word] for word in extra]))
+        keywords = list(dict.fromkeys((admission or {}).get('matched_keywords', []) + extra))
         update = event['updates'][0]
         items.append({
             'eventId': event['id'], 'title': event['title'], 'summary': event['summary'],
             'reportDate': update['reportDate'], 'publishedDate': update['publishedDate'],
             'reportUrl': update['url'], 'sources': update['documents'],
-            'topics': classify_topics(event['title'] + ' ' + event['summary']),
-            'matchedKeywords': admission['matched_keywords'],
+            'topics': topics,
+            'matchedKeywords': keywords,
         })
     return {'schemaVersion': 1, 'asOf': max((r['date'] for r in reports), default=''),
             'scope': 'published_reporting_latest_issue_minus_13_days',

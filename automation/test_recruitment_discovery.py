@@ -87,7 +87,7 @@ class RecruitmentDiscoveryTests(unittest.TestCase):
 
     def test_verified_recruitment_hosts_have_truthful_labels(self):
         self.assertEqual(recruitment_source_info("https://wuhouci.net.cn/bwggg-detail/1")["kind"], "official")
-        for url in ("https://www.rongmuseumofart.org.cn/careers/", "https://www.wenwu.com/newsinfo/11426258.html", "https://www.ptolemymuseum.org.hk/en/internship", "https://yimuseum.com/about/detail/55", "https://www.rockbundartmuseum.org/join-us"):
+        for url in ("https://www.rongmuseumofart.org.cn/careers/", "https://www.wenwu.com/newsinfo/11426258.html", "https://www.ptolemymuseum.org.hk/en/internship", "https://yimuseum.com/about/detail/55", "https://www.rockbundartmuseum.org/join-us", "https://www.dunhuangartmuseum.com/pages/about-internships.html", "https://portmuseum.cn/doc/fw/gbzyz/zyzbm/index.shtml"):
             self.assertEqual(recruitment_source_info(url)["kind"], "official")
         self.assertEqual(recruitment_source_info("https://rongmuseumofart.org.cn.example.com/careers/")["kind"], "lead")
         self.assertEqual(recruitment_source_info("https://www.tzrc.cn/zxDetail?id=1")["kind"], "employment")

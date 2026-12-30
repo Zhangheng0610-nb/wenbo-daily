@@ -428,6 +428,8 @@ RECRUITMENT_OFFICIAL_INSTITUTION_DOMAINS = (
     # First-party careers pages, separately checked 2026-12-19.
     "rongmuseumofart.org.cn", "wenwu.com", "ptolemymuseum.org.hk",
     "yimuseum.com", "rockbundartmuseum.org",
+    # First-party volunteer and internship pages verified 2026-12-30.
+    "dunhuangartmuseum.com", "portmuseum.cn",
 )
 
 

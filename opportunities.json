@@ -1,7 +1,88 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T07:28:04.471085+08:00",
+  "generatedAt": "2026-12-30T09:20:02.888147+08:00",
   "items": [
+    {
+      "id": "job-05157d76756561",
+      "kind": "jobs",
+      "institution": "陕西省文物保护研究院（陕西省文物鉴定研究中心）",
+      "position": "考古学（石窟寺研究方向）博士后",
+      "deadline": "2026-12-31之前（公告未注明时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-05157d76756561",
+        "signature": "08a498d45000b1d93ec3d2afaa8bb0316836c95c8836718afaf9e34b804fdc06",
+        "checkedAt": "2026-12-30T09:18:06.443525+08:00",
+        "reviewAfter": "2027-01-02T09:18:06.443525+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202612/t20261224_3742184.html",
+        "method": "official_page_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "陕西省文物局12月24日原公告正文及报名表、专家推荐表附件链接可读取，支持研究方向、条件、报名时间及邮箱；原文写12月31日之前，不保证31日仍可投递或有名额。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-05157d76756561"
+    },
+    {
+      "id": "job-868ceb3001e915",
+      "kind": "jobs",
+      "institution": "中国丝绸博物馆",
+      "position": "社会教育岗位 1名",
+      "deadline": "2026-12-31 17:00（北京时间）",
+      "deadlineAt": "2026-12-31T17:00:00+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-868ceb3001e915",
+        "signature": "407e291c4845c559e9ef7880038b5192993d0eaf73f4aa123014b5b29f796846",
+        "checkedAt": "2026-12-30T09:18:06.443525+08:00",
+        "reviewAfter": "2027-01-02T09:18:06.443525+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413292544",
+        "method": "complete_recruitment_reprint_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "第三方完整公告复载支持报名条件、截止与投递方式；未读取机构本轮原文，未确认实时名额，涉及个人材料请先向原单位确认。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-868ceb3001e915"
+    },
+    {
+      "id": "job-8e88179d36adc2",
+      "kind": "jobs",
+      "institution": "中国丝绸博物馆",
+      "position": "织造演示岗位 1名",
+      "deadline": "2026-12-31 17:00（北京时间）",
+      "deadlineAt": "2026-12-31T17:00:00+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-8e88179d36adc2",
+        "signature": "2121725d66fda815dbe222c2a55ed8cff29cfbb5b5bfe4cfedd44f4ec3576760",
+        "checkedAt": "2026-12-30T09:18:06.443525+08:00",
+        "reviewAfter": "2027-01-02T09:18:06.443525+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413292544",
+        "method": "complete_recruitment_reprint_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "第三方完整公告复载支持报名条件、截止与投递方式；未读取机构本轮原文，未确认实时名额，涉及个人材料请先向原单位确认。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-8e88179d36adc2"
+    },
     {
       "id": "job-21e36bbb06d436",
       "kind": "jobs",
@@ -1424,16 +1505,16 @@
       "evidence": {
         "jobId": "job-f43fefd158ca48",
         "signature": "fb9d15dd90fd2fd3279e86570f9cc42bf7750127d05f0a70b6216196a92e8b9d",
-        "checkedAt": "2026-12-28T13:46:35.261762+08:00",
-        "reviewAfter": "2026-12-31T13:46:35.261762+08:00",
+        "checkedAt": "2026-12-30T09:18:06.443525+08:00",
+        "reviewAfter": "2027-01-02T09:18:06.443525+08:00",
         "outcome": "supported",
         "sourceUrl": "https://www.dunhuangartmuseum.com/pages/about-internships.html",
-        "method": "official_careers_and_internship_detail",
+        "method": "official_page_readback",
         "fields": [
           "deadline",
           "application"
         ],
-        "note": "馆方工作机会页面直接链接六个实习岗位和邮件投递说明，未列关闭日期及当前剩余空缺。",
+        "note": "馆方官方页面支持常设申请说明及联系渠道，未公布本轮截止或剩余名额；不等于当前有空缺。",
         "state": "recent",
         "label": "报名窗口与入口已核对"
       },
@@ -1573,6 +1654,60 @@
         "label": "报名窗口与入口已核对"
       },
       "url": "intern.html?status=all#job-bca2b66249cdca"
+    },
+    {
+      "id": "job-8b658a4248cae2",
+      "kind": "intern",
+      "institution": "敦煌当代美术馆",
+      "position": "“拾光人”志愿服务",
+      "deadline": "官网列常设申请方式，未公布本轮截止日期或剩余名额",
+      "deadlineAt": null,
+      "opensAt": null,
+      "timeStatus": "check",
+      "evidence": {
+        "jobId": "job-8b658a4248cae2",
+        "signature": "9f97b8772a672fd7ae556cf53299c9397567de07926788aa654c23225ce5e2b1",
+        "checkedAt": "2026-12-30T09:18:06.443525+08:00",
+        "reviewAfter": "2027-01-02T09:18:06.443525+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.dunhuangartmuseum.com/pages/about-volunteers.html",
+        "method": "official_page_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "馆方官方页面支持常设申请说明及联系渠道，未公布本轮截止或剩余名额；不等于当前有空缺。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-8b658a4248cae2"
+    },
+    {
+      "id": "job-90f7928c0d0e8f",
+      "kind": "intern",
+      "institution": "中国港口博物馆",
+      "position": "志愿服务",
+      "deadline": "官网常设报名说明，无本轮日期或实时空缺；报名表当前可用性待核",
+      "deadlineAt": null,
+      "opensAt": null,
+      "timeStatus": "check",
+      "evidence": {
+        "jobId": "job-90f7928c0d0e8f",
+        "signature": "77b2de2f04799845997d1c37d5ac089723e1d3bdb6ab3fb435ffef98e022e2fb",
+        "checkedAt": "2026-12-30T09:18:06.443525+08:00",
+        "reviewAfter": "2027-01-02T09:18:06.443525+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://portmuseum.cn/doc/fw/gbzyz/zyzbm/index.shtml",
+        "method": "official_page_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "馆方官方页面支持常设申请说明及联系渠道，未公布本轮截止或剩余名额；不等于当前有空缺。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-90f7928c0d0e8f"
     },
     {
       "id": "job-994f0ed7608ade",
@@ -2295,8 +2430,8 @@
     "job-d3f8f544020b5b"
   ],
   "counts": {
-    "total": 107,
-    "recentEvidence": 32,
+    "total": 112,
+    "recentEvidence": 37,
     "reviewNeeded": 37
   }
 }

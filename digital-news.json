@@ -5,6 +5,46 @@
   "countUnit": "editorial_event",
   "items": [
     {
+      "eventId": "event-7ba7121b3947",
+      "title": "甘肃省博物馆新馆引入首个专题展，展出故宫明代御窑瓷器",
+      "summary": "12月26日，甘肃省博物馆与故宫博物院合办的明代御窑瓷器展在兰州开幕。这是甘肃省博物馆新馆开放后引进的首个专题展，展出100件故宫藏品，配有三维影像，展至2027年10月11日。",
+      "reportDate": "2026-12-30",
+      "publishedDate": "2026-12-28",
+      "reportUrl": "reports/2026-12-30.html#item3",
+      "sources": [
+        {
+          "title": "兰州日报",
+          "url": "https://gansu.gansudaily.com.cn/system/2026/12/28/031480095.shtml"
+        }
+      ],
+      "topics": [
+        "数字展览与沉浸式体验"
+      ],
+      "matchedKeywords": [
+        "三维影像"
+      ]
+    },
+    {
+      "eventId": "event-b3b521455cdf",
+      "title": "挪威文保研究所公布拉克讷古墓周边地质雷达勘探新线索",
+      "summary": "12月28日，挪威文化遗产研究所公布拉克讷古墓（Raknehaugen）周边地质雷达勘探的初步结果。研究人员在11月底对约3公顷农田开展无损勘探，识别出多处可能为墓丘环沟的圆形结构，其中部分此前未有记录。",
+      "reportDate": "2026-12-30",
+      "publishedDate": "2026-12-28",
+      "reportUrl": "reports/2026-12-30.html#item9",
+      "sources": [
+        {
+          "title": "挪威文化遗产研究所（NIKU）",
+          "url": "https://www.niku.no/2026/12/raknehaugen-la-ikke-alene-georadar-viser-spor-etter-flere-ukjente-gravhauger/"
+        }
+      ],
+      "topics": [
+        "AI、三维扫描与科技考古"
+      ],
+      "matchedKeywords": [
+        "地质雷达"
+      ]
+    },
+    {
       "eventId": "event-0fe19d8e90f9",
       "title": "武汉生物工程学院博物馆改陈后重新开馆",
       "summary": "12月26日，钱学森与武汉生物工程学院博物馆在为期五个月的室内改陈后重新开馆。馆方更新钱学森生平与校史两组展陈，增加序厅数字人，重新布置办公室和书房等复原场景，并展出曾随神舟十号飞行的校旗。",

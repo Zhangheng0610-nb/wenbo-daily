@@ -3,8 +3,8 @@
   "date": "2026-12-30",
   "runType": "supplemental_discovery_editorial_review",
   "revisionType": "same_day_editorial_revision",
-  "replayedAt": "2026-12-30T07:25:55+08:00",
-  "replayCutoff": "2026-12-30T07:25:55+08:00",
+  "replayedAt": "2026-12-30T09:18:31+08:00",
+  "replayCutoff": "2026-12-30T09:18:31+08:00",
   "baseDiscoveryAuditPath": "content/发现/2026-12-30.json",
   "baseDiscoveryAuditHashMode": "lf-normalized-v1",
   "baseDiscoveryAuditSha256": "8ac3fbaf8a5ed19395aca07ea9c272e62a85e9d1052e5aab96ca392caca11620",
@@ -369,6 +369,15 @@
       "returnedResultCount": 5,
       "acceptedRawCount": 0,
       "note": "核查ICCROM新闻和非洲栏目索引。官方新闻列表可见的建筑遗产记录原则消息为12月21日，非洲青年工匠项目为12月19日。"
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.niku.no/2026/12/raknehaugen-la-ikke-alene-georadar-viser-spor-etter-flere-ukjente-gravhauger/",
+      "executedAt": "2026-12-30T09:18:31+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
     }
   ],
   "supplementalDiscoveryRecords": [
@@ -431,6 +440,18 @@
       "discoveredAt": "2026-12-30T07:22:25+08:00",
       "supplementalTriage": "selected",
       "supplementalTriageReason": "墓地现场公布时间明确，多种墓制与火葬器物有专业报道交叉支持。"
+    },
+    {
+      "eventId": "event-b3b521455cdf",
+      "publishedDate": "2026-12-28",
+      "title": "Raknehaugen lå ikke alene: Georadar viser spor etter flere ukjente gravhauger",
+      "discoveredVia": "direct_source_review",
+      "discoveryQuery": "独立运营验收原文回读 https://www.niku.no/2026/12/raknehaugen-la-ikke-alene-georadar-viser-spor-etter-flere-ukjente-gravhauger/",
+      "url": "https://www.niku.no/2026/12/raknehaugen-la-ikke-alene-georadar-viser-spor-etter-flere-ukjente-gravhauger/",
+      "scope": "international",
+      "discoveredAt": "2026-12-30T09:18:31+08:00",
+      "supplementalTriage": "selected",
+      "supplementalTriageReason": "12月28日研究机构首次公开地质雷达勘探初步结果，明确此前未知的疑似墓丘环沟；原调查在11月底，按成果公告日收录，不将疑似结构写成已确认墓葬。"
     }
   ],
   "highAndMediumPriorityReview": [
@@ -545,9 +566,9 @@
   },
   "finalEditorialPool": {
     "status": "completed",
-    "rawQualifiedEvents": 25,
-    "canonicalUniqueEvents": 25,
-    "editoriallyReviewed": 25,
+    "rawQualifiedEvents": 26,
+    "canonicalUniqueEvents": 26,
+    "editoriallyReviewed": 26,
     "events": [
       {
         "eventId": "event-b1526310de35",
@@ -1484,6 +1505,42 @@
         "discoveryQuery": "公开原文回读 http://www.sd.xinhuanet.com/20261224/7960d866773f4323ba620ae2c3ab0903/c.html",
         "finalEditorialDecision": "deferred",
         "finalEditorialReason": "遗址公园已于2025年开放。新华网转述近期入选，待核主管部门结果原文的发布日期。"
+      },
+      {
+        "eventId": "event-b3b521455cdf",
+        "title": "挪威文保研究所公布拉克讷古墓周边地质雷达勘探新线索",
+        "publishedDate": "2026-12-28",
+        "scope": "international",
+        "topic": "数字化 · 挪威",
+        "evidenceSources": [
+          {
+            "name": "挪威文化遗产研究所（NIKU）",
+            "publisher": "挪威文化遗产研究所（NIKU）",
+            "url": "https://www.niku.no/2026/12/raknehaugen-la-ikke-alene-georadar-viser-spor-etter-flere-ukjente-gravhauger/",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2026-12-30T09:18:31+08:00",
+            "publishedDate": "2026-12-28",
+            "verificationMethod": "直接读取机构官网HTTPS原文，核对公告日期、调查时间与初步结构解释",
+            "provisionalScope": "article_only"
+          }
+        ],
+        "editorialPriorityScore": 74,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "verified_recent_action",
+          "manual_editorial_review"
+        ],
+        "discoverySourceType": "direct_source_review",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "独立运营验收原文回读 https://www.niku.no/2026/12/raknehaugen-la-ikke-alene-georadar-viser-spor-etter-flere-ukjente-gravhauger/",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "12月28日研究机构首次公开地质雷达勘探初步结果，明确此前未知的疑似墓丘环沟；原调查在11月底，按成果公告日收录，不将疑似结构写成已确认墓葬。",
+        "representativeTitle": "Raknehaugen lå ikke alene: Georadar viser spor etter flere ukjente gravhauger",
+        "url": "https://www.niku.no/2026/12/raknehaugen-la-ikke-alene-georadar-viser-spor-etter-flere-ukjente-gravhauger/",
+        "evidenceTierAfterUpgrade": "provisional_B",
+        "candidateDisposition": "evidence_qualified"
       }
     ]
   }

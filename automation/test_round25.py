@@ -56,6 +56,21 @@ class DigitalRecallTests(unittest.TestCase):
         self.assertIn('../reports/2026-09-13.html#item1',render_digital_news(data))
 
 
+    def test_published_digital_tag_requires_explicit_technology_and_keeps_stats_separate(self):
+        updates=[{'reportDate':'2026-12-30','publishedDate':'2026-12-28','url':'reports/2026-12-30.html#item9','documents':[{'title':'机构','url':'https://museum.example/a'}]}]
+        base={'id':'radar','title':'研究所公布地质雷达勘探新线索','summary':'勘探发现可能的墓丘环沟','tags':['数字化','挪威'],'updates':updates}
+        media={**base,'id':'image','title':'博物馆推出新展','summary':'配有三维影像','tags':['数字化','甘肃']}
+        untagged={**base,'id':'weather','title':' meteorological 地质雷达','tags':['其他']}
+        weak={**base,'id':'generic','title':'博物馆开馆','summary':'举办展览'}
+        with patch('automation.digital_news.reader_events',return_value=[base,media,untagged,weak]):
+            items=digital_news(ROOT,[{'date':'2026-12-30'}])['items']
+        self.assertEqual([item['eventId'] for item in items],['radar','image'])
+        self.assertIn('地质雷达',items[0]['matchedKeywords'])
+        self.assertIn('AI、三维扫描与科技考古',items[0]['topics'])
+        self.assertIn('数字展览与沉浸式体验',items[1]['topics'])
+        self.assertIsNone(trend.admission_for_record(base['title'],base['summary'],allow_body_only=True))
+
+
 class InstitutionalDirectoryTests(unittest.TestCase):
     source={'name':'某博物馆招聘','institution':'某博物馆','type':'official_institution','url':'https://museum.example/jobs/','followPages':2}
 
