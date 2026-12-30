@@ -19,7 +19,10 @@ def deadline_datetime(text, *, opening=False):
     match = matches[0] if opening else matches[-1]
     tail = primary[match.end():]
     clock = re.match(r'\s*(\d{1,2}):([0-5]\d)', tail)
-    h, m, s = (int(clock[1]), int(clock[2]), 0) if clock else ((0, 0, 0) if opening else (23, 59, 59))
+    # '某日之前/以前' is an exclusive-date wording. Without a stated
+    # clock time use that day's start as the conservative cutoff, not EOD.
+    exclusive_date = not opening and bool(re.match(r'\s*(?:之前|以前)', tail))
+    h, m, s = (int(clock[1]), int(clock[2]), 0) if clock else ((0, 0, 0) if opening or exclusive_date else (23, 59, 59))
     zone = CN_TZ
     if '英国时间' in text:
         try:

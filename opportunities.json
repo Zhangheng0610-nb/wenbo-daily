@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T09:20:02.888147+08:00",
+  "generatedAt": "2026-12-30T09:21:12.385388+08:00",
   "items": [
     {
       "id": "job-05157d76756561",
@@ -8,7 +8,7 @@
       "institution": "陕西省文物保护研究院（陕西省文物鉴定研究中心）",
       "position": "考古学（石窟寺研究方向）博士后",
       "deadline": "2026-12-31之前（公告未注明时刻）",
-      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "deadlineAt": "2026-12-31T00:00:00+08:00",
       "opensAt": null,
       "timeStatus": "open",
       "evidence": {

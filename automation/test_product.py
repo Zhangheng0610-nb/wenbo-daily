@@ -17,6 +17,13 @@ class ProductTests(unittest.TestCase):
         self.assertIsNone(extract_deadline_datetime('2026-02-31'))
         self.assertIsNone(extract_deadline_datetime('2026-09-13 17:00（当地时间）'))
 
+    def test_exclusive_date_deadline_does_not_extend_through_that_day(self):
+        text = '2026-12-31之前（公告未注明时刻）'
+        self.assertEqual(extract_deadline_datetime(text), '2026-12-31T00:00:00+08:00')
+        self.assertEqual(application_status(text, datetime.fromisoformat('2026-12-30T23:59:59+08:00'))[0], 'open')
+        self.assertEqual(application_status(text, datetime.fromisoformat('2026-12-31T00:00:00+08:00'))[0], 'closed')
+        self.assertEqual(extract_deadline_datetime('2026-12-31（公告未注明时刻）'), '2026-12-31T23:59:59+08:00')
+
     def test_london_summer_and_winter_deadlines(self):
         self.assertEqual(extract_deadline_datetime('2026-09-13 17:00（英国时间）'), '2026-09-13T17:00:00+01:00')
         self.assertEqual(extract_deadline_datetime('2026-12-13 17:00（英国时间）'), '2026-12-13T17:00:00+00:00')

@@ -5,3 +5,4 @@
 - 敦煌当代美术馆志愿服务 https://www.dunhuangartmuseum.com/pages/about-volunteers.html 官方页；实习 https://www.dunhuangartmuseum.com/pages/about-internships.html 官方页，分类修正为官方来源；未见本轮截止/剩余名额。
 - 中国港口博物馆 https://portmuseum.cn/doc/fw/gbzyz/zyzbm/index.shtml 官方常设申请说明，表格当前可用性、本轮状态未核。
 - 待核：原公众号、本地招聘门户全部渠道未全覆盖，以上仅补查。不声称申请资格或实时空缺。
+- 复核机器可读截止时间发现“12月31日之前”此前按当日23:59:59推定，和原文的保守读法不一致。已对无明确时刻的“之前/以前”使用该日00:00作为保守截止；显示保留原公告措辞、未说明是否含该日，不暗示31日还可报名。普通未写时刻日期仍按原规则。新增回归覆盖此两类及截止前后。
