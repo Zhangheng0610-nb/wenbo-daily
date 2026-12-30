@@ -127,6 +127,8 @@ SOURCE_SCANS = (
      'scope': 'international', 'url': 'https://icom.museum/en/news/', 'domain': 'icom.museum'},
     {'sourceId': 'iccrom-news', 'name': 'ICCROM保护与修复新闻', 'kind': 'source_scan',
      'scope': 'international', 'url': 'https://www.iccrom.org/news-events/news', 'domain': 'iccrom.org'},
+    {'sourceId': 'niku-news-rss', 'name': '挪威文化遗产研究所官方新闻 RSS', 'kind': 'source_scan',
+     'scope': 'international', 'url': 'https://www.niku.no/feed/', 'domain': 'niku.no', 'format': 'rss'},
 )
 
 QUERY_FAMILIES = (
@@ -3652,7 +3654,7 @@ from automation.industry_signals import industry_signals, object_action_signals
 
 
 def is_relevant_record(record: dict) -> bool:
-    if industry_signals(record):
+    if industry_signals(record) or niku_native_signals(record):
         return True
     text = " ".join(str(record.get(key) or "") for key in ("title", "summary", "body", "notes")).lower()
     family_ids = list(record.get("queryFamilies") or [])
@@ -3705,10 +3707,29 @@ def international_museum_governance_relevance(record: dict) -> bool:
     return any(re.search(r'\b' + re.escape(term) + r'\b', text) for term in anchors)
 
 
+def niku_native_signals(record: dict) -> set[str]:
+    """Bounded Norwegian headline recognition; discovery/rank only, never evidence."""
+    try:
+        host = urlsplit(record.get("url") or "").hostname or ""
+    except ValueError:
+        return set()
+    if not host_matches(host, "niku.no"):
+        return set()
+    title = str(record.get("representativeTitle") or record.get("title") or "").casefold()
+    subject = re.search(r"\b(?:arkeolog\w*|gravhaug\w*|kulturminn\w*|bergkunst\w*|utgravning\w*)\b", title)
+    action = re.search(r"\b(?:viser spor|avdekk\w*|påvist|avslør\w*|nye funn|oppdag\w*)\b", title)
+    signals = set()
+    if subject and action:
+        signals.add("archaeological_new_knowledge")
+        if re.search(r"\b(?:georadar\w*|3d[- ]skanning\w*|laserskanning\w*)\b", title):
+            signals.add("digital_heritage_practice")
+    return signals
+
+
 def international_heritage_signals(record: dict) -> set[str]:
     """Recognize an object plus a professional action, not English buzzwords alone."""
     text = _editorial_context(record)
-    signals = set()
+    signals = niku_native_signals(record)
     heritage_object = bool(re.search(r"\b(?:cultural heritage|documentary heritage|manuscripts?|museums?|historic sites?|archaeolog\w*)\b", text))
     if (heritage_object or "heritage emergency fund" in text) and re.search(
         r"\b(?:emergency fund|emergency (?:response|rescue|preservation)|disaster (?:risk|response|recovery)|climate (?:resilience|challenge))\b", text
@@ -4295,6 +4316,23 @@ def evaluate_candidate_pool(
     }
 
 
+def official_rss_cards(page: str, spec: dict):
+    """Return only first-party RSS item links and their own stated publication dates."""
+    root = ElementTree.fromstring(page)
+    if _xml_local_name(root.tag) != "rss":
+        raise ValueError("expected publisher RSS document")
+    for item in root.findall("./channel/item"):
+        title = _xml_text(item, ("title",))
+        url = _xml_text(item, ("link",))
+        try:
+            parts = urlsplit(url)
+        except ValueError:
+            continue
+        if not title or parts.scheme != "https" or not host_matches(parts.hostname or "", spec["domain"]) or parts.path in ("", "/", "/feed", "/feed/"):
+            continue
+        yield title, url, _xml_text(item, ("pubdate",))
+
+
 def scan_page(spec: dict, start: date, end: date) -> tuple[dict, list[dict]]:
     status = {"sourceId": spec["sourceId"], "name": spec["name"], "scope": spec["scope"], "url": spec["url"], "status": "fetch_failed", "linksSeen": 0, "datedLinks": 0, "outsideWindow": 0, "undatedLinks": 0, "rawResults": 0, "windowResults": 0, "note": ""}
     try:
@@ -4304,11 +4342,17 @@ def scan_page(spec: dict, start: date, end: date) -> tuple[dict, list[dict]]:
         return status, []
     status["status"] = "checked"
     records = []
-    structured = spec['sourceId'] in ('icom-news', 'iccrom-news')
-    entries = news_cards(page, spec) if structured else [(title, url, title) for title, url in links(page, spec['url'])]
+    rss = spec.get("format") == "rss"
+    structured = rss or spec['sourceId'] in ('icom-news', 'iccrom-news')
+    try:
+        entries = list(official_rss_cards(page, spec)) if rss else (news_cards(page, spec) if structured else [(title, url, title) for title, url in links(page, spec['url'])])
+    except (ValueError, ElementTree.ParseError) as exc:
+        status["status"] = "parse_failed"
+        status["note"] = f"RSS parsing failed: {exc}"
+        return status, []
     for anchor_title, url, date_text in entries:
         status["linksSeen"] += 1
-        published = parse_date(date_text) if structured else (parse_date(url) or parse_date(date_text))
+        published = parse_feed_date(date_text) if rss else (parse_date(date_text) if structured else (parse_date(url) or parse_date(date_text)))
         if not published:
             status["undatedLinks"] += 1
             continue
