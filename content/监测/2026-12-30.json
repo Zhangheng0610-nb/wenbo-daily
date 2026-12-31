@@ -100,7 +100,225 @@
       "scanStatus": "partial"
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "recordId": "operational-20261230-archaeology-0030-6087883shtml",
+      "date": "2026-12-30",
+      "title": "从宜祭相关的“囗年(禾)”卜辞看宾组与“历组”之关系",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/xslw/202612/t20261230_6087883.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-31T09:46:58+08:00",
+      "observationDate": "2026-12-31"
+    },
+    {
+      "recordId": "operational-20261230-archaeology-0027-6087798shtml",
+      "date": "2026-12-30",
+      "title": "从称谓到范畴 :“粟特锦”的概念建构及其学术史问题",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/xslw/202612/t20261230_6087798.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-31T09:46:58+08:00",
+      "observationDate": "2026-12-31"
+    },
+    {
+      "recordId": "operational-20261230-archaeology-0029-6087881shtml",
+      "date": "2026-12-30",
+      "title": "吐峪沟石窟新出《封常清谢死表》残片校读札记",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/xslw/202612/t20261230_6087881.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "考古"
+      ],
+      "tags": [
+        "考古"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-31T09:46:58+08:00",
+      "observationDate": "2026-12-31"
+    },
+    {
+      "recordId": "operational-20261230-archaeology-0026-6087796shtml",
+      "date": "2026-12-30",
+      "title": "汉魏洛阳城宫城阊阖门遗址考古发掘报告（1999~2007年）",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/jbbg/202612/t20261230_6087796.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "考古",
+        "政策行业"
+      ],
+      "tags": [
+        "考古",
+        "政策行业"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-31T09:46:58+08:00",
+      "observationDate": "2026-12-31"
+    },
+    {
+      "recordId": "operational-20261230-archaeology-0028-6087802shtml",
+      "date": "2026-12-30",
+      "title": "镇原县博物馆藏铜分体弓形器考论",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/xslw/202612/t20261230_6087802.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "博物馆"
+      ],
+      "tags": [
+        "博物馆"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-31T09:46:58+08:00",
+      "observationDate": "2026-12-31"
+    },
+    {
+      "recordId": "operational-20261230-museum-association-0031-ntentid14898",
+      "date": "2026-12-30",
+      "title": "《中国博物馆》第四次入编北大中文核心期刊",
+      "sources": [
+        {
+          "sourceId": "museum-association",
+          "name": "中国博物馆协会",
+          "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=12&contentId=14898"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "博物馆"
+      ],
+      "tags": [
+        "博物馆"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-31T09:46:58+08:00",
+      "observationDate": "2026-12-31"
+    },
+    {
+      "recordId": "operational-20261230-xinhua-wenbo-0032-1d94c6bchtml",
+      "date": "2026-12-30",
+      "title": "看展｜探秘建在矿上的黄金博物馆",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261230/8885d3b15c76443ba1962bd1e1d94c6b/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "吉林",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "博物馆",
+        "文化遗产",
+        "政策行业"
+      ],
+      "tags": [
+        "博物馆",
+        "文化遗产",
+        "政策行业",
+        "吉林"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "duplicateProvenance": {
+        "rule": "same_source_same_day_normalized_title",
+        "canonicalUrl": "https://www.news.cn/ci/20261230/8885d3b15c76443ba1962bd1e1d94c6b/c.html",
+        "duplicateUrls": [
+          "https://www.xinhuanet.com/ci/20261230/8885d3b15c76443ba1962bd1e1d94c6b/c.html"
+        ]
+      },
+      "observedAt": "2026-12-31T09:46:58+08:00",
+      "observationDate": "2026-12-31"
+    }
+  ],
   "runType": "live",
   "scanAudit": {
     "scanner": "automation/backfill_monitoring.py",

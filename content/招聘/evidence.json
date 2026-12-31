@@ -1339,6 +1339,160 @@
         "application"
       ],
       "note": "馆方官方页面支持常设申请说明及联系渠道，未公布本轮截止或剩余名额；不等于当前有空缺。"
+    },
+    {
+      "jobId": "job-20696ce0f48470",
+      "signature": "b8dd71142b27f9df4eeebf6a3b2b5dbdd6b94f452300d9564b397a475fd78010",
+      "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+      "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://ucca.org.cn/job/exh/",
+      "method": "official_page_readback",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方当前目录及原始岗位详情可读，编号及投递方式明确，未列截止或实时空缺。"
+    },
+    {
+      "jobId": "job-05157d76756561",
+      "signature": "280060e8da5f9f0fb2cea1e216902501c8b17b94a1fe6618947cf2ef641e9475",
+      "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+      "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://wwj.shaanxi.gov.cn/sy/dtyw/tzgg/rszp/202612/t20261224_3742184.html",
+      "method": "official_page_readback",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "12月24日原公告写12月31日之前，无具体时刻或包含当日的确定依据；保守关闭，未核延长报名。"
+    },
+    {
+      "jobId": "job-f7cff97724bfbe",
+      "signature": "adac905a981177fad64452cccac228b41d90e3c76abe2aadb5a8c30c92a1eb11",
+      "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+      "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/27/3648/470269983222784",
+      "method": "complete_recruitment_reprint_readback",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "粉笔C级正文载计划至12月31日，额满即止及现场、邮箱报名；未核到原机构当期实时余缺。"
+    },
+    {
+      "jobId": "job-3a92dfda7b887f",
+      "signature": "4967ecae8a343b710a76e60f31b5e9b8770dd04d9bac74a5531631450c4b869e",
+      "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+      "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "official_page_readback",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。"
+    },
+    {
+      "jobId": "job-758d14fd2f8a97",
+      "signature": "a9005e1f53f13a16d0d220a5e0fc6e6d734e9e0d8b0b273b98f1a29853f0aa01",
+      "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+      "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "official_page_readback",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。"
+    },
+    {
+      "jobId": "job-63de234195a580",
+      "signature": "c11fd6dacd7dadbada9ef6215b243c37efa739fa160fbeeaadf197c9c194cc9e",
+      "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+      "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "official_page_readback",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。"
+    },
+    {
+      "jobId": "job-a2b9b20f7676a1",
+      "signature": "778489ff207c7d4a6863e0f96a36a8aab5e03d878291e698b715a7b22434af1e",
+      "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+      "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "official_page_readback",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。"
+    },
+    {
+      "jobId": "job-79c6d04f67911e",
+      "signature": "a15a9051baa3bfa23d96be5db79b811110dee0a372474c5549f6b4e89bccd57a",
+      "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+      "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+      "method": "official_page_readback",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。"
+    },
+    {
+      "jobId": "job-9230a200a9e527",
+      "signature": "5e4b2ab0c76fe8ac99b446b6882c68bd22c6bf5e2961ed586afa3ee5fdee1f25",
+      "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+      "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://ucca.org.cn/job/sh23092701/",
+      "method": "official_page_readback",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方当前目录及原始岗位详情可读，编号及投递方式明确，未列截止或实时空缺。目录/岗位字段写上海，详情页脚写北京，到岗地点须确认。"
+    },
+    {
+      "jobId": "job-b9fde52fa5ef2f",
+      "signature": "01fe9880ea6e90c83b1348fd26cafc6bbebc60663353a22391a9801b18d6469a",
+      "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+      "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://www.ncmuseum.cn/col.jsp?id=125",
+      "method": "official_page_readback",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "馆方志愿者章程明确常年接受报名、定期招募、微信服务号及咨询方式；本轮招募及表单未核实。"
+    },
+    {
+      "jobId": "job-77013f8f41c7ff",
+      "signature": "26e303f41a5a549357d4f456dcf0d987f29ed82285c9cabccda1865c51599fc9",
+      "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+      "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+      "outcome": "supported",
+      "sourceUrl": "https://zel.huaian.gov.cn/col/11780_866853/art/17934624/1793605952959Y0nyZEOd.html",
+      "method": "official_page_readback",
+      "fields": [
+        "deadline",
+        "application"
+      ],
+      "note": "原机构公告支持12月31日工作日现场报名时段、网上报名邮箱；未核实时余量。"
     }
   ]
 }

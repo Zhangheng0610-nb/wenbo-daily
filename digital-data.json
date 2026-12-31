@@ -1,50 +1,50 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "source": "国家文物局官网「文物新闻」栏目",
  "range": {
   "start": "2021-01-01",
-  "end": "2026-12-30"
+  "end": "2026-12-31"
  },
  "stats": {
-  "total": 288,
+  "total": 289,
   "title_hit": 26,
   "digest_extra": 654,
   "levels": {
    "core": 229,
    "ext": 12,
-   "tech": 47
+   "tech": 48
   },
   "digest_articles": 517,
-  "unique_source_pages": 169,
+  "unique_source_pages": 170,
   "source_article_total": 13815,
   "source_unique_pages": 4817,
-  "overall_share": 3.51,
+  "overall_share": 3.53,
   "topic_unique_counts": {
    "数字保护与数字采集": 87,
-   "AI、三维扫描与科技考古": 80,
+   "AI、三维扫描与科技考古": 81,
    "数字展览与沉浸式体验": 84,
    "数字博物馆与公共服务": 30,
    "数字档案、数据库与知识平台": 51,
    "数字传播与国际交流": 13
   },
-  "classified_article_count": 239,
+  "classified_article_count": 240,
   "unclassified_article_count": 49,
-  "matched_record_count": 288,
-  "content_item_count": 288,
+  "matched_record_count": 289,
+  "content_item_count": 289,
   "digest_content_item_count": 250,
-  "standalone_content_item_count": 38,
-  "digital_source_pages": 169,
+  "standalone_content_item_count": 39,
+  "digital_source_pages": 170,
   "digest_source_pages": 131,
-  "standalone_source_pages": 38,
+  "standalone_source_pages": 39,
   "topic_content_item_counts": {
    "数字保护与数字采集": 87,
-   "AI、三维扫描与科技考古": 80,
+   "AI、三维扫描与科技考古": 81,
    "数字展览与沉浸式体验": 84,
    "数字博物馆与公共服务": 30,
    "数字档案、数据库与知识平台": 51,
    "数字传播与国际交流": 13
   },
-  "classified_content_item_count": 239,
+  "classified_content_item_count": 240,
   "unclassified_content_item_count": 49
  },
  "quality": {
@@ -53,10 +53,10 @@
   "note": "关键词只负责纳入趋势库；页面按六类行业方向展示。主数据 articles 按原文URL聚合，保留关键词、方向与摘编命中片段；unique_count按原文URL去重，share按国家文物局全部文物新闻原文URL计算。",
   "topic_taxonomy": "六类行业方向和趋势按 content_items 统计；source_pages 仅用于来源页和 page-level 占比；同一摘编父页的不同条目不会继承彼此方向。",
   "incremental_update_mode": "recent source-page scan",
-  "last_incremental_scan_at": "2026-12-30T07:15:16+08:00",
+  "last_incremental_scan_at": "2026-12-31T09:46:58+08:00",
   "last_incremental_scan_window": {
-   "start": "2026-12-17",
-   "end": "2026-12-30"
+   "start": "2026-12-18",
+   "end": "2026-12-31"
   }
  },
  "topic_info": [
@@ -5429,6 +5429,28 @@
    "from_digest": true,
    "digest_title": "第三届费尔干纳—洛阳田野考古技术实训班举办",
    "evidence_snippet": "…训班在河南洛阳举办，来自乌兹别克斯坦费尔干纳国立大学“乌兹别克斯坦—中国”联合考古系的师生，在洛阳开展田野考古技术实训。实训班旨在依托洛阳田野考古实践资源，为乌方考古专业师生提供中国田野考古技术方法的系统训练，课程分为田野考古理论与方法、文物保护与修复、测绘与数字化记录三个模块，采取理论讲解、案例分析与实操训练相结合的方式开展教学，辅以文物活化利用成果观摩。",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/12/26/art_722_206615.html",
+   "display_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+   "source_url": "/art/2026/12/26/art_722_206615.html",
+   "source_page_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+   "is_digest_item": false,
+   "t": "八十载流失终“合璧”——子弹库战国帛书归来记",
+   "d": "2026-12-26",
+   "u": "/art/2026/12/26/art_722_206615.html",
+   "l": "tech",
+   "w": "人工智能",
+   "topics": [
+    "AI、三维扫描与科技考古"
+   ],
+   "matched_keywords": [
+    "人工智能"
+   ],
+   "from_digest": false,
+   "digest_title": "",
+   "evidence_snippet": "…质更少，制墨工艺更为精细考究；通过多模态表征系统剖析绢帛质地、颜料成分及保存状况，并推进字形整理和专用字库建设，探索借助人工智能开展视觉识别与字形匹配，辅助文字释读与残片比对。 面向三卷“合璧”的新局面，受国家文物局指定开展第一卷保护研究并负责期间临时保管的湖南省博物馆，正稳步推进各项工作，一条从“精细守护”到“纵深阐释”的路径清晰铺展。 在基础保护层面，馆…",
    "admission_reason": "strong-body"
   }
  ],
@@ -11929,13 +11951,13 @@
   },
   {
    "key": "2026-12",
-   "count": 8,
-   "content_item_count": 8,
-   "source_page_count": 7,
-   "unique_count": 7,
+   "count": 9,
+   "content_item_count": 9,
+   "source_page_count": 8,
+   "unique_count": 8,
    "source_count": 24,
    "source_unique_count": 24,
-   "share": 29.17,
+   "share": 33.33,
    "items": [
     {
      "content_item_id": "/art/2026/12/1/art_722_206209.html",
@@ -12099,6 +12121,25 @@
      "u": "/art/2026/12/27/art_722_206622.html",
      "t": "第三届费尔干纳—洛阳田野考古技术实训班举办",
      "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/26/art_722_206615.html",
+     "display_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "source_url": "/art/2026/12/26/art_722_206615.html",
+     "source_page_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…质更少，制墨工艺更为精细考究；通过多模态表征系统剖析绢帛质地、颜料成分及保存状况，并推进字形整理和专用字库建设，探索借助人工智能开展视觉识别与字形匹配，辅助文字释读与残片比对。 面向三卷“合璧”的新局面，受国家文物局指定开展第一卷保护研究并负责期间临时保管的湖南省博物馆，正稳步推进各项工作，一条从“精细守护”到“纵深阐释”的路径清晰铺展。 在基础保护层面，馆…",
+     "matched_keywords": [
+      "人工智能"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古"
+     ],
+     "d": "2026-12-26",
+     "u": "/art/2026/12/26/art_722_206615.html",
+     "t": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "l": "tech"
     }
    ]
   }
@@ -21341,13 +21382,13 @@
   },
   {
    "key": "2026-W52",
-   "count": 4,
-   "content_item_count": 4,
-   "source_page_count": 3,
-   "unique_count": 3,
+   "count": 5,
+   "content_item_count": 5,
+   "source_page_count": 4,
+   "unique_count": 4,
    "source_count": 8,
    "source_unique_count": 8,
-   "share": 37.5,
+   "share": 50.0,
    "items": [
     {
      "content_item_id": "/art/2026/12/21/art_722_206546.html",
@@ -21424,6 +21465,25 @@
      "u": "/art/2026/12/27/art_722_206622.html",
      "t": "第三届费尔干纳—洛阳田野考古技术实训班举办",
      "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/26/art_722_206615.html",
+     "display_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "source_url": "/art/2026/12/26/art_722_206615.html",
+     "source_page_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…质更少，制墨工艺更为精细考究；通过多模态表征系统剖析绢帛质地、颜料成分及保存状况，并推进字形整理和专用字库建设，探索借助人工智能开展视觉识别与字形匹配，辅助文字释读与残片比对。 面向三卷“合璧”的新局面，受国家文物局指定开展第一卷保护研究并负责期间临时保管的湖南省博物馆，正稳步推进各项工作，一条从“精细守护”到“纵深阐释”的路径清晰铺展。 在基础保护层面，馆…",
+     "matched_keywords": [
+      "人工智能"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古"
+     ],
+     "d": "2026-12-26",
+     "u": "/art/2026/12/26/art_722_206615.html",
+     "t": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "l": "tech"
     }
    ]
   },
@@ -45390,6 +45450,37 @@
    ]
   },
   {
+   "key": "2026-12-26",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 0,
+   "source_unique_count": 0,
+   "share": 0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/26/art_722_206615.html",
+     "display_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "source_url": "/art/2026/12/26/art_722_206615.html",
+     "source_page_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…质更少，制墨工艺更为精细考究；通过多模态表征系统剖析绢帛质地、颜料成分及保存状况，并推进字形整理和专用字库建设，探索借助人工智能开展视觉识别与字形匹配，辅助文字释读与残片比对。 面向三卷“合璧”的新局面，受国家文物局指定开展第一卷保护研究并负责期间临时保管的湖南省博物馆，正稳步推进各项工作，一条从“精细守护”到“纵深阐释”的路径清晰铺展。 在基础保护层面，馆…",
+     "matched_keywords": [
+      "人工智能"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古"
+     ],
+     "d": "2026-12-26",
+     "u": "/art/2026/12/26/art_722_206615.html",
+     "t": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "l": "tech"
+    }
+   ]
+  },
+  {
    "key": "2026-12-27",
    "count": 2,
    "content_item_count": 2,
@@ -45504,13 +45595,13 @@
   },
   {
    "key": "2026",
-   "count": 73,
-   "content_item_count": 73,
-   "source_page_count": 41,
-   "unique_count": 41,
+   "count": 74,
+   "content_item_count": 74,
+   "source_page_count": 42,
+   "unique_count": 42,
    "source_count": 590,
    "source_unique_count": 330,
-   "share": 12.42
+   "share": 12.73
   }
  ],
  "content_items": [
@@ -50773,6 +50864,23 @@
     "数字保护与数字采集"
    ],
    "is_digest_item": true
+  },
+  {
+   "content_item_id": "/art/2026/12/26/art_722_206615.html",
+   "display_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+   "source_url": "/art/2026/12/26/art_722_206615.html",
+   "source_page_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+   "digest_title": "",
+   "date": "2026-12-26",
+   "level": "tech",
+   "matched_keywords": [
+    "人工智能"
+   ],
+   "evidence_snippet": "…质更少，制墨工艺更为精细考究；通过多模态表征系统剖析绢帛质地、颜料成分及保存状况，并推进字形整理和专用字库建设，探索借助人工智能开展视觉识别与字形匹配，辅助文字释读与残片比对。 面向三卷“合璧”的新局面，受国家文物局指定开展第一卷保护研究并负责期间临时保管的湖南省博物馆，正稳步推进各项工作，一条从“精细守护”到“纵深阐释”的路径清晰铺展。 在基础保护层面，馆…",
+   "topics": [
+    "AI、三维扫描与科技考古"
+   ],
+   "is_digest_item": false
   }
  ],
  "source_pages": [
@@ -50789,6 +50897,19 @@
    "content_item_count": 2,
    "digest_content_item_count": 2,
    "standalone_content_item_count": 0
+  },
+  {
+   "source_page_id": "/art/2026/12/26/art_722_206615.html",
+   "source_url": "/art/2026/12/26/art_722_206615.html",
+   "source_page_title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+   "date": "2026-12-26",
+   "is_digest_page": false,
+   "content_item_ids": [
+    "/art/2026/12/26/art_722_206615.html"
+   ],
+   "content_item_count": 1,
+   "digest_content_item_count": 0,
+   "standalone_content_item_count": 1
   },
   {
    "source_page_id": "/art/2026/12/25/art_722_206615.html",

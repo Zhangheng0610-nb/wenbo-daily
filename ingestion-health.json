@@ -1,11 +1,30 @@
 {
   "schemaVersion": 2,
-  "latestReport": "2026-12-30",
+  "latestReport": "2026-12-31",
   "days": [
+    {
+      "date": "2026-12-31",
+      "checkedAt": "2026-12-31T09:47:35+08:00",
+      "panelItems": 5,
+      "panelChecks": 6,
+      "usableDiscoverySources": 9,
+      "discoverySources": 11,
+      "queriesAttempted": 142,
+      "queriesSucceeded": 141,
+      "selected": 10,
+      "digitalCheckedAt": "2026-12-31T09:46:58+08:00",
+      "digitalStatus": "scan_success_with_update",
+      "digitalNewItems": 1,
+      "publicationWindow": {
+        "start": "2026-12-25",
+        "end": "2026-12-31"
+      },
+      "lateArrivalCount": 32
+    },
     {
       "date": "2026-12-30",
       "checkedAt": "2026-12-30T07:15:39+08:00",
-      "panelItems": 0,
+      "panelItems": 7,
       "panelChecks": 6,
       "usableDiscoverySources": 9,
       "discoverySources": 10,
@@ -81,7 +100,7 @@
     {
       "date": "2026-12-26",
       "checkedAt": null,
-      "panelItems": 3,
+      "panelItems": 5,
       "panelChecks": 0,
       "usableDiscoverySources": 0,
       "discoverySources": 0,
@@ -109,37 +128,21 @@
       "digitalNewItems": null,
       "publicationWindow": null,
       "lateArrivalCount": null
-    },
-    {
-      "date": "2026-12-24",
-      "checkedAt": null,
-      "panelItems": 9,
-      "panelChecks": 0,
-      "usableDiscoverySources": 0,
-      "discoverySources": 0,
-      "queriesAttempted": null,
-      "queriesSucceeded": null,
-      "selected": null,
-      "digitalCheckedAt": null,
-      "digitalStatus": null,
-      "digitalNewItems": null,
-      "publicationWindow": null,
-      "lateArrivalCount": null
     }
   ],
   "observations": {
     "panel": [
       {
         "sourceId": "ncha",
-        "checkedAt": "2026-12-30T07:15:16+08:00",
+        "checkedAt": "2026-12-31T09:46:58+08:00",
         "status": "no_update",
         "scanStatus": "checked",
-        "rawCount": 7,
+        "rawCount": 6,
         "note": ""
       },
       {
         "sourceId": "cultural-relics-news",
-        "checkedAt": "2026-12-30T07:15:18+08:00",
+        "checkedAt": "2026-12-31T09:47:12+08:00",
         "status": "no_update",
         "scanStatus": "checked",
         "rawCount": 0,
@@ -147,31 +150,31 @@
       },
       {
         "sourceId": "archaeology",
-        "checkedAt": "2026-12-30T07:15:18+08:00",
+        "checkedAt": "2026-12-31T09:47:12+08:00",
         "status": "no_update",
         "scanStatus": "checked",
-        "rawCount": 12,
+        "rawCount": 13,
         "note": ""
       },
       {
         "sourceId": "museum-association",
-        "checkedAt": "2026-12-30T07:15:19+08:00",
+        "checkedAt": "2026-12-31T09:47:13+08:00",
         "status": "partial",
         "scanStatus": "partial",
-        "rawCount": 1,
+        "rawCount": 2,
         "note": "中国博物馆协会公开资讯、行业资讯、公告和展览档案已回溯。"
       },
       {
         "sourceId": "xinhua-wenbo",
-        "checkedAt": "2026-12-30T07:15:20+08:00",
+        "checkedAt": "2026-12-31T09:47:14+08:00",
         "status": "partial",
         "scanStatus": "partial",
-        "rawCount": 232,
+        "rawCount": 243,
         "note": "新华网文博与文化频道公开页可回溯部分栏目，完整历史索引仍待补齐。"
       },
       {
         "sourceId": "cctv-wenbo",
-        "checkedAt": "2026-12-30T07:15:39+08:00",
+        "checkedAt": "2026-12-31T09:47:35+08:00",
         "status": "partial",
         "scanStatus": "partial",
         "rawCount": 0,
@@ -179,12 +182,12 @@
       }
     ],
     "digital": {
-      "checkedAt": "2026-12-30T07:15:16+08:00",
-      "status": "scan_success_no_update",
-      "contentItemsNew": 0,
+      "checkedAt": "2026-12-31T09:46:58+08:00",
+      "status": "scan_success_with_update",
+      "contentItemsNew": 1,
       "fetchFailed": 0,
       "parseFailed": 0,
-      "note": "近期分页扫描完成；未发现新的数字化来源页或内容条目。"
+      "note": "首次分页覆盖12个来源页，2个旧页跳过，8篇正文成功、2篇正文TLS超时；定向重试两篇官方原文并用原准入规则验证，均无数字化信号。本期1条已经实际入库；首次失败记录及重试凭证保留。"
     }
   },
   "meaning": "Fixed-panel counts are source articles by publication date; they are not unique events or proof of full coverage. Build time is not collection time."

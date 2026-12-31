@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "date": "2026-12-31",
+ "checkedAt": "2026-12-31T09:46:58+08:00",
+ "scanMode": "incremental",
+ "scanWindow": {
+  "start": "2026-12-18",
+  "end": "2026-12-31"
+ },
+ "sourceColumn": 722,
+ "paginationPagesChecked": 1,
+ "sourcePagesChecked": 12,
+ "sourcePagesNew": 1,
+ "contentItemsNew": 1,
+ "duplicatesSkipped": 2,
+ "fetchFailed": 0,
+ "parseFailed": 0,
+ "status": "scan_success_with_update",
+ "note": "首次分页覆盖12个来源页，2个旧页跳过，8篇正文成功、2篇正文TLS超时；定向重试两篇官方原文并用原准入规则验证，均无数字化信号。本期1条已经实际入库；首次失败记录及重试凭证保留。",
+ "ordinaryBodyChecks": [
+  {
+   "url": "/art/2026/12/29/art_722_206653.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 3295,
+   "titleMatched": false,
+   "bodySha256": "ae6ea1a6b6d14e16e72f06d139ce2499d8953619fc4b6fc362b5c597780ba1c3"
+  },
+  {
+   "url": "/art/2026/12/26/art_722_206617.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 712,
+   "titleMatched": false,
+   "bodySha256": "f24e2ddca491a41ce2a9582adcddca00813c1d0e757c117e62fcf2e9836c693d",
+   "retriedAt": "2026-12-31T09:53:54+08:00"
+  },
+  {
+   "url": "/art/2026/12/26/art_722_206615.html",
+   "status": "matched",
+   "bodyCharacters": 3302,
+   "titleMatched": false,
+   "bodySha256": "537a59c2b7eae075c25147c78aeef40068fe026b617925543349729a8bfbbb45"
+  },
+  {
+   "url": "/art/2026/12/25/art_722_206594.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 543,
+   "titleMatched": false,
+   "bodySha256": "35367782d106e285a80835f76f74704d6e15b11e2603e97abd17585f849328d0"
+  },
+  {
+   "url": "/art/2026/12/25/art_722_206592.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 70,
+   "titleMatched": false,
+   "bodySha256": "132bb399379c41e65bd1a3e6321dd758b4aabb77ade97f61c151ac5bf073ca15",
+   "retriedAt": "2026-12-31T09:53:54+08:00"
+  },
+  {
+   "url": "/art/2026/12/24/art_722_206584.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 389,
+   "titleMatched": false,
+   "bodySha256": "3a29cd3656e213bf5f3317c4bb4dede188a2009726d071ba23417f91ae56cac4"
+  },
+  {
+   "url": "/art/2026/12/21/art_722_206548.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 4646,
+   "titleMatched": false,
+   "bodySha256": "b4eb604a822f24bb1d24d4f05f368e5301ffda0384fa5faafc4a2a4d0f5aeb3f"
+  },
+  {
+   "url": "/art/2026/12/20/art_722_206512.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 995,
+   "titleMatched": false,
+   "bodySha256": "6f69718b2e16708b29b7b62636f915d8e536fab6deb279a64deccc959b192be1"
+  },
+  {
+   "url": "/art/2026/12/19/art_722_206489.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 2739,
+   "titleMatched": false,
+   "bodySha256": "6b013a708d3877d775c093d8104fcc0d3aaea3eb6fa620140380b8af0bc03dde"
+  },
+  {
+   "url": "/art/2026/12/18/art_722_206476.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 434,
+   "titleMatched": false,
+   "bodySha256": "de2a266d4afeaea63e39ab2af23bec9507e52920562edf9e2c2597d19b89b075"
+  }
+ ],
+ "completedAt": "2026-12-31T09:54:17+08:00",
+ "retryAuditPath": "audit/digital-monitor-retry-2026-12-31.json"
+}

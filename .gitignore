@@ -14,3 +14,6 @@ __pycache__/
 dedup-index.json
 
 node_modules/
+
+# macOS Finder metadata is not publication input.
+/.DS_Store

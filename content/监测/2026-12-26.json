@@ -8,7 +8,7 @@
       "mode": "archive-backfill",
       "status": "partial",
       "checkedAt": null,
-      "candidateCount": 0,
+      "candidateCount": 2,
       "note": "本次重叠窗口补收；没有该日实际巡检记录。",
       "checkedAtStatus": "unknown",
       "checkedAtNote": "仅有后续补收，没有原日检查时间。"
@@ -65,6 +65,64 @@
     }
   ],
   "items": [
+    {
+      "recordId": "operational-20261226-ncha-0007-22206615html",
+      "date": "2026-12-26",
+      "title": "八十载流失终“合璧”——子弹库战国帛书归来记",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/26/art_722_206615.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-31T09:46:58+08:00",
+      "observationDate": "2026-12-31"
+    },
+    {
+      "recordId": "operational-20261226-ncha-0008-22206617html",
+      "date": "2026-12-26",
+      "title": "子弹库战国帛书（第一卷）回归祖国新闻发布会在京召开",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/26/art_722_206617.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2026-12-31T09:46:58+08:00",
+      "observationDate": "2026-12-31"
+    },
     {
       "recordId": "operational-20261226-xinhua-wenbo-0037-a442a73chtml",
       "date": "2026-12-26",

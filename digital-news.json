@@ -1,9 +1,56 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "scope": "published_reporting_latest_issue_minus_13_days",
   "countUnit": "editorial_event",
   "items": [
+    {
+      "eventId": "event-99585abef81f",
+      "title": "首届天府非遗双年展在成都博物馆开展",
+      "summary": "12月29日，首届天府非遗双年展在成都博物馆开展，以四川织绣为主题，汇集45个非遗项目和8所高校共创成果，展至2027年2月21日。数字化装置包括声音驱动纹样变化及以人工智能算法、动态光影呈现织造秩序。",
+      "reportDate": "2026-12-31",
+      "publishedDate": "2026-12-31",
+      "reportUrl": "reports/2026-12-31.html#item8",
+      "sources": [
+        {
+          "title": "新华网",
+          "url": "https://www.news.cn/culture/20261231/0fdf0f0ec4254d80851de4801c240a7c/c.html"
+        },
+        {
+          "title": "四川在线",
+          "url": "https://sichuan.scol.com.cn/ggxw/202612/83383466.html"
+        }
+      ],
+      "topics": [
+        "AI、三维扫描与科技考古"
+      ],
+      "matchedKeywords": [
+        "数字化",
+        "人工智能"
+      ]
+    },
+    {
+      "eventId": "event-80e3c5e013db",
+      "title": "首尔历史博物馆上线按主题组织的历史藏品数字资源",
+      "summary": "12月30日，韩联社报道首尔历史博物馆公布“首尔历史收藏”线上服务，将811件馆藏资料按地图、绘画和汉城府户籍文书三个主题组织，同时更新数字档案的首页及界面。馆方主题入口已可查询。",
+      "reportDate": "2026-12-31",
+      "publishedDate": "2026-12-30",
+      "reportUrl": "reports/2026-12-31.html#item10",
+      "sources": [
+        {
+          "title": "韩联社",
+          "url": "https://www.yna.co.kr/view/AKR20261229149200004"
+        }
+      ],
+      "topics": [
+        "数字博物馆与公共服务",
+        "数字档案、数据库与知识平台"
+      ],
+      "matchedKeywords": [
+        "数字资源",
+        "数字档案"
+      ]
+    },
     {
       "eventId": "event-7ba7121b3947",
       "title": "甘肃省博物馆新馆引入首个专题展，展出故宫明代御窑瓷器",
