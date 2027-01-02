@@ -1,0 +1,3274 @@
+{
+  "layout": "periodic-v2",
+  "type": "monthly",
+  "title": "文博行业月报 · 2026年12月",
+  "label": "月报",
+  "periodKey": "2026-12",
+  "periodStart": "2026-12-01",
+  "periodEnd": "2026-12-31",
+  "date_range": "2026-12-01 — 2026-12-31",
+  "ref_date": "2026-12-28",
+  "preview": false,
+  "coverageMode": "partial",
+  "overview": "12月，本站仅有10天发刊、93条刊载资讯。子弹库帛书三卷全部归国与曾侯乙建鼓座无损CT研究成果公开，分别为流散文物集中保护研究和馆藏技术研究提供了新的基础；其余21天缺刊，本期为部分覆盖回顾，不代表全行业月度变化。",
+  "oneLiner": "12月，本站仅有10天发刊、93条刊载资讯。子弹库帛书三卷全部归国与曾侯乙建鼓座无损CT研究成果公开，分别为流散文物集中保护研究和馆藏技术研究提供了新的基础；其余21天缺刊，本期为部分覆盖回顾，不代表全行业月度变化。",
+  "metrics": {
+    "publishedEvents": 93,
+    "coveredDays": 10,
+    "expectedDays": 31,
+    "coverageComplete": false,
+    "domestic": 52,
+    "regional": 0,
+    "international": 41,
+    "digital": 6
+  },
+  "topicDistribution": [
+    {
+      "topic": "政策与治理",
+      "label": "政策、制度与行业治理",
+      "count": 4
+    },
+    {
+      "topic": "考古与文物保护",
+      "label": "考古、保护与研究",
+      "count": 26
+    },
+    {
+      "topic": "博物馆与公共文化",
+      "label": "博物馆、展览与公共文化",
+      "count": 25
+    },
+    {
+      "topic": "数字化与创新",
+      "label": "数字化与创新",
+      "count": 6
+    },
+    {
+      "topic": "国际与区域",
+      "label": "国际合作与区域交流",
+      "count": 21
+    },
+    {
+      "topic": "其他行业动态",
+      "label": "其他行业动态",
+      "count": 11
+    }
+  ],
+  "dailyCounts": [
+    {
+      "date": "2026-12-01",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-03",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-04",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-05",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-07",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-09",
+      "count": 6,
+      "report": "reports/2026-12-09.html"
+    },
+    {
+      "date": "2026-12-10",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-11",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-12",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-15",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-16",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-17",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-19",
+      "count": 6,
+      "report": "reports/2026-12-19.html"
+    },
+    {
+      "date": "2026-12-20",
+      "count": 7,
+      "report": "reports/2026-12-20.html"
+    },
+    {
+      "date": "2026-12-21",
+      "count": 8,
+      "report": "reports/2026-12-21.html"
+    },
+    {
+      "date": "2026-12-22",
+      "count": 8,
+      "report": "reports/2026-12-22.html"
+    },
+    {
+      "date": "2026-12-23",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-24",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-25",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0,
+      "report": ""
+    },
+    {
+      "date": "2026-12-27",
+      "count": 12,
+      "report": "reports/2026-12-27.html"
+    },
+    {
+      "date": "2026-12-28",
+      "count": 20,
+      "report": "reports/2026-12-28.html"
+    },
+    {
+      "date": "2026-12-29",
+      "count": 7,
+      "report": "reports/2026-12-29.html"
+    },
+    {
+      "date": "2026-12-30",
+      "count": 9,
+      "report": "reports/2026-12-30.html"
+    },
+    {
+      "date": "2026-12-31",
+      "count": 10,
+      "report": "reports/2026-12-31.html"
+    }
+  ],
+  "highlights": [
+    {
+      "key": "2026-12-27#item1",
+      "title": "子弹库战国帛书第一卷回归，三卷全部归国",
+      "summary": "12月26日，国家文物局宣布子弹库战国帛书第一卷回归祖国，至此三卷全部归国。",
+      "topic": "考古与文物保护",
+      "scope": "domestic",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item1",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "文物追索",
+        "湖南"
+      ],
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/20261226/f78d59416f8b4269b10a73ee912641bc/c.html"
+        }
+      ],
+      "whyImportant": "三卷帛书集中于国内保护研究体系，为残片记录、图文对读及先秦文献研究提供新的材料条件；归国是后续研究的起点。",
+      "periodRelevance": "12月26日，国家文物局宣布第一卷归国；实际运抵时间为11月11日。",
+      "impactLevel": "high",
+      "supportItemKeys": [
+        "2026-12-27#item1"
+      ]
+    },
+    {
+      "key": "2026-12-27#item3",
+      "title": "湖北省博物馆发布曾侯乙建鼓座数字复原成果，厘清42条龙",
+      "summary": "12月25日，湖北省博物馆发布曾侯乙建鼓座数字化复原成果。",
+      "topic": "数字化与创新",
+      "scope": "domestic",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item3",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "数字化",
+        "湖北"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/politics/20261226/b4b35e820572458ba694630c19e4fce4/c.html"
+        }
+      ],
+      "whyImportant": "加速器CT厘清42条龙和34个独立构件，使制作工艺的推断有可检视的结构依据；展厅呈现切片和模型，连接研究与解释。",
+      "periodRelevance": "12月25日湖北省博物馆公开建鼓座三维数字化复原研究。",
+      "impactLevel": "high",
+      "supportItemKeys": [
+        "2026-12-27#item3"
+      ]
+    },
+    {
+      "key": "2026-12-20#item3",
+      "title": "国家文物局部署长城保护管理专项督察",
+      "summary": "12月15日，全国文物执法督察和安全监管工作会议暨长城保护管理专项督察部署会在陕西榆林召开。",
+      "topic": "政策与治理",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item3",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "政策行业"
+      ],
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/17/art_722_206454.html"
+        }
+      ],
+      "whyImportant": "督察把长城本体、历史风貌及地方责任纳入同一治理范围，为跨行政区域线性遗产的安全监管提出具体工作要求；落实情况需后续核实。",
+      "periodRelevance": "12月15日，全国文物执法督察和安全监管工作会议部署长城专项督察。",
+      "impactLevel": "high",
+      "supportItemKeys": [
+        "2026-12-20#item3"
+      ]
+    },
+    {
+      "key": "2026-12-27#item11",
+      "title": "UNESCO公布2026年亚太文化遗产保护奖，四个中国项目获奖",
+      "summary": "12月22日，联合国教科文组织公布2026年度亚太文化遗产保护奖，10个项目从13国89份申报中获选。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item11",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "文物保护",
+        "亚太"
+      ],
+      "sources": [
+        {
+          "name": "UNESCO",
+          "url": "https://www.unesco.org/en/articles/australian-project-takes-top-honours-2026-unesco-asia-pacific-awards-cultural-heritage-conservation"
+        }
+      ],
+      "whyImportant": "评审同时考察场所理解、技术成就和可持续影响。获奖案例含历史城市小尺度修缮、古桥数字监测、工业滨水公共空间再利用，为不同遗产类型提供可比较的实践。",
+      "periodRelevance": "12月22日，联合国教科文组织公布亚太文化遗产保护奖结果。",
+      "impactLevel": "high",
+      "supportItemKeys": [
+        "2026-12-27#item11"
+      ]
+    },
+    {
+      "key": "2026-12-31#item9",
+      "title": "陕西200余件秦汉文物赴俄罗斯国家历史博物馆展出",
+      "summary": "12月29日，“兵马俑——中国秦汉时期的文化遗产”展在莫斯科俄罗斯国家历史博物馆开幕，汇集陕西省十余家博物馆馆藏200余件展品，大部分首次在俄罗斯展出，展至2027年6月29日。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-31",
+      "report": "reports/2026-12-31.html#item9",
+      "reportLabel": "2026-12-31 日报",
+      "tags": [
+        "国际合作",
+        "俄罗斯"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/20261230/2871b244e5b84f52836bcf220be5ab8c/c.html"
+        }
+      ],
+      "whyImportant": "陕西十余家博物馆共同提供200余件展品，多数首次赴俄；跨馆组织使秦汉宗教、生活及历史得以组合阐释，而不局限于兵马俑单件展示。",
+      "periodRelevance": "12月29日俄罗斯国家历史博物馆开幕秦汉文物展。",
+      "impactLevel": "high",
+      "supportItemKeys": [
+        "2026-12-31#item9"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "key": "2026-12-09#item1",
+      "title": "宁波公布云湖、嘉溪两处史前海岸贝丘遗址",
+      "summary": "12月4日，宁波在新闻发布会上公布云湖、嘉溪两处史前海岸贝丘遗址。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-09",
+      "report": "reports/2026-12-09.html#item1",
+      "reportLabel": "2026-12-09 日报",
+      "tags": [
+        "考古发现"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-09#item2",
+      "title": "秦始皇帝陵博物院开展铜鼓专题展",
+      "summary": "12月8日，“鼓韵华章 山海和鸣”在秦始皇帝陵博物院开展，展期三个月。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-09",
+      "report": "reports/2026-12-09.html#item2",
+      "reportLabel": "2026-12-09 日报",
+      "tags": [
+        "博物馆展览"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.xinhuanet.com/photo/20261208/67dafbdee85946fdbbd965c302ce6082/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-09#item3",
+      "title": "峨眉山和乐山大佛发布三十年双遗产保护报告",
+      "summary": "12月6日，峨眉山—乐山大佛世界遗产保护与可持续发展国际研讨会开幕。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-09",
+      "report": "reports/2026-12-09.html#item3",
+      "reportLabel": "2026-12-09 日报",
+      "tags": [
+        "文化遗产保护"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com/cul/2026/12-06/10743813.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-09#item4",
+      "title": "四川博物院推出中小博物馆馆藏联展",
+      "summary": "12月8日，“巴蜀瑰宝”四川中小博物馆文物精品联展在四川博物院面向公众展出。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-09",
+      "report": "reports/2026-12-09.html#item4",
+      "reportLabel": "2026-12-09 日报",
+      "tags": [
+        "博物馆展览"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744983.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-09#item5",
+      "title": "史密森学会任命非裔美国人历史与文化国家博物馆馆长",
+      "summary": "12月3日，史密森学会公布 Shanita Brackett 出任非裔美国人历史与文化国家博物馆馆长，任命自12月14日起生效。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-09",
+      "report": "reports/2026-12-09.html#item5",
+      "reportLabel": "2026-12-09 日报",
+      "tags": [
+        "博物馆治理"
+      ],
+      "sources": [
+        {
+          "name": "史密森学会馆方公告",
+          "url": "https://nmaahc.si.edu/about/news/shanita-brackett-named-director-smithsonians-national-museum-african-american-history?form=FUNKKCZRWSJ&s_src=H0000PWBUTTON"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-09#item6",
+      "title": "加拿大人权博物馆公布首席执行官交接安排",
+      "summary": "12月3日，加拿大人权博物馆声明，首席执行官 Isha Khan 将于2026年底离任，馆方将在随后数周至数月内寻找继任者。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-09",
+      "report": "reports/2026-12-09.html#item6",
+      "reportLabel": "2026-12-09 日报",
+      "tags": [
+        "博物馆治理"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-19#item1",
+      "title": "山西公布汾阳西门外遗址发掘资料",
+      "summary": "山西省考古研究院12月18日公布汾阳西门外遗址发掘资料。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item1",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "考古发现"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751207.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-19#item2",
+      "title": "湖北两馆公布元青花四爱图梅瓶联合检测结果",
+      "summary": "12月18日，湖北省博物馆公布与武汉博物馆合作的无损比对结果。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item2",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "文物研究"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751218.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-19#item3",
+      "title": "国图启动新一轮古籍抢救性修复",
+      "summary": "12月17日，中国文物保护基金会、国家图书馆等启动新一轮科技助力古籍修复项目。",
+      "topic": "考古与文物保护",
+      "scope": "domestic",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item3",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "文物保护"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751105.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-19#item4",
+      "title": "内蒙古公布20处新登记长城遗迹",
+      "summary": "新华社12月15日从内蒙古自治区文物考古研究院获悉，鄂尔多斯市、呼和浩特市南部片区本年度新登记20处长城遗迹，包括7段墙体或壕堑和13座烽火台。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item4",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "考古发现"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www1.xinhuanet.com/politics/20261215/8be7e2736a2344ee8fab96fcb73ad2bc/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-19#item5",
+      "title": "沙法联合考古公布法拉桑群岛最新发掘成果",
+      "summary": "沙特遗产委员会12月14日公布，沙法考古队结束法拉桑群岛两处遗址的第七季发掘，发现石灰岩铺地、内外有灰浆的石砌水渠，以及阿克苏姆时期的宗教建筑基础。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item5",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "考古发现"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-19#item6",
+      "title": "史密森学会公布代理秘书长人选",
+      "summary": "史密森学会12月17日公告，国家航空航天博物馆馆长克里斯托弗·布朗将于2027年1月14日出任代理秘书长，接续即将退休的隆尼·邦奇三世。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-19",
+      "report": "reports/2026-12-19.html#item6",
+      "reportLabel": "2026-12-19 日报",
+      "tags": [
+        "博物馆治理"
+      ],
+      "sources": [
+        {
+          "name": "史密森学会",
+          "url": "https://www.si.edu/newsdesk/releases/smithsonian-chancellor-names-christopher-u-browne-acting-secretary"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20#item1",
+      "title": "上海博物馆开放八大山人书画艺术大展",
+      "summary": "12月19日，上海博物馆八大山人诞辰四百周年书画艺术大展向公众开放。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item1",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "展览"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/20261219/33bcb0c33149444f8a4c09e00376fee6/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20#item2",
+      "title": "深圳设计博物馆挂牌并集中开放五展",
+      "summary": "深圳设计博物馆12月18日在深圳湾文化广场挂牌，南馆五个展览于19日起开放。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item2",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "博物馆"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751602.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20#item3",
+      "title": "国家文物局部署长城保护管理专项督察",
+      "summary": "12月15日，全国文物执法督察和安全监管工作会议暨长城保护管理专项督察部署会在陕西榆林召开。",
+      "topic": "政策与治理",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item3",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "政策行业"
+      ],
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/17/art_722_206454.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20#item4",
+      "title": "山东揭晓年度五大考古新发现",
+      "summary": "12月14日，山东公布年度五大考古新发现，郯城黑龙潭、泰安大汶口、滕州岗上、长岛东村和济南裴家营西北五处遗址入选。",
+      "topic": "考古与文物保护",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item4",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "考古"
+      ],
+      "sources": [
+        {
+          "name": "烟台市人民政府网",
+          "url": "https://www.yantai.gov.cn/col/col11748/art/2026/art_18f64bccabed40e4836fb4e7bb67136d.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20#item5",
+      "title": "香港故宫文化博物馆任命李仲谋为馆长",
+      "summary": "西九文化区管理局12月15日宣布任命李仲谋为香港故宫文化博物馆馆长，2027年1月5日生效。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item5",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "博物馆"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-20#item6",
+      "title": "河北佛教造像展在墨西哥国家人类学博物馆开放",
+      "summary": "12月17日，墨西哥国家人类学博物馆开放河北佛教造像展。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item6",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "国际交流"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-20#item7",
+      "title": "英国巴罗码头博物馆重开仍待资金落实",
+      "summary": "英国巴罗码头博物馆11月因供暖维护闭馆。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-20",
+      "report": "reports/2026-12-20.html#item7",
+      "reportLabel": "2026-12-20 日报",
+      "tags": [
+        "博物馆治理"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-21#item1",
+      "title": "北京东城区就文物建筑开放利用导则征求意见",
+      "summary": "12月18日，北京市东城区文化和旅游局公开征求文物建筑开放利用导则草案意见，至12月24日截止。",
+      "topic": "政策与治理",
+      "scope": "domestic",
+      "date": "2026-12-21",
+      "report": "reports/2026-12-21.html#item1",
+      "reportLabel": "2026-12-21 日报",
+      "tags": [
+        "政策行业"
+      ],
+      "sources": [
+        {
+          "name": "东城区文化和旅游局",
+          "url": "https://www.beijing.gov.cn/hudong/gfxwjzj/qjzjxx/202612/t20261218_5001084.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-21#item2",
+      "title": "西安碑林博物馆增补北朝至隋文物，推出李静训展",
+      "summary": "12月20日，“李静训和她的时代”西安站在西安碑林博物馆开展。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-21",
+      "report": "reports/2026-12-21.html#item2",
+      "reportLabel": "2026-12-21 日报",
+      "tags": [
+        "博物馆展览"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/local/20261220/cb765c5882144c62bbec52cda56547b7/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-21#item3",
+      "title": "日照两城镇遗址博物馆向公众开放",
+      "summary": "12月20日，山东日照两城镇遗址博物馆向公众开放。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-21",
+      "report": "reports/2026-12-21.html#item3",
+      "reportLabel": "2026-12-21 日报",
+      "tags": [
+        "博物馆治理"
+      ],
+      "sources": [
+        {
+          "name": "山东宣传网（大众日报）",
+          "url": "https://www.sdxc.gov.cn/sy/tp/202612/t20261219_18402207.htm"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-21#item4",
+      "title": "广东省博物馆接续希腊黄金艺术展在华巡展",
+      "summary": "12月18日，“黄金浪潮：希腊化时期的黄金艺术”在广东省博物馆开展，接续此前在陕西历史博物馆的巡展。",
+      "topic": "国际与区域",
+      "scope": "domestic",
+      "date": "2026-12-21",
+      "report": "reports/2026-12-21.html#item4",
+      "reportLabel": "2026-12-21 日报",
+      "tags": [
+        "国际交流"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751947.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-21#item5",
+      "title": "河内博物馆揭幕线上展览平台",
+      "summary": "12月18日，河内博物馆揭幕线上展览平台。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-21",
+      "report": "reports/2026-12-21.html#item5",
+      "reportLabel": "2026-12-21 日报",
+      "tags": [
+        "数字文博"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-21#item6",
+      "title": "大埃及博物馆完成保护处理，首次展出图坦卡蒙鸵鸟羽扇",
+      "summary": "埃及国家信息服务局12月17日公布，大埃及博物馆首次向公众展出图坦卡蒙的一把鸵鸟羽扇。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-21",
+      "report": "reports/2026-12-21.html#item6",
+      "reportLabel": "2026-12-21 日报",
+      "tags": [
+        "文物保护"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-21#item7",
+      "title": "纽约大都会艺术博物馆开展古希腊跨文化展",
+      "summary": "12月20日，纽约大都会艺术博物馆开放古希腊跨文化展，展览以地中海及周边区域组织展线。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-21",
+      "report": "reports/2026-12-21.html#item7",
+      "reportLabel": "2026-12-21 日报",
+      "tags": [
+        "国际交流"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-21#item8",
+      "title": "意大利雷焦卡拉布里亚公开展示修复后的波利斯特纳陶瓮",
+      "summary": "12月18日，意大利雷焦卡拉布里亚国家考古博物馆开放波利斯特纳陶瓮专题展。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-21",
+      "report": "reports/2026-12-21.html#item8",
+      "reportLabel": "2026-12-21 日报",
+      "tags": [
+        "文物保护"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-22#item1",
+      "title": "国家博物馆凤冠专题展将启用入馆后分时预约",
+      "summary": "12月21日，中国国家博物馆发布公告，九龙九凤冠专题展从12月29日起实行入馆后免费分时预约。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-22",
+      "report": "reports/2026-12-22.html#item1",
+      "reportLabel": "2026-12-22 日报",
+      "tags": [
+        "博物馆",
+        "北京"
+      ],
+      "sources": [
+        {
+          "name": "中国国家博物馆",
+          "url": "https://www.chnmuseum.cn/zx/gbxw/202612/t20261221_283892.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-22#item2",
+      "title": "沈阳博物馆联合辽宁多地文博机构展出辽海三城文物",
+      "summary": "12月21日，沈阳博物馆“三阳开泰——从襄平到盛京”展开展。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-22",
+      "report": "reports/2026-12-22.html#item2",
+      "reportLabel": "2026-12-22 日报",
+      "tags": [
+        "展览",
+        "辽宁"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752333.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-22#item3",
+      "title": "湖北省博物馆联合多馆展出元青花与同时代瓷器",
+      "summary": "“蓝白之韵——中国元青花瓷特展”12月18日在湖北省博物馆开幕，展至2027年4月5日。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-22",
+      "report": "reports/2026-12-22.html#item3",
+      "reportLabel": "2026-12-22 日报",
+      "tags": [
+        "展览",
+        "湖北"
+      ],
+      "sources": [
+        {
+          "name": "湖北省博物馆",
+          "url": "https://hbww.org.cn/xwdt/p/13258.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-22#item4",
+      "title": "山东博物馆开展山东华侨下南洋历史陈列展",
+      "summary": "12月17日，山东华侨会馆（山东华侨博物馆）与山东博物馆等机构合作的“丝路南下 侨心北归”展在山东博物馆开幕。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-22",
+      "report": "reports/2026-12-22.html#item4",
+      "reportLabel": "2026-12-22 日报",
+      "tags": [
+        "展览",
+        "山东"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网（国务院侨办转载）",
+          "url": "https://www.gqb.gov.cn/news/2026/1218/63673.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-22#item5",
+      "title": "埃及公布南萨卡拉与拉美西斯二世王子相关的墓葬发现",
+      "summary": "12月21日，埃及公布南萨卡拉新发现的竖井墓及墓室。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-22",
+      "report": "reports/2026-12-22.html#item5",
+      "reportLabel": "2026-12-22 日报",
+      "tags": [
+        "考古",
+        "埃及"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-22#item6",
+      "title": "曼哈顿检方公布向六国返还24件文物",
+      "summary": "12月21日，美国曼哈顿地区检察官办公室公布向埃及、希腊、危地马拉、印度、意大利和土耳其返还24件文物。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-22",
+      "report": "reports/2026-12-22.html#item6",
+      "reportLabel": "2026-12-22 日报",
+      "tags": [
+        "文物追索",
+        "美国"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-22#item7",
+      "title": "巴杰罗公布切利尼雕塑底座修复展，呈现残存镀金",
+      "summary": "佛罗伦萨巴杰罗国家博物馆12月21日公布，自12月22日起展出切利尼《珀尔修斯》底座上的四件小铜像和一把铁剑，展至2027年3月21日。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-22",
+      "report": "reports/2026-12-22.html#item7",
+      "reportLabel": "2026-12-22 日报",
+      "tags": [
+        "文物保护",
+        "意大利"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-22#item8",
+      "title": "ICCROM四国青年工匠结束罗马驻训，将回国开展技艺培训",
+      "summary": "12月18日，来自科特迪瓦、埃及、肯尼亚和突尼斯的青年工匠结束ICCROM在意大利组织的八个月培训与驻地实践。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-22",
+      "report": "reports/2026-12-22.html#item8",
+      "reportLabel": "2026-12-22 日报",
+      "tags": [
+        "国际交流",
+        "意大利"
+      ],
+      "sources": [
+        {
+          "name": "ICCROM",
+          "url": "https://www.iccrom.org/news/african-heritage-artisans-mark-milestone-iccrom%E2%80%99s-transformative-capacity-building-programme"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-27#item1",
+      "title": "子弹库战国帛书第一卷回归，三卷全部归国",
+      "summary": "12月26日，国家文物局宣布子弹库战国帛书第一卷回归祖国，至此三卷全部归国。",
+      "topic": "考古与文物保护",
+      "scope": "domestic",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item1",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "文物追索",
+        "湖南"
+      ],
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/20261226/f78d59416f8b4269b10a73ee912641bc/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-27#item2",
+      "title": "国博“万里同归”展呈现近400件回归文物",
+      "summary": "12月22日，“万里同归——新时代文物追索返还成果展”在中国国家博物馆开幕。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item2",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "展览",
+        "北京"
+      ],
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/politics/20261222/d3fc450c98b2467ebc02d025224a1a77/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-27#item3",
+      "title": "湖北省博物馆发布曾侯乙建鼓座数字复原成果，厘清42条龙",
+      "summary": "12月25日，湖北省博物馆发布曾侯乙建鼓座数字化复原成果。",
+      "topic": "数字化与创新",
+      "scope": "domestic",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item3",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "数字化",
+        "湖北"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/politics/20261226/b4b35e820572458ba694630c19e4fce4/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-27#item4",
+      "title": "长白山历史博物馆正式开馆，依托金代皇家祭山神庙遗址",
+      "summary": "12月26日，长白山历史博物馆正式开馆。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item4",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "博物馆",
+        "吉林"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755315.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-27#item5",
+      "title": "江西省博物馆集中展出商代青铜器三大发现",
+      "summary": "12月23日，殷墟妇好墓、三星堆祭祀坑、新干大墓的商代青铜器在江西省博物馆联展，展出231件（套）文物，包括妇好鸮尊、戴金面罩青铜人头像及伏鸟双尾青铜虎，展至2027年3月28日。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item5",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "展览",
+        "江西"
+      ],
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/culture/20261225/58b45445cdbe4e0badadfadb36a41838/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-27#item6",
+      "title": "首都博物馆推出纪念元大都建城750周年特展",
+      "summary": "12月26日，首都博物馆开展“马可·波罗眼中的元大都”特展，展出258件（套）元代文物，涵盖城市遗存、货币、陶瓷及金银器等，汇集20余家单位的藏品。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item6",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "展览",
+        "北京"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-25/10755028.shtml"
+        },
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1798276122129142.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-27#item7",
+      "title": "法国吉美博物馆展出三星堆与金沙考古成果",
+      "summary": "12月23日开展，新华社24日从巴黎报道吉美博物馆三星堆、金沙特展现场。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item7",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "国际交流",
+        "法国"
+      ],
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/world/20261225/19ecbce7013d4846abb3b908bbafe5ef/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-27#item8",
+      "title": "埃及丹德拉公布古主教区关联泥砖建筑发掘进展",
+      "summary": "12月26日，埃及媒体报道艾因夏姆斯大学考古队在盖纳省丹德拉揭露一处泥砖居住建筑的新结构，推测与古科普特主教区的宗教和服务设施有关。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item8",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "考古",
+        "埃及"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-27#item9",
+      "title": "叙利亚伊德利卜废墟下发现拜占庭时期镶嵌地面",
+      "summary": "12月25日，叙利亚通讯社报道考古人员在伊德利卜省加萨尼耶镇倒塌建筑的废墟下揭露一处拜占庭时期镶嵌地面，推测属于古教堂。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item9",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "考古",
+        "叙利亚"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-27#item10",
+      "title": "ICOMOS水下文化遗产委员会呼吁独立调查乌克兰船舶修复设施受损",
+      "summary": "ICOMOS水下文化遗产国际委员会于12月24日发布消息，介绍其23日声明，呼吁独立调查乌克兰扎波罗热一处船舶修复设施受损事件，并请国际考古和博物馆界协助当地专业人员保护剩余遗产。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item10",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "文物保护",
+        "乌克兰"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-27#item11",
+      "title": "UNESCO公布2026年亚太文化遗产保护奖，四个中国项目获奖",
+      "summary": "12月22日，联合国教科文组织公布2026年度亚太文化遗产保护奖，10个项目从13国89份申报中获选。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item11",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "文物保护",
+        "亚太"
+      ],
+      "sources": [
+        {
+          "name": "UNESCO",
+          "url": "https://www.unesco.org/en/articles/australian-project-takes-top-honours-2026-unesco-asia-pacific-awards-cultural-heritage-conservation"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-27#item12",
+      "title": "希腊公布米耶扎皇家体育馆大型卵石镶嵌地面",
+      "summary": "12月21日，希腊文化部公布米耶扎皇家体育馆的新发现：一处约150平方米、年代为公元前4世纪中叶的卵石镶嵌地面。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-27",
+      "report": "reports/2026-12-27.html#item12",
+      "reportLabel": "2026-12-27 日报",
+      "tags": [
+        "考古",
+        "希腊"
+      ],
+      "sources": [
+        {
+          "name": "美联社（ABC News转载）",
+          "url": "https://abcnews.com/International/wireStory/archaeologists-greece-uncover-ancient-mosaic-site-aristotle-taught-139117099"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item1",
+      "title": "上海嘉定就秋霞圃历史捐赠藏品去向发布调查通报",
+      "summary": "12月27日，上海嘉定区园林绿化管理所就历史捐赠藏品查询发布通报。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item1",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "文物管理",
+        "上海"
+      ],
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34796367"
+        },
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1798339490129327.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item2",
+      "title": "苏州成立南方文物建筑保护修缮技术培训基地",
+      "summary": "12月24日，南方文物建筑保护修缮技术培训基地在苏州揭牌，首期培训班同日开班。",
+      "topic": "考古与文物保护",
+      "scope": "domestic",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item2",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "文物保护",
+        "江苏"
+      ],
+      "sources": [
+        {
+          "name": "苏州市人民政府",
+          "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202612/46092e14034b47e3a6f7617b7892ba20.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item3",
+      "title": "川渝共同揭晓九项年度重要考古发现",
+      "summary": "12月22日，重庆市文化旅游委消息确认，川渝年度报告会经专家评议公布九项重要考古发现。",
+      "topic": "考古与文物保护",
+      "scope": "domestic",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item3",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "考古",
+        "川渝"
+      ],
+      "sources": [
+        {
+          "name": "新华网重庆频道",
+          "url": "http://www.cq.xinhuanet.com/20261223/6098e284aaec4d6687fa9fc5c1a877c7/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item4",
+      "title": "河北博物院与科威特伊斯兰珍宝馆合办莫卧儿宫廷展",
+      "summary": "12月27日，河北博物院与科威特伊斯兰珍宝馆合作举办的“珠阙千辉——莫卧儿王朝宫廷珍宝展”在石家庄开展，展出130余件（套）文物，包括珠宝、武器、挂毯、细密画和建筑构件。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item4",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "展览",
+        "河北"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/photo/20261227/dcb519f5b089447381993e55ae6ed0d8/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item5",
+      "title": "农安县博物馆接收家族捐赠的辽代白瓷皮囊壶",
+      "summary": "12月26日，董树栋将家族四代收藏的一件辽代白瓷仿皮囊壶无偿捐赠给吉林农安县博物馆。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item5",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "博物馆",
+        "吉林"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755321.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item6",
+      "title": "温州博物馆将公众捐赠的靖康通宝补入宋钱展",
+      "summary": "12月22日，温州博物馆将收藏者汪煌捐赠的靖康通宝放入《永兴当簿——大宋钱币体验展》展柜。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item6",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "博物馆",
+        "浙江"
+      ],
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www3.xinhuanet.com/politics/20261226/c7a6610a40d141a4892d089f16279b2c/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item7",
+      "title": "上海博物馆东馆阶段性延时至21时",
+      "summary": "上海博物馆东馆自12月23日至2027年1月3日把开放日闭馆时间由18时延至21时，20时停止入场。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item7",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "博物馆",
+        "上海"
+      ],
+      "sources": [
+        {
+          "name": "上海博物馆",
+          "url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/en/service/visit-east"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34763099"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item8",
+      "title": "文物行业3个团队、5名个人获国家级专业技能表彰",
+      "summary": "12月23日，全国杰出专业技术人才和中华技能大奖表彰会在北京举行，文物行业有3个团队和5名个人获表彰。",
+      "topic": "其他行业动态",
+      "scope": "domestic",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item8",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "行业人才",
+        "全国"
+      ],
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/25/art_722_206592.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item9",
+      "title": "国家海洋博物馆发布文创IP矩阵",
+      "summary": "12月26日，国家海洋博物馆发布以海洋与人类为主题的IP矩阵，推出12个形象及配套素材库、品牌和故事短剧。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item9",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "文创",
+        "天津"
+      ],
+      "sources": [
+        {
+          "name": "天津市人民政府转载天津日报",
+          "url": "https://www.tj.gov.cn/sy/tjxw/202612/t20261227_7696306.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item10",
+      "title": "中国美术馆莫朴艺术与文献展举行开幕式",
+      "summary": "12月25日，中国美术馆“倾心向阳——莫朴先生的艺术与文献”开展，次日举行开幕式。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item10",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "展览",
+        "北京"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com/cul/2026/12-27/10755639.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item11",
+      "title": "首都博物馆规划2027年跨区域借展，斯基泰与湘西文物纳入年度安排",
+      "summary": "12月25日，首都博物馆公布2027年年度展览计划，本馆拟引入斯基泰文物，另安排湘西地域文化展；东馆计划组织山西历史文化展、以济宁为首展的大运河系列及印度洋海丝题材展览。",
+      "topic": "政策与治理",
+      "scope": "domestic",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item11",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "博物馆运营",
+        "北京"
+      ],
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www3.xinhuanet.com/20261225/242da5002fd542d5b9381ced4bfbfb2b/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item12",
+      "title": "中柬联合考古队公布拜林孔雀地遗址阶段性成果",
+      "summary": "12月24日，武汉大学中柬联合考古队在金边介绍孔雀地遗址发掘成果。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item12",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "国际交流",
+        "柬埔寨"
+      ],
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html"
+        },
+        {
+          "name": "新华社",
+          "url": "http://hb.xinhuanet.com/20261226/b40366e7e1d94fc19dc81a29473705eb/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28#item13",
+      "title": "科威特菲莱卡岛公布一处较早的教堂遗迹",
+      "summary": "12月23日，科威特与法国联合考古队在菲莱卡岛现场介绍阿尔库苏尔遗址的新成果。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item13",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "考古",
+        "科威特"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-28#item14",
+      "title": "西班牙穆拉公布洛斯比利亚里科斯罗马别墅保护工程成果",
+      "summary": "12月23日，西班牙穆拉市政府公布洛斯比利亚里科斯罗马别墅保护修复工程成果。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item14",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "文物保护",
+        "西班牙"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-28#item15",
+      "title": "西班牙比列纳博物馆闭馆四个月后重新开放",
+      "summary": "12月23日，西班牙比列纳博物馆恢复接待观众。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item15",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "博物馆",
+        "西班牙"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-28#item16",
+      "title": "檀香山艺术博物馆公示两片夏威夷树皮布拟返还",
+      "summary": "12月23日，美国《联邦公报》发布檀香山艺术博物馆拟返还公告，涉及两片夏威夷丧葬树皮布。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item16",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "文物追索",
+        "美国"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-28#item17",
+      "title": "罗马卡比托利欧地下历史空间部分区域首次开放",
+      "summary": "罗马市文化遗产主管机构12月23日宣布卡比托利尼山地下遗址于26日起首次向公众开放。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item17",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "遗产开放",
+        "意大利"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-28#item18",
+      "title": "泰国呵叻地区出土砂岩门楣移交国家博物馆保存",
+      "summary": "泰国呵叻地区一处遗址出土的砂岩门楣于12月24日移交玛哈威拉翁国家博物馆保存，泰国媒体25日报道其雕刻表现克里希那降伏蛇王的题材。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item18",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "文物保护",
+        "泰国"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-28#item19",
+      "title": "日本群马县公布宇津野、有濑遗址积石冢古坟新发现",
+      "summary": "12月22日，日本群马县公布宇津野、有濑遗址四座六世纪前期积石冢古坟发现。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item19",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "考古发现",
+        "日本"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-28#item20",
+      "title": "俄罗斯国立艾尔米塔什博物馆介绍2026年考古调查新成果",
+      "summary": "12月24日，俄罗斯国立艾尔米塔什博物馆考古学者在新闻发布会上介绍2026年考古调查成果，包括图瓦带轮毂的木轮、俄罗斯西北部水湿遗址木制雪橇，以及阿尔泰出土的覆金箔木雕构件。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-28",
+      "report": "reports/2026-12-28.html#item20",
+      "reportLabel": "2026-12-28 日报",
+      "tags": [
+        "考古研究",
+        "俄罗斯"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-29#item1",
+      "title": "安徽省文化馆新馆与省非遗馆同步试运营",
+      "summary": "12月26日，安徽省文化馆新馆和安徽省非物质文化遗产馆在合肥同步试运营。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-29",
+      "report": "reports/2026-12-29.html#item1",
+      "reportLabel": "2026-12-29 日报",
+      "tags": [
+        "博物馆",
+        "安徽"
+      ],
+      "sources": [
+        {
+          "name": "澎湃号·政务",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34771470"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-29#item2",
+      "title": "北京大运河博物馆排定石峁遗址专题展",
+      "summary": "12月27日，首都博物馆公布石峁遗址专题展排期。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-29",
+      "report": "reports/2026-12-29.html#item2",
+      "reportLabel": "2026-12-29 日报",
+      "tags": [
+        "展览",
+        "北京"
+      ],
+      "sources": [
+        {
+          "name": "首都博物馆（北京日报客户端）",
+          "url": "https://xinwen.bjd.com.cn/content/s6b30df3fe4b0e42f8f04a9a6.html"
+        },
+        {
+          "name": "北京市人民政府",
+          "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261223_5011600.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-29#item3",
+      "title": "武汉生物工程学院博物馆改陈后重新开馆",
+      "summary": "12月26日，钱学森与武汉生物工程学院博物馆在为期五个月的室内改陈后重新开馆。",
+      "topic": "数字化与创新",
+      "scope": "domestic",
+      "date": "2026-12-29",
+      "report": "reports/2026-12-29.html#item3",
+      "reportLabel": "2026-12-29 日报",
+      "tags": [
+        "数字化",
+        "湖北"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-29#item4",
+      "title": "阿尔罕布拉宫外山坡公布疑似纳斯里德宫邸遗迹",
+      "summary": "12月27日，西班牙安达卢西亚自治区公布赫内拉利费一带首季发掘结果。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-29",
+      "report": "reports/2026-12-29.html#item4",
+      "reportLabel": "2026-12-29 日报",
+      "tags": [
+        "考古",
+        "西班牙"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-29#item5",
+      "title": "法国公布戴高乐旧居部分建筑及庭园列级保护",
+      "summary": "12月27日，法国文化部长公开宣布将戴高乐旧居拉布瓦瑟里庄园的部分区域列为历史古迹。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-29",
+      "report": "reports/2026-12-29.html#item5",
+      "reportLabel": "2026-12-29 日报",
+      "tags": [
+        "文物保护",
+        "法国"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-29#item6",
+      "title": "埃及旅游与文物部设专门部门管理博物馆知识产权",
+      "summary": "12月26日，埃及旅游与文物部公开设立知识产权部门的消息。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-29",
+      "report": "reports/2026-12-29.html#item6",
+      "reportLabel": "2026-12-29 日报",
+      "tags": [
+        "文物管理",
+        "埃及"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-29#item7",
+      "title": "沙迦艺术博物馆重开并获赠28件阿拉伯艺术作品",
+      "summary": "12月24日，沙迦博物馆管理局宣布沙迦艺术博物馆重新开放。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-29",
+      "report": "reports/2026-12-29.html#item7",
+      "reportLabel": "2026-12-29 日报",
+      "tags": [
+        "博物馆",
+        "阿联酋"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-30#item1",
+      "title": "湖北省博物馆发布音乐文物十年征集计划",
+      "summary": "12月29日，湖北省博物馆发布2026至2035年音乐文物征集计划，将通过机构合作、社会捐赠、定向邀约等渠道征集乐器、乐谱和档案。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-30",
+      "report": "reports/2026-12-30.html#item1",
+      "reportLabel": "2026-12-30 日报",
+      "tags": [
+        "博物馆",
+        "湖北"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756745.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-30#item2",
+      "title": "良渚博物院以三国至隋唐玉器与类玉材料办展",
+      "summary": "12月29日，良渚博物院开幕“斯宝兼美——三国至隋唐宝玉石器”展，汇集26家文博单位的142件（组）展品。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-30",
+      "report": "reports/2026-12-30.html#item2",
+      "reportLabel": "2026-12-30 日报",
+      "tags": [
+        "展览",
+        "浙江"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/20261229/ab1cbfd9ba41421faec5a3b421237867/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-30#item3",
+      "title": "甘肃省博物馆新馆引入首个专题展，展出故宫明代御窑瓷器",
+      "summary": "12月26日，甘肃省博物馆与故宫博物院合办的明代御窑瓷器展在兰州开幕。",
+      "topic": "数字化与创新",
+      "scope": "domestic",
+      "date": "2026-12-30",
+      "report": "reports/2026-12-30.html#item3",
+      "reportLabel": "2026-12-30 日报",
+      "tags": [
+        "数字化",
+        "甘肃"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-30#item4",
+      "title": "印度特伦甘纳邦为海得拉巴邦立博物馆安排改造资金",
+      "summary": "12月29日，据《德干纪事报》报道，印度特伦甘纳邦政府为海得拉巴的YSR邦立博物馆公布2.7亿卢比资金安排，用于保护修复和展陈更新。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-30",
+      "report": "reports/2026-12-30.html#item4",
+      "reportLabel": "2026-12-30 日报",
+      "tags": [
+        "博物馆",
+        "印度"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-30#item5",
+      "title": "西班牙坎塔布里亚新考古博物馆启动展陈施工招标",
+      "summary": "12月28日，西班牙坎塔布里亚自治区启动新史前与考古博物馆的展陈施工招标，预算700万欧元，合同工期18个月。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-30",
+      "report": "reports/2026-12-30.html#item5",
+      "reportLabel": "2026-12-30 日报",
+      "tags": [
+        "博物馆",
+        "西班牙"
+      ],
+      "sources": [
+        {
+          "name": "埃菲社",
+          "url": "https://efe.com/agencia-efe-comunidad-cantabria/2026-12-28/el-nuevo-mupac-no-se-inaugurara-antes-de-otono-de-2028/"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-30#item6",
+      "title": "德国巴特舍恩博恩公布凯尔特聚落旁的罗马行军营地",
+      "summary": "12月28日，德国斯图加特行政区政府公布，考古人员在巴特舍恩博恩一处拟建用地的勘探中，发现晚期凯尔特聚落及毗邻的罗马行军营地。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-30",
+      "report": "reports/2026-12-30.html#item6",
+      "reportLabel": "2026-12-30 日报",
+      "tags": [
+        "考古",
+        "德国"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-30#item7",
+      "title": "希腊公布古特涅亚两入口神庙的发掘成果",
+      "summary": "12月29日，希腊文化部公布古特涅亚年度发掘成果，包括一座古风时期神庙。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-30",
+      "report": "reports/2026-12-30.html#item7",
+      "reportLabel": "2026-12-30 日报",
+      "tags": [
+        "考古",
+        "希腊"
+      ],
+      "sources": [
+        {
+          "name": "Archaeology Magazine",
+          "url": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-30#item8",
+      "title": "埃及公布亚历山大西部墓地的托勒密与罗马时期墓葬",
+      "summary": "12月29日，埃及方面公布亚历山大古城西部墓地的发掘结果。",
+      "topic": "考古与文物保护",
+      "scope": "international",
+      "date": "2026-12-30",
+      "report": "reports/2026-12-30.html#item8",
+      "reportLabel": "2026-12-30 日报",
+      "tags": [
+        "考古",
+        "埃及"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-30#item9",
+      "title": "挪威文化遗产研究所公布拉克讷墓丘周边地质雷达勘探新线索",
+      "summary": "12月28日，挪威文化遗产研究所公布拉克讷墓丘（Raknehaugen）周边地质雷达勘探的初步结果。",
+      "topic": "数字化与创新",
+      "scope": "international",
+      "date": "2026-12-30",
+      "report": "reports/2026-12-30.html#item9",
+      "reportLabel": "2026-12-30 日报",
+      "tags": [
+        "数字化",
+        "挪威"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-31#item1",
+      "title": "国家文物局与中央网信办启动2027年度“博物馆里读中国”主题展览推介",
+      "summary": "国家文物局与中央网信办发布2027年度主题展览征集推介通知。",
+      "topic": "政策与治理",
+      "scope": "domestic",
+      "date": "2026-12-31",
+      "report": "reports/2026-12-31.html#item1",
+      "reportLabel": "2026-12-31 日报",
+      "tags": [
+        "政策",
+        "全国"
+      ],
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "https://www.ncha.gov.cn/art/2026/12/28/art_2318_48815.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-31#item2",
+      "title": "日照岚山区博物馆接收新华村遗址1507件（套）出土文物",
+      "summary": "12月29日，山东省水下考古研究中心向日照岚山区博物馆正式移交新华村遗址1507件（套）出土文物，另留78件科研标本。",
+      "topic": "考古与文物保护",
+      "scope": "domestic",
+      "date": "2026-12-31",
+      "report": "reports/2026-12-31.html#item2",
+      "reportLabel": "2026-12-31 日报",
+      "tags": [
+        "文物保护",
+        "山东"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-31#item3",
+      "title": "《中国博物馆》连续第四次入编北大中文核心期刊",
+      "summary": "中国博物馆协会12月30日通报，《中文核心期刊要目总览》2026年版（第11版）于12月29日公布，《中国博物馆》入编“博物馆事业”类核心期刊，自2017年以来已连续四次入编。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-31",
+      "report": "reports/2026-12-31.html#item3",
+      "reportLabel": "2026-12-31 日报",
+      "tags": [
+        "博物馆",
+        "全国"
+      ],
+      "sources": [
+        {
+          "name": "中国博物馆协会",
+          "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=12&contentId=14898"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-31#item4",
+      "title": "云梦睡虎地西汉简牍第三卷整理成果正式发布",
+      "summary": "12月26日，云梦睡虎地汉简发现二十周年研讨会集中发布《睡虎地西汉简牍》第三卷《诗 日书》等整理成果，相关材料出自2006年发掘的睡虎地第77号西汉墓。",
+      "topic": "考古与文物保护",
+      "scope": "domestic",
+      "date": "2026-12-31",
+      "report": "reports/2026-12-31.html#item4",
+      "reportLabel": "2026-12-31 日报",
+      "tags": [
+        "考古",
+        "湖北"
+      ],
+      "sources": []
+    },
+    {
+      "key": "2026-12-31#item5",
+      "title": "首都博物馆开幕景德镇宋元青白瓷展",
+      "summary": "12月30日，首都博物馆推出“唯我青白——景德镇宋元青白瓷展”，汇集全国十余家机构的431件（套）文物及标本，结合近年考古成果，展至2027年4月12日。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-31",
+      "report": "reports/2026-12-31.html#item5",
+      "reportLabel": "2026-12-31 日报",
+      "tags": [
+        "展览",
+        "北京"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757433.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-31#item6",
+      "title": "首博用永定河与古道串联丰台历史文化展",
+      "summary": "12月30日，首都博物馆开幕“丰采永定——丰台历史文化展”，展出135件（组）文物，展至2027年3月31日。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-31",
+      "report": "reports/2026-12-31.html#item6",
+      "reportLabel": "2026-12-31 日报",
+      "tags": [
+        "展览",
+        "北京"
+      ],
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757602.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-31#item7",
+      "title": "中国国家博物馆展出航天残骸与退役构件再创作艺术装置",
+      "summary": "12月29日，中国国家博物馆与文昌国际航天城管理局主办的“梦天之境——中国航天装置艺术展”对公众开放，展出20余件（套）利用航天残骸和退役构件创作的艺术装置。",
+      "topic": "博物馆与公共文化",
+      "scope": "domestic",
+      "date": "2026-12-31",
+      "report": "reports/2026-12-31.html#item7",
+      "reportLabel": "2026-12-31 日报",
+      "tags": [
+        "展览",
+        "北京"
+      ],
+      "sources": [
+        {
+          "name": "中国国家博物馆",
+          "url": "https://www.chnmuseum.cn/zx/gbxw/202612/t20261229_284024.shtml"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-31#item8",
+      "title": "首届天府非遗双年展在成都博物馆开展",
+      "summary": "12月29日，首届天府非遗双年展在成都博物馆开展，以四川织绣为主题，汇集45个非遗项目和8所高校共创成果，展至2027年2月21日。",
+      "topic": "数字化与创新",
+      "scope": "domestic",
+      "date": "2026-12-31",
+      "report": "reports/2026-12-31.html#item8",
+      "reportLabel": "2026-12-31 日报",
+      "tags": [
+        "数字化",
+        "四川"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/culture/20261231/0fdf0f0ec4254d80851de4801c240a7c/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-31#item9",
+      "title": "陕西200余件秦汉文物赴俄罗斯国家历史博物馆展出",
+      "summary": "12月29日，“兵马俑——中国秦汉时期的文化遗产”展在莫斯科俄罗斯国家历史博物馆开幕，汇集陕西省十余家博物馆馆藏200余件展品，大部分首次在俄罗斯展出，展至2027年6月29日。",
+      "topic": "国际与区域",
+      "scope": "international",
+      "date": "2026-12-31",
+      "report": "reports/2026-12-31.html#item9",
+      "reportLabel": "2026-12-31 日报",
+      "tags": [
+        "国际合作",
+        "俄罗斯"
+      ],
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/20261230/2871b244e5b84f52836bcf220be5ab8c/c.html"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-31#item10",
+      "title": "首尔历史博物馆上线按主题组织的历史藏品数字资源",
+      "summary": "12月30日，韩联社报道首尔历史博物馆公布“首尔历史收藏”线上服务，将811件馆藏资料按地图、绘画和汉城府户籍文书三个主题组织，同时更新数字档案的首页及界面。",
+      "topic": "数字化与创新",
+      "scope": "international",
+      "date": "2026-12-31",
+      "report": "reports/2026-12-31.html#item10",
+      "reportLabel": "2026-12-31 日报",
+      "tags": [
+        "数字化",
+        "韩国"
+      ],
+      "sources": []
+    }
+  ],
+  "sections": [
+    {
+      "topic": "政策与治理",
+      "title": "政策、制度与行业治理",
+      "summary": "长城专项督察强调全域治理及责任，东城区文物建筑开放利用导则征求意见涉及具体开放场景，说明治理需要把制度要求落实到遗产场所的管理规则。",
+      "items": [
+        {
+          "key": "2026-12-20#item3",
+          "title": "国家文物局部署长城保护管理专项督察",
+          "summary": "12月15日，全国文物执法督察和安全监管工作会议暨长城保护管理专项督察部署会在陕西榆林召开。",
+          "topic": "政策与治理",
+          "scope": "domestic",
+          "date": "2026-12-20",
+          "report": "reports/2026-12-20.html#item3",
+          "reportLabel": "2026-12-20 日报",
+          "tags": [
+            "政策行业"
+          ],
+          "sources": [
+            {
+              "name": "国家文物局",
+              "url": "http://www.ncha.gov.cn/art/2026/12/17/art_722_206454.html"
+            }
+          ]
+        },
+        {
+          "key": "2026-12-21#item1",
+          "title": "北京东城区就文物建筑开放利用导则征求意见",
+          "summary": "12月18日，北京市东城区文化和旅游局公开征求文物建筑开放利用导则草案意见，至12月24日截止。",
+          "topic": "政策与治理",
+          "scope": "domestic",
+          "date": "2026-12-21",
+          "report": "reports/2026-12-21.html#item1",
+          "reportLabel": "2026-12-21 日报",
+          "tags": [
+            "政策行业"
+          ],
+          "sources": [
+            {
+              "name": "东城区文化和旅游局",
+              "url": "https://www.beijing.gov.cn/hudong/gfxwjzj/qjzjxx/202612/t20261218_5001084.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "考古与文物保护",
+      "title": "考古、保护与研究",
+      "summary": "帛书回归后开展保护研究；亚太保护奖中的库车历史街区和南京普塘桥案例分别体现小尺度渐进修复与传统材料结合数字记录。保护措施须依照材料及场所条件，而非套用单一技术。",
+      "items": [
+        {
+          "key": "2026-12-27#item1",
+          "title": "子弹库战国帛书第一卷回归，三卷全部归国",
+          "summary": "12月26日，国家文物局宣布子弹库战国帛书第一卷回归祖国，至此三卷全部归国。",
+          "topic": "考古与文物保护",
+          "scope": "domestic",
+          "date": "2026-12-27",
+          "report": "reports/2026-12-27.html#item1",
+          "reportLabel": "2026-12-27 日报",
+          "tags": [
+            "文物追索",
+            "湖南"
+          ],
+          "sources": [
+            {
+              "name": "新华社",
+              "url": "https://www.news.cn/20261226/f78d59416f8b4269b10a73ee912641bc/c.html"
+            }
+          ]
+        },
+        {
+          "key": "2026-12-27#item11",
+          "title": "UNESCO公布2026年亚太文化遗产保护奖，四个中国项目获奖",
+          "summary": "12月22日，联合国教科文组织公布2026年度亚太文化遗产保护奖，10个项目从13国89份申报中获选。",
+          "topic": "考古与文物保护",
+          "scope": "international",
+          "date": "2026-12-27",
+          "report": "reports/2026-12-27.html#item11",
+          "reportLabel": "2026-12-27 日报",
+          "tags": [
+            "文物保护",
+            "亚太"
+          ],
+          "sources": [
+            {
+              "name": "UNESCO",
+              "url": "https://www.unesco.org/en/articles/australian-project-takes-top-honours-2026-unesco-asia-pacific-awards-cultural-heritage-conservation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "博物馆与公共文化",
+      "title": "博物馆、展览与公共文化",
+      "summary": "国博的追索返还成果展通过具体文物阐释返还过程，首博青白瓷展则从器物组合解释宋元窑业发展。两者分别通过制度历史与生产贸易组织展览内容。",
+      "items": [
+        {
+          "key": "2026-12-27#item2",
+          "title": "国博“万里同归”展呈现近400件回归文物",
+          "summary": "12月22日，“万里同归——新时代文物追索返还成果展”在中国国家博物馆开幕。",
+          "topic": "博物馆与公共文化",
+          "scope": "domestic",
+          "date": "2026-12-27",
+          "report": "reports/2026-12-27.html#item2",
+          "reportLabel": "2026-12-27 日报",
+          "tags": [
+            "展览",
+            "北京"
+          ],
+          "sources": [
+            {
+              "name": "新华社",
+              "url": "https://www.news.cn/politics/20261222/d3fc450c98b2467ebc02d025224a1a77/c.html"
+            }
+          ]
+        },
+        {
+          "key": "2026-12-31#item5",
+          "title": "首都博物馆开幕景德镇宋元青白瓷展",
+          "summary": "12月30日，首都博物馆推出“唯我青白——景德镇宋元青白瓷展”，汇集全国十余家机构的431件（套）文物及标本，结合近年考古成果，展至2027年4月12日。",
+          "topic": "博物馆与公共文化",
+          "scope": "domestic",
+          "date": "2026-12-31",
+          "report": "reports/2026-12-31.html#item5",
+          "reportLabel": "2026-12-31 日报",
+          "tags": [
+            "展览",
+            "北京"
+          ],
+          "sources": [
+            {
+              "name": "中国新闻网",
+              "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757433.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "数字化与创新",
+      "title": "数字化与创新",
+      "summary": "建鼓座的CT数据使不可见结构成为可研究材料，天府非遗双年展的数字互动是面向公众的展示工具；两者各有业务目标，不能简单以技术数量评价。",
+      "items": [
+        {
+          "key": "2026-12-27#item3",
+          "title": "湖北省博物馆发布曾侯乙建鼓座数字复原成果，厘清42条龙",
+          "summary": "12月25日，湖北省博物馆发布曾侯乙建鼓座数字化复原成果。",
+          "topic": "数字化与创新",
+          "scope": "domestic",
+          "date": "2026-12-27",
+          "report": "reports/2026-12-27.html#item3",
+          "reportLabel": "2026-12-27 日报",
+          "tags": [
+            "数字化",
+            "湖北"
+          ],
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/politics/20261226/b4b35e820572458ba694630c19e4fce4/c.html"
+            }
+          ]
+        },
+        {
+          "key": "2026-12-31#item8",
+          "title": "首届天府非遗双年展在成都博物馆开展",
+          "summary": "12月29日，首届天府非遗双年展在成都博物馆开展，以四川织绣为主题，汇集45个非遗项目和8所高校共创成果，展至2027年2月21日。",
+          "topic": "数字化与创新",
+          "scope": "domestic",
+          "date": "2026-12-31",
+          "report": "reports/2026-12-31.html#item8",
+          "reportLabel": "2026-12-31 日报",
+          "tags": [
+            "数字化",
+            "四川"
+          ],
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/culture/20261231/0fdf0f0ec4254d80851de4801c240a7c/c.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "国际与区域",
+      "title": "国际合作与区域交流",
+      "summary": "俄罗斯秦汉展组织陕西多馆藏品，法国吉美博物馆古蜀展连接三星堆与金沙研究。馆际合作既涉及出借组织，也影响如何面向海外公众解释具体文明。",
+      "items": [
+        {
+          "key": "2026-12-31#item9",
+          "title": "陕西200余件秦汉文物赴俄罗斯国家历史博物馆展出",
+          "summary": "12月29日，“兵马俑——中国秦汉时期的文化遗产”展在莫斯科俄罗斯国家历史博物馆开幕，汇集陕西省十余家博物馆馆藏200余件展品，大部分首次在俄罗斯展出，展至2027年6月29日。",
+          "topic": "国际与区域",
+          "scope": "international",
+          "date": "2026-12-31",
+          "report": "reports/2026-12-31.html#item9",
+          "reportLabel": "2026-12-31 日报",
+          "tags": [
+            "国际合作",
+            "俄罗斯"
+          ],
+          "sources": [
+            {
+              "name": "新华网",
+              "url": "https://www.news.cn/20261230/2871b244e5b84f52836bcf220be5ab8c/c.html"
+            }
+          ]
+        },
+        {
+          "key": "2026-12-27#item7",
+          "title": "法国吉美博物馆展出三星堆与金沙考古成果",
+          "summary": "12月23日开展，新华社24日从巴黎报道吉美博物馆三星堆、金沙特展现场。",
+          "topic": "国际与区域",
+          "scope": "international",
+          "date": "2026-12-27",
+          "report": "reports/2026-12-27.html#item7",
+          "reportLabel": "2026-12-27 日报",
+          "tags": [
+            "国际交流",
+            "法国"
+          ],
+          "sources": [
+            {
+              "name": "新华社",
+              "url": "https://www.news.cn/world/20261225/19ecbce7013d4846abb3b908bbafe5ef/c.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "其他行业动态",
+      "title": "其他行业动态",
+      "summary": "12月样本同时覆盖古籍抢救性修复、专业技能表彰及机构展览运营，反映多条工作链路而非单一行业指标。",
+      "items": [
+        {
+          "key": "2026-12-19#item3",
+          "title": "国图启动新一轮古籍抢救性修复",
+          "summary": "12月17日，中国文物保护基金会、国家图书馆等启动新一轮科技助力古籍修复项目。",
+          "topic": "考古与文物保护",
+          "scope": "domestic",
+          "date": "2026-12-19",
+          "report": "reports/2026-12-19.html#item3",
+          "reportLabel": "2026-12-19 日报",
+          "tags": [
+            "文物保护"
+          ],
+          "sources": [
+            {
+              "name": "中国新闻网",
+              "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751105.shtml"
+            }
+          ]
+        },
+        {
+          "key": "2026-12-28#item8",
+          "title": "文物行业3个团队、5名个人获国家级专业技能表彰",
+          "summary": "12月23日，全国杰出专业技术人才和中华技能大奖表彰会在北京举行，文物行业有3个团队和5名个人获表彰。",
+          "topic": "其他行业动态",
+          "scope": "domestic",
+          "date": "2026-12-28",
+          "report": "reports/2026-12-28.html#item8",
+          "reportLabel": "2026-12-28 日报",
+          "tags": [
+            "行业人才",
+            "全国"
+          ],
+          "sources": [
+            {
+              "name": "国家文物局",
+              "url": "http://www.ncha.gov.cn/art/2026/12/25/art_722_206592.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weeklyRollup": [
+    {
+      "label": "第1周",
+      "start": "2026-12-01",
+      "end": "2026-12-07",
+      "count": 0,
+      "topics": []
+    },
+    {
+      "label": "第2周",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "count": 6,
+      "topics": [
+        {
+          "topic": "国际与区域",
+          "label": "国际合作与区域交流",
+          "count": 2
+        },
+        {
+          "topic": "其他行业动态",
+          "label": "其他行业动态",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "label": "第3周",
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "count": 21,
+      "topics": [
+        {
+          "topic": "政策与治理",
+          "label": "政策、制度与行业治理",
+          "count": 2
+        },
+        {
+          "topic": "考古与文物保护",
+          "label": "考古、保护与研究",
+          "count": 4
+        },
+        {
+          "topic": "博物馆与公共文化",
+          "label": "博物馆、展览与公共文化",
+          "count": 3
+        },
+        {
+          "topic": "国际与区域",
+          "label": "国际合作与区域交流",
+          "count": 7
+        },
+        {
+          "topic": "其他行业动态",
+          "label": "其他行业动态",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "label": "第4周",
+      "start": "2026-12-22",
+      "end": "2026-12-28",
+      "count": 40,
+      "topics": [
+        {
+          "topic": "政策与治理",
+          "label": "政策、制度与行业治理",
+          "count": 1
+        },
+        {
+          "topic": "考古与文物保护",
+          "label": "考古、保护与研究",
+          "count": 15
+        },
+        {
+          "topic": "博物馆与公共文化",
+          "label": "博物馆、展览与公共文化",
+          "count": 14
+        },
+        {
+          "topic": "数字化与创新",
+          "label": "数字化与创新",
+          "count": 1
+        },
+        {
+          "topic": "国际与区域",
+          "label": "国际合作与区域交流",
+          "count": 7
+        },
+        {
+          "topic": "其他行业动态",
+          "label": "其他行业动态",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "label": "第5周",
+      "start": "2026-12-29",
+      "end": "2026-12-31",
+      "count": 26,
+      "topics": [
+        {
+          "topic": "政策与治理",
+          "label": "政策、制度与行业治理",
+          "count": 1
+        },
+        {
+          "topic": "考古与文物保护",
+          "label": "考古、保护与研究",
+          "count": 7
+        },
+        {
+          "topic": "博物馆与公共文化",
+          "label": "博物馆、展览与公共文化",
+          "count": 8
+        },
+        {
+          "topic": "数字化与创新",
+          "label": "数字化与创新",
+          "count": 5
+        },
+        {
+          "topic": "国际与区域",
+          "label": "国际合作与区域交流",
+          "count": 5
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "available": false,
+    "note": "统计范围为12月1日至31日；实际发刊日期为9、19、20、21、22、27、28、29、30、31日，共10/31天、93条刊载资讯（52条国内、41条国际及区域），不是93个去重独立事件。缺刊21天不等于没有新闻，不能据此判断月环比或全行业趋势。1月1日日报不计入本月。"
+  },
+  "digitalObservation": {
+    "count": 6,
+    "items": [
+      {
+        "key": "2026-12-27#item3",
+        "title": "湖北省博物馆发布曾侯乙建鼓座数字复原成果，厘清42条龙",
+        "summary": "12月25日，湖北省博物馆发布曾侯乙建鼓座数字化复原成果。",
+        "topic": "数字化与创新",
+        "scope": "domestic",
+        "date": "2026-12-27",
+        "report": "reports/2026-12-27.html#item3",
+        "reportLabel": "2026-12-27 日报",
+        "tags": [
+          "数字化",
+          "湖北"
+        ],
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/politics/20261226/b4b35e820572458ba694630c19e4fce4/c.html"
+          }
+        ]
+      },
+      {
+        "key": "2026-12-19#item2",
+        "title": "湖北两馆公布元青花四爱图梅瓶联合检测结果",
+        "summary": "12月18日，湖北省博物馆公布与武汉博物馆合作的无损比对结果。",
+        "topic": "其他行业动态",
+        "scope": "domestic",
+        "date": "2026-12-19",
+        "report": "reports/2026-12-19.html#item2",
+        "reportLabel": "2026-12-19 日报",
+        "tags": [
+          "文物研究"
+        ],
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751218.shtml"
+          }
+        ]
+      }
+    ],
+    "note": "湖北省博物馆的建鼓座CT识别构件与连接痕迹，提供工艺研究和数字展示的共同基础。此前两馆对元青花四爱图梅瓶所做比较检测则服务于产地与技术判断。两项研究表明数字技术的专业价值取决于材料问题和可复核数据，不能据六条数字主题资讯推算行业普及率。"
+  },
+  "upcoming": [],
+  "evidence": [
+    {
+      "title": "秦始皇帝陵博物院开展铜鼓专题展",
+      "report": "reports/2026-12-09.html#item2",
+      "reportLabel": "2026-12-09 日报",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.xinhuanet.com/photo/20261208/67dafbdee85946fdbbd965c302ce6082/c.html"
+        }
+      ]
+    },
+    {
+      "title": "峨眉山和乐山大佛发布三十年双遗产保护报告",
+      "report": "reports/2026-12-09.html#item3",
+      "reportLabel": "2026-12-09 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com/cul/2026/12-06/10743813.shtml"
+        }
+      ]
+    },
+    {
+      "title": "四川博物院推出中小博物馆馆藏联展",
+      "report": "reports/2026-12-09.html#item4",
+      "reportLabel": "2026-12-09 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744983.shtml"
+        }
+      ]
+    },
+    {
+      "title": "史密森学会任命非裔美国人历史与文化国家博物馆馆长",
+      "report": "reports/2026-12-09.html#item5",
+      "reportLabel": "2026-12-09 日报",
+      "sources": [
+        {
+          "name": "史密森学会馆方公告",
+          "url": "https://nmaahc.si.edu/about/news/shanita-brackett-named-director-smithsonians-national-museum-african-american-history?form=FUNKKCZRWSJ&s_src=H0000PWBUTTON"
+        }
+      ]
+    },
+    {
+      "title": "山西公布汾阳西门外遗址发掘资料",
+      "report": "reports/2026-12-19.html#item1",
+      "reportLabel": "2026-12-19 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751207.shtml"
+        }
+      ]
+    },
+    {
+      "title": "湖北两馆公布元青花四爱图梅瓶联合检测结果",
+      "report": "reports/2026-12-19.html#item2",
+      "reportLabel": "2026-12-19 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751218.shtml"
+        }
+      ]
+    },
+    {
+      "title": "国图启动新一轮古籍抢救性修复",
+      "report": "reports/2026-12-19.html#item3",
+      "reportLabel": "2026-12-19 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751105.shtml"
+        }
+      ]
+    },
+    {
+      "title": "内蒙古公布20处新登记长城遗迹",
+      "report": "reports/2026-12-19.html#item4",
+      "reportLabel": "2026-12-19 日报",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www1.xinhuanet.com/politics/20261215/8be7e2736a2344ee8fab96fcb73ad2bc/c.html"
+        }
+      ]
+    },
+    {
+      "title": "史密森学会公布代理秘书长人选",
+      "report": "reports/2026-12-19.html#item6",
+      "reportLabel": "2026-12-19 日报",
+      "sources": [
+        {
+          "name": "史密森学会",
+          "url": "https://www.si.edu/newsdesk/releases/smithsonian-chancellor-names-christopher-u-browne-acting-secretary"
+        }
+      ]
+    },
+    {
+      "title": "上海博物馆开放八大山人书画艺术大展",
+      "report": "reports/2026-12-20.html#item1",
+      "reportLabel": "2026-12-20 日报",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/20261219/33bcb0c33149444f8a4c09e00376fee6/c.html"
+        }
+      ]
+    },
+    {
+      "title": "深圳设计博物馆挂牌并集中开放五展",
+      "report": "reports/2026-12-20.html#item2",
+      "reportLabel": "2026-12-20 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751602.shtml"
+        }
+      ]
+    },
+    {
+      "title": "国家文物局部署长城保护管理专项督察",
+      "report": "reports/2026-12-20.html#item3",
+      "reportLabel": "2026-12-20 日报",
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/17/art_722_206454.html"
+        }
+      ]
+    },
+    {
+      "title": "山东揭晓年度五大考古新发现",
+      "report": "reports/2026-12-20.html#item4",
+      "reportLabel": "2026-12-20 日报",
+      "sources": [
+        {
+          "name": "烟台市人民政府网",
+          "url": "https://www.yantai.gov.cn/col/col11748/art/2026/art_18f64bccabed40e4836fb4e7bb67136d.html"
+        }
+      ]
+    },
+    {
+      "title": "北京东城区就文物建筑开放利用导则征求意见",
+      "report": "reports/2026-12-21.html#item1",
+      "reportLabel": "2026-12-21 日报",
+      "sources": [
+        {
+          "name": "东城区文化和旅游局",
+          "url": "https://www.beijing.gov.cn/hudong/gfxwjzj/qjzjxx/202612/t20261218_5001084.html"
+        }
+      ]
+    },
+    {
+      "title": "西安碑林博物馆增补北朝至隋文物，推出李静训展",
+      "report": "reports/2026-12-21.html#item2",
+      "reportLabel": "2026-12-21 日报",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/local/20261220/cb765c5882144c62bbec52cda56547b7/c.html"
+        }
+      ]
+    },
+    {
+      "title": "日照两城镇遗址博物馆向公众开放",
+      "report": "reports/2026-12-21.html#item3",
+      "reportLabel": "2026-12-21 日报",
+      "sources": [
+        {
+          "name": "山东宣传网（大众日报）",
+          "url": "https://www.sdxc.gov.cn/sy/tp/202612/t20261219_18402207.htm"
+        }
+      ]
+    },
+    {
+      "title": "广东省博物馆接续希腊黄金艺术展在华巡展",
+      "report": "reports/2026-12-21.html#item4",
+      "reportLabel": "2026-12-21 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751947.shtml"
+        }
+      ]
+    },
+    {
+      "title": "国家博物馆凤冠专题展将启用入馆后分时预约",
+      "report": "reports/2026-12-22.html#item1",
+      "reportLabel": "2026-12-22 日报",
+      "sources": [
+        {
+          "name": "中国国家博物馆",
+          "url": "https://www.chnmuseum.cn/zx/gbxw/202612/t20261221_283892.shtml"
+        }
+      ]
+    },
+    {
+      "title": "沈阳博物馆联合辽宁多地文博机构展出辽海三城文物",
+      "report": "reports/2026-12-22.html#item2",
+      "reportLabel": "2026-12-22 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752333.shtml"
+        }
+      ]
+    },
+    {
+      "title": "湖北省博物馆联合多馆展出元青花与同时代瓷器",
+      "report": "reports/2026-12-22.html#item3",
+      "reportLabel": "2026-12-22 日报",
+      "sources": [
+        {
+          "name": "湖北省博物馆",
+          "url": "https://hbww.org.cn/xwdt/p/13258.html"
+        }
+      ]
+    },
+    {
+      "title": "山东博物馆开展山东华侨下南洋历史陈列展",
+      "report": "reports/2026-12-22.html#item4",
+      "reportLabel": "2026-12-22 日报",
+      "sources": [
+        {
+          "name": "中国新闻网（国务院侨办转载）",
+          "url": "https://www.gqb.gov.cn/news/2026/1218/63673.shtml"
+        }
+      ]
+    },
+    {
+      "title": "ICCROM四国青年工匠结束罗马驻训，将回国开展技艺培训",
+      "report": "reports/2026-12-22.html#item8",
+      "reportLabel": "2026-12-22 日报",
+      "sources": [
+        {
+          "name": "ICCROM",
+          "url": "https://www.iccrom.org/news/african-heritage-artisans-mark-milestone-iccrom%E2%80%99s-transformative-capacity-building-programme"
+        }
+      ]
+    },
+    {
+      "title": "子弹库战国帛书第一卷回归，三卷全部归国",
+      "report": "reports/2026-12-27.html#item1",
+      "reportLabel": "2026-12-27 日报",
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/20261226/f78d59416f8b4269b10a73ee912641bc/c.html"
+        }
+      ]
+    },
+    {
+      "title": "国博“万里同归”展呈现近400件回归文物",
+      "report": "reports/2026-12-27.html#item2",
+      "reportLabel": "2026-12-27 日报",
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/politics/20261222/d3fc450c98b2467ebc02d025224a1a77/c.html"
+        }
+      ]
+    },
+    {
+      "title": "湖北省博物馆发布曾侯乙建鼓座数字复原成果，厘清42条龙",
+      "report": "reports/2026-12-27.html#item3",
+      "reportLabel": "2026-12-27 日报",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/politics/20261226/b4b35e820572458ba694630c19e4fce4/c.html"
+        }
+      ]
+    },
+    {
+      "title": "长白山历史博物馆正式开馆，依托金代皇家祭山神庙遗址",
+      "report": "reports/2026-12-27.html#item4",
+      "reportLabel": "2026-12-27 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755315.shtml"
+        }
+      ]
+    },
+    {
+      "title": "江西省博物馆集中展出商代青铜器三大发现",
+      "report": "reports/2026-12-27.html#item5",
+      "reportLabel": "2026-12-27 日报",
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/culture/20261225/58b45445cdbe4e0badadfadb36a41838/c.html"
+        }
+      ]
+    },
+    {
+      "title": "首都博物馆推出纪念元大都建城750周年特展",
+      "report": "reports/2026-12-27.html#item6",
+      "reportLabel": "2026-12-27 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-25/10755028.shtml"
+        },
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1798276122129142.html"
+        }
+      ]
+    },
+    {
+      "title": "法国吉美博物馆展出三星堆与金沙考古成果",
+      "report": "reports/2026-12-27.html#item7",
+      "reportLabel": "2026-12-27 日报",
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/world/20261225/19ecbce7013d4846abb3b908bbafe5ef/c.html"
+        }
+      ]
+    },
+    {
+      "title": "UNESCO公布2026年亚太文化遗产保护奖，四个中国项目获奖",
+      "report": "reports/2026-12-27.html#item11",
+      "reportLabel": "2026-12-27 日报",
+      "sources": [
+        {
+          "name": "UNESCO",
+          "url": "https://www.unesco.org/en/articles/australian-project-takes-top-honours-2026-unesco-asia-pacific-awards-cultural-heritage-conservation"
+        }
+      ]
+    },
+    {
+      "title": "希腊公布米耶扎皇家体育馆大型卵石镶嵌地面",
+      "report": "reports/2026-12-27.html#item12",
+      "reportLabel": "2026-12-27 日报",
+      "sources": [
+        {
+          "name": "美联社（ABC News转载）",
+          "url": "https://abcnews.com/International/wireStory/archaeologists-greece-uncover-ancient-mosaic-site-aristotle-taught-139117099"
+        }
+      ]
+    },
+    {
+      "title": "上海嘉定就秋霞圃历史捐赠藏品去向发布调查通报",
+      "report": "reports/2026-12-28.html#item1",
+      "reportLabel": "2026-12-28 日报",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34796367"
+        },
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1798339490129327.html"
+        }
+      ]
+    },
+    {
+      "title": "苏州成立南方文物建筑保护修缮技术培训基地",
+      "report": "reports/2026-12-28.html#item2",
+      "reportLabel": "2026-12-28 日报",
+      "sources": [
+        {
+          "name": "苏州市人民政府",
+          "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202612/46092e14034b47e3a6f7617b7892ba20.shtml"
+        }
+      ]
+    },
+    {
+      "title": "川渝共同揭晓九项年度重要考古发现",
+      "report": "reports/2026-12-28.html#item3",
+      "reportLabel": "2026-12-28 日报",
+      "sources": [
+        {
+          "name": "新华网重庆频道",
+          "url": "http://www.cq.xinhuanet.com/20261223/6098e284aaec4d6687fa9fc5c1a877c7/c.html"
+        }
+      ]
+    },
+    {
+      "title": "河北博物院与科威特伊斯兰珍宝馆合办莫卧儿宫廷展",
+      "report": "reports/2026-12-28.html#item4",
+      "reportLabel": "2026-12-28 日报",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/photo/20261227/dcb519f5b089447381993e55ae6ed0d8/c.html"
+        }
+      ]
+    },
+    {
+      "title": "农安县博物馆接收家族捐赠的辽代白瓷皮囊壶",
+      "report": "reports/2026-12-28.html#item5",
+      "reportLabel": "2026-12-28 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755321.shtml"
+        }
+      ]
+    },
+    {
+      "title": "温州博物馆将公众捐赠的靖康通宝补入宋钱展",
+      "report": "reports/2026-12-28.html#item6",
+      "reportLabel": "2026-12-28 日报",
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www3.xinhuanet.com/politics/20261226/c7a6610a40d141a4892d089f16279b2c/c.html"
+        }
+      ]
+    },
+    {
+      "title": "上海博物馆东馆阶段性延时至21时",
+      "report": "reports/2026-12-28.html#item7",
+      "reportLabel": "2026-12-28 日报",
+      "sources": [
+        {
+          "name": "上海博物馆",
+          "url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/en/service/visit-east"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34763099"
+        }
+      ]
+    },
+    {
+      "title": "文物行业3个团队、5名个人获国家级专业技能表彰",
+      "report": "reports/2026-12-28.html#item8",
+      "reportLabel": "2026-12-28 日报",
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/25/art_722_206592.html"
+        }
+      ]
+    },
+    {
+      "title": "国家海洋博物馆发布文创IP矩阵",
+      "report": "reports/2026-12-28.html#item9",
+      "reportLabel": "2026-12-28 日报",
+      "sources": [
+        {
+          "name": "天津市人民政府转载天津日报",
+          "url": "https://www.tj.gov.cn/sy/tjxw/202612/t20261227_7696306.html"
+        }
+      ]
+    },
+    {
+      "title": "中国美术馆莫朴艺术与文献展举行开幕式",
+      "report": "reports/2026-12-28.html#item10",
+      "reportLabel": "2026-12-28 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com/cul/2026/12-27/10755639.shtml"
+        }
+      ]
+    },
+    {
+      "title": "首都博物馆规划2027年跨区域借展，斯基泰与湘西文物纳入年度安排",
+      "report": "reports/2026-12-28.html#item11",
+      "reportLabel": "2026-12-28 日报",
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www3.xinhuanet.com/20261225/242da5002fd542d5b9381ced4bfbfb2b/c.html"
+        }
+      ]
+    },
+    {
+      "title": "中柬联合考古队公布拜林孔雀地遗址阶段性成果",
+      "report": "reports/2026-12-28.html#item12",
+      "reportLabel": "2026-12-28 日报",
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html"
+        },
+        {
+          "name": "新华社",
+          "url": "http://hb.xinhuanet.com/20261226/b40366e7e1d94fc19dc81a29473705eb/c.html"
+        }
+      ]
+    },
+    {
+      "title": "安徽省文化馆新馆与省非遗馆同步试运营",
+      "report": "reports/2026-12-29.html#item1",
+      "reportLabel": "2026-12-29 日报",
+      "sources": [
+        {
+          "name": "澎湃号·政务",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34771470"
+        }
+      ]
+    },
+    {
+      "title": "北京大运河博物馆排定石峁遗址专题展",
+      "report": "reports/2026-12-29.html#item2",
+      "reportLabel": "2026-12-29 日报",
+      "sources": [
+        {
+          "name": "首都博物馆（北京日报客户端）",
+          "url": "https://xinwen.bjd.com.cn/content/s6b30df3fe4b0e42f8f04a9a6.html"
+        },
+        {
+          "name": "北京市人民政府",
+          "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261223_5011600.html"
+        }
+      ]
+    },
+    {
+      "title": "湖北省博物馆发布音乐文物十年征集计划",
+      "report": "reports/2026-12-30.html#item1",
+      "reportLabel": "2026-12-30 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756745.shtml"
+        }
+      ]
+    },
+    {
+      "title": "良渚博物院以三国至隋唐玉器与类玉材料办展",
+      "report": "reports/2026-12-30.html#item2",
+      "reportLabel": "2026-12-30 日报",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/20261229/ab1cbfd9ba41421faec5a3b421237867/c.html"
+        }
+      ]
+    },
+    {
+      "title": "西班牙坎塔布里亚新考古博物馆启动展陈施工招标",
+      "report": "reports/2026-12-30.html#item5",
+      "reportLabel": "2026-12-30 日报",
+      "sources": [
+        {
+          "name": "埃菲社",
+          "url": "https://efe.com/agencia-efe-comunidad-cantabria/2026-12-28/el-nuevo-mupac-no-se-inaugurara-antes-de-otono-de-2028/"
+        }
+      ]
+    },
+    {
+      "title": "希腊公布古特涅亚两入口神庙的发掘成果",
+      "report": "reports/2026-12-30.html#item7",
+      "reportLabel": "2026-12-30 日报",
+      "sources": [
+        {
+          "name": "Archaeology Magazine",
+          "url": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/"
+        }
+      ]
+    },
+    {
+      "title": "国家文物局与中央网信办启动2027年度“博物馆里读中国”主题展览推介",
+      "report": "reports/2026-12-31.html#item1",
+      "reportLabel": "2026-12-31 日报",
+      "sources": [
+        {
+          "name": "国家文物局",
+          "url": "https://www.ncha.gov.cn/art/2026/12/28/art_2318_48815.html"
+        }
+      ]
+    },
+    {
+      "title": "《中国博物馆》连续第四次入编北大中文核心期刊",
+      "report": "reports/2026-12-31.html#item3",
+      "reportLabel": "2026-12-31 日报",
+      "sources": [
+        {
+          "name": "中国博物馆协会",
+          "url": "https://www.chinamuseum.org.cn/cma/detail.html?id=12&contentId=14898"
+        }
+      ]
+    },
+    {
+      "title": "首都博物馆开幕景德镇宋元青白瓷展",
+      "report": "reports/2026-12-31.html#item5",
+      "reportLabel": "2026-12-31 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757433.shtml"
+        }
+      ]
+    },
+    {
+      "title": "首博用永定河与古道串联丰台历史文化展",
+      "report": "reports/2026-12-31.html#item6",
+      "reportLabel": "2026-12-31 日报",
+      "sources": [
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757602.shtml"
+        }
+      ]
+    },
+    {
+      "title": "中国国家博物馆展出航天残骸与退役构件再创作艺术装置",
+      "report": "reports/2026-12-31.html#item7",
+      "reportLabel": "2026-12-31 日报",
+      "sources": [
+        {
+          "name": "中国国家博物馆",
+          "url": "https://www.chnmuseum.cn/zx/gbxw/202612/t20261229_284024.shtml"
+        }
+      ]
+    },
+    {
+      "title": "首届天府非遗双年展在成都博物馆开展",
+      "report": "reports/2026-12-31.html#item8",
+      "reportLabel": "2026-12-31 日报",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/culture/20261231/0fdf0f0ec4254d80851de4801c240a7c/c.html"
+        }
+      ]
+    },
+    {
+      "title": "陕西200余件秦汉文物赴俄罗斯国家历史博物馆展出",
+      "report": "reports/2026-12-31.html#item9",
+      "reportLabel": "2026-12-31 日报",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/20261230/2871b244e5b84f52836bcf220be5ab8c/c.html"
+        }
+      ]
+    }
+  ],
+  "qualityNotes": [
+    "周期统计以实际存在的日报为准；未覆盖日期不外推。",
+    "公开阶段回顾（部分覆盖）：缺少 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26 的日报。未覆盖不代表没有新闻。",
+    "候选账本只从 2026-08-29 起建立；本周期不展示候选发现量或采用率作为整期指标。",
+    "摘编/日报中的事件按日报收录条目统计，不等同于整个行业发生量。"
+  ],
+  "source": "日报档案与可回溯原始来源",
+  "editorial": {
+    "schema": "periodic-editorial-v1",
+    "editorialStatus": "final",
+    "type": "monthly",
+    "periodKey": "2026-12",
+    "oneLiner": "12月，本站仅有10天发刊、93条刊载资讯。子弹库帛书三卷全部归国与曾侯乙建鼓座无损CT研究成果公开，分别为流散文物集中保护研究和馆藏技术研究提供了新的基础；其余21天缺刊，本期为部分覆盖回顾，不代表全行业月度变化。",
+    "oneLinerSupportItemKeys": [
+      "2026-12-27#item1",
+      "2026-12-27#item3"
+    ],
+    "highlights": [
+      {
+        "itemKey": "2026-12-27#item1",
+        "periodRelevance": "12月26日，国家文物局宣布第一卷归国；实际运抵时间为11月11日。",
+        "whyImportant": "三卷帛书集中于国内保护研究体系，为残片记录、图文对读及先秦文献研究提供新的材料条件；归国是后续研究的起点。",
+        "impactLevel": "high",
+        "supportItemKeys": [
+          "2026-12-27#item1"
+        ]
+      },
+      {
+        "itemKey": "2026-12-27#item3",
+        "periodRelevance": "12月25日湖北省博物馆公开建鼓座三维数字化复原研究。",
+        "whyImportant": "加速器CT厘清42条龙和34个独立构件，使制作工艺的推断有可检视的结构依据；展厅呈现切片和模型，连接研究与解释。",
+        "impactLevel": "high",
+        "supportItemKeys": [
+          "2026-12-27#item3"
+        ]
+      },
+      {
+        "itemKey": "2026-12-20#item3",
+        "periodRelevance": "12月15日，全国文物执法督察和安全监管工作会议部署长城专项督察。",
+        "whyImportant": "督察把长城本体、历史风貌及地方责任纳入同一治理范围，为跨行政区域线性遗产的安全监管提出具体工作要求；落实情况需后续核实。",
+        "impactLevel": "high",
+        "supportItemKeys": [
+          "2026-12-20#item3"
+        ]
+      },
+      {
+        "itemKey": "2026-12-27#item11",
+        "periodRelevance": "12月22日，联合国教科文组织公布亚太文化遗产保护奖结果。",
+        "whyImportant": "评审同时考察场所理解、技术成就和可持续影响。获奖案例含历史城市小尺度修缮、古桥数字监测、工业滨水公共空间再利用，为不同遗产类型提供可比较的实践。",
+        "impactLevel": "high",
+        "supportItemKeys": [
+          "2026-12-27#item11"
+        ]
+      },
+      {
+        "itemKey": "2026-12-31#item9",
+        "periodRelevance": "12月29日俄罗斯国家历史博物馆开幕秦汉文物展。",
+        "whyImportant": "陕西十余家博物馆共同提供200余件展品，多数首次赴俄；跨馆组织使秦汉宗教、生活及历史得以组合阐释，而不局限于兵马俑单件展示。",
+        "impactLevel": "high",
+        "supportItemKeys": [
+          "2026-12-31#item9"
+        ]
+      }
+    ],
+    "sectionInsights": [
+      {
+        "topic": "政策与治理",
+        "insight": "长城专项督察强调全域治理及责任，东城区文物建筑开放利用导则征求意见涉及具体开放场景，说明治理需要把制度要求落实到遗产场所的管理规则。",
+        "supportItemKeys": [
+          "2026-12-20#item3",
+          "2026-12-21#item1"
+        ],
+        "itemKeys": [
+          "2026-12-20#item3",
+          "2026-12-21#item1"
+        ]
+      },
+      {
+        "topic": "考古与文物保护",
+        "insight": "帛书回归后开展保护研究；亚太保护奖中的库车历史街区和南京普塘桥案例分别体现小尺度渐进修复与传统材料结合数字记录。保护措施须依照材料及场所条件，而非套用单一技术。",
+        "supportItemKeys": [
+          "2026-12-27#item1",
+          "2026-12-27#item11"
+        ],
+        "itemKeys": [
+          "2026-12-27#item1",
+          "2026-12-27#item11"
+        ]
+      },
+      {
+        "topic": "博物馆与公共文化",
+        "insight": "国博的追索返还成果展通过具体文物阐释返还过程，首博青白瓷展则从器物组合解释宋元窑业发展。两者分别通过制度历史与生产贸易组织展览内容。",
+        "supportItemKeys": [
+          "2026-12-27#item2",
+          "2026-12-31#item5"
+        ],
+        "itemKeys": [
+          "2026-12-27#item2",
+          "2026-12-31#item5"
+        ]
+      },
+      {
+        "topic": "数字化与创新",
+        "insight": "建鼓座的CT数据使不可见结构成为可研究材料，天府非遗双年展的数字互动是面向公众的展示工具；两者各有业务目标，不能简单以技术数量评价。",
+        "supportItemKeys": [
+          "2026-12-27#item3",
+          "2026-12-31#item8"
+        ],
+        "itemKeys": [
+          "2026-12-27#item3",
+          "2026-12-31#item8"
+        ]
+      },
+      {
+        "topic": "国际与区域",
+        "insight": "俄罗斯秦汉展组织陕西多馆藏品，法国吉美博物馆古蜀展连接三星堆与金沙研究。馆际合作既涉及出借组织，也影响如何面向海外公众解释具体文明。",
+        "supportItemKeys": [
+          "2026-12-31#item9",
+          "2026-12-27#item7"
+        ],
+        "itemKeys": [
+          "2026-12-31#item9",
+          "2026-12-27#item7"
+        ]
+      },
+      {
+        "topic": "其他行业动态",
+        "insight": "12月样本同时覆盖古籍抢救性修复、专业技能表彰及机构展览运营，反映多条工作链路而非单一行业指标。",
+        "supportItemKeys": [
+          "2026-12-19#item3",
+          "2026-12-28#item8"
+        ],
+        "itemKeys": [
+          "2026-12-19#item3",
+          "2026-12-28#item8"
+        ]
+      }
+    ],
+    "digitalInsight": {
+      "text": "湖北省博物馆的建鼓座CT识别构件与连接痕迹，提供工艺研究和数字展示的共同基础。此前两馆对元青花四爱图梅瓶所做比较检测则服务于产地与技术判断。两项研究表明数字技术的专业价值取决于材料问题和可复核数据，不能据六条数字主题资讯推算行业普及率。",
+      "supportItemKeys": [
+        "2026-12-27#item3",
+        "2026-12-19#item2"
+      ],
+      "itemKeys": [
+        "2026-12-27#item3",
+        "2026-12-19#item2"
+      ]
+    },
+    "comparisonInsight": {
+      "text": "统计范围为12月1日至31日；实际发刊日期为9、19、20、21、22、27、28、29、30、31日，共10/31天、93条刊载资讯（52条国内、41条国际及区域），不是93个去重独立事件。缺刊21天不等于没有新闻，不能据此判断月环比或全行业趋势。1月1日日报不计入本月。",
+      "supportItemKeys": [
+        "2026-12-27#item1",
+        "2026-12-31#item9"
+      ]
+    },
+    "upcoming": []
+  },
+  "editorialStatus": "final"
+}

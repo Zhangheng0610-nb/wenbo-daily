@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T09:54:37.696806+08:00",
+  "generatedAt": "2027-01-02T09:42:26.290191+08:00",
   "items": [
     {
       "id": "job-20696ce0f48470",
@@ -30,60 +30,6 @@
       "url": "jobs.html?status=all#job-20696ce0f48470"
     },
     {
-      "id": "job-868ceb3001e915",
-      "kind": "jobs",
-      "institution": "中国丝绸博物馆",
-      "position": "社会教育岗位 1名",
-      "deadline": "2026-12-31 17:00（北京时间）",
-      "deadlineAt": "2026-12-31T17:00:00+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-868ceb3001e915",
-        "signature": "407e291c4845c559e9ef7880038b5192993d0eaf73f4aa123014b5b29f796846",
-        "checkedAt": "2026-12-30T09:18:06.443525+08:00",
-        "reviewAfter": "2027-01-02T09:18:06.443525+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413292544",
-        "method": "complete_recruitment_reprint_readback",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "第三方完整公告复载支持报名条件、截止与投递方式；未读取机构本轮原文，未确认实时名额，涉及个人材料请先向原单位确认。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-868ceb3001e915"
-    },
-    {
-      "id": "job-8e88179d36adc2",
-      "kind": "jobs",
-      "institution": "中国丝绸博物馆",
-      "position": "织造演示岗位 1名",
-      "deadline": "2026-12-31 17:00（北京时间）",
-      "deadlineAt": "2026-12-31T17:00:00+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-8e88179d36adc2",
-        "signature": "2121725d66fda815dbe222c2a55ed8cff29cfbb5b5bfe4cfedd44f4ec3576760",
-        "checkedAt": "2026-12-30T09:18:06.443525+08:00",
-        "reviewAfter": "2027-01-02T09:18:06.443525+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413292544",
-        "method": "complete_recruitment_reprint_readback",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "第三方完整公告复载支持报名条件、截止与投递方式；未读取机构本轮原文，未确认实时名额，涉及个人材料请先向原单位确认。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-8e88179d36adc2"
-    },
-    {
       "id": "job-05157d76756561",
       "kind": "jobs",
       "institution": "陕西省文物保护研究院（陕西省文物鉴定研究中心）",
@@ -111,6 +57,60 @@
       "url": "jobs.html?status=all#job-05157d76756561"
     },
     {
+      "id": "job-868ceb3001e915",
+      "kind": "jobs",
+      "institution": "中国丝绸博物馆",
+      "position": "社会教育岗位 1名",
+      "deadline": "2026-12-31 17:00（北京时间）",
+      "deadlineAt": "2026-12-31T17:00:00+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-868ceb3001e915",
+        "signature": "407e291c4845c559e9ef7880038b5192993d0eaf73f4aa123014b5b29f796846",
+        "checkedAt": "2026-12-30T09:18:06.443525+08:00",
+        "reviewAfter": "2027-01-02T09:18:06.443525+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413292544",
+        "method": "complete_recruitment_reprint_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "第三方完整公告复载支持报名条件、截止与投递方式；未读取机构本轮原文，未确认实时名额，涉及个人材料请先向原单位确认。",
+        "state": "stale",
+        "label": "核验记录已过复核期"
+      },
+      "url": "jobs.html?status=all#job-868ceb3001e915"
+    },
+    {
+      "id": "job-8e88179d36adc2",
+      "kind": "jobs",
+      "institution": "中国丝绸博物馆",
+      "position": "织造演示岗位 1名",
+      "deadline": "2026-12-31 17:00（北京时间）",
+      "deadlineAt": "2026-12-31T17:00:00+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-8e88179d36adc2",
+        "signature": "2121725d66fda815dbe222c2a55ed8cff29cfbb5b5bfe4cfedd44f4ec3576760",
+        "checkedAt": "2026-12-30T09:18:06.443525+08:00",
+        "reviewAfter": "2027-01-02T09:18:06.443525+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/exam-information-detail/471286413292544",
+        "method": "complete_recruitment_reprint_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "第三方完整公告复载支持报名条件、截止与投递方式；未读取机构本轮原文，未确认实时名额，涉及个人材料请先向原单位确认。",
+        "state": "stale",
+        "label": "核验记录已过复核期"
+      },
+      "url": "jobs.html?status=all#job-8e88179d36adc2"
+    },
+    {
       "id": "job-21e36bbb06d436",
       "kind": "jobs",
       "institution": "昭通市博物馆",
@@ -132,172 +132,10 @@
           "application"
         ],
         "note": "已读招聘详情及其登记表xlsx，核对报名日程、现场地址、材料及岗位。云南人才网复载与之相符。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
+        "state": "stale",
+        "label": "核验记录已过复核期"
       },
       "url": "jobs.html?status=all#job-21e36bbb06d436"
-    },
-    {
-      "id": "job-f7cff97724bfbe",
-      "kind": "jobs",
-      "institution": "石寨山考古遗址公园",
-      "position": "讲解员 2名",
-      "deadline": "计划至2026-12-31（额满即止，公告未注明线上截止时刻）",
-      "deadlineAt": "2026-12-31T23:59:59+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-f7cff97724bfbe",
-        "signature": "adac905a981177fad64452cccac228b41d90e3c76abe2aadb5a8c30c92a1eb11",
-        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
-        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/27/3648/470269983222784",
-        "method": "complete_recruitment_reprint_readback",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "粉笔C级正文载计划至12月31日，额满即止及现场、邮箱报名；未核到原机构当期实时余缺。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-f7cff97724bfbe"
-    },
-    {
-      "id": "job-3a92dfda7b887f",
-      "kind": "jobs",
-      "institution": "融美术馆",
-      "position": "助理策展人（学习）",
-      "deadline": "2026-12-31（公告未注明具体时刻）",
-      "deadlineAt": "2026-12-31T23:59:59+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-3a92dfda7b887f",
-        "signature": "4967ecae8a343b710a76e60f31b5e9b8770dd04d9bac74a5531631450c4b869e",
-        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
-        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
-        "method": "official_page_readback",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-3a92dfda7b887f"
-    },
-    {
-      "id": "job-758d14fd2f8a97",
-      "kind": "jobs",
-      "institution": "融美术馆",
-      "position": "藏品管理专员",
-      "deadline": "2026-12-31（公告未注明具体时刻）",
-      "deadlineAt": "2026-12-31T23:59:59+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-758d14fd2f8a97",
-        "signature": "a9005e1f53f13a16d0d220a5e0fc6e6d734e9e0d8b0b273b98f1a29853f0aa01",
-        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
-        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
-        "method": "official_page_readback",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-758d14fd2f8a97"
-    },
-    {
-      "id": "job-63de234195a580",
-      "kind": "jobs",
-      "institution": "融美术馆",
-      "position": "展览技术专员",
-      "deadline": "2026-12-31（公告未注明具体时刻）",
-      "deadlineAt": "2026-12-31T23:59:59+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-63de234195a580",
-        "signature": "c11fd6dacd7dadbada9ef6215b243c37efa739fa160fbeeaadf197c9c194cc9e",
-        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
-        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
-        "method": "official_page_readback",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-63de234195a580"
-    },
-    {
-      "id": "job-a2b9b20f7676a1",
-      "kind": "jobs",
-      "institution": "融美术馆",
-      "position": "内容编辑",
-      "deadline": "2026-12-31（公告未注明具体时刻）",
-      "deadlineAt": "2026-12-31T23:59:59+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-a2b9b20f7676a1",
-        "signature": "778489ff207c7d4a6863e0f96a36a8aab5e03d878291e698b715a7b22434af1e",
-        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
-        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
-        "method": "official_page_readback",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-a2b9b20f7676a1"
-    },
-    {
-      "id": "job-79c6d04f67911e",
-      "kind": "jobs",
-      "institution": "融美术馆",
-      "position": "市场推广",
-      "deadline": "2026-12-31（公告未注明具体时刻）",
-      "deadlineAt": "2026-12-31T23:59:59+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-79c6d04f67911e",
-        "signature": "a15a9051baa3bfa23d96be5db79b811110dee0a372474c5549f6b4e89bccd57a",
-        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
-        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
-        "method": "official_page_readback",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "jobs.html?status=all#job-79c6d04f67911e"
     },
     {
       "id": "job-e238b30128dc4c",
@@ -514,6 +352,168 @@
         "label": "核验记录已过复核期"
       },
       "url": "jobs.html?status=all#job-c6a48da6298c64"
+    },
+    {
+      "id": "job-f7cff97724bfbe",
+      "kind": "jobs",
+      "institution": "石寨山考古遗址公园",
+      "position": "讲解员 2名",
+      "deadline": "计划至2026-12-31（额满即止，公告未注明线上截止时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-f7cff97724bfbe",
+        "signature": "adac905a981177fad64452cccac228b41d90e3c76abe2aadb5a8c30c92a1eb11",
+        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/27/3648/470269983222784",
+        "method": "complete_recruitment_reprint_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "粉笔C级正文载计划至12月31日，额满即止及现场、邮箱报名；未核到原机构当期实时余缺。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-f7cff97724bfbe"
+    },
+    {
+      "id": "job-3a92dfda7b887f",
+      "kind": "jobs",
+      "institution": "融美术馆",
+      "position": "助理策展人（学习）",
+      "deadline": "2026-12-31（公告未注明具体时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-3a92dfda7b887f",
+        "signature": "4967ecae8a343b710a76e60f31b5e9b8770dd04d9bac74a5531631450c4b869e",
+        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+        "method": "official_page_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-3a92dfda7b887f"
+    },
+    {
+      "id": "job-758d14fd2f8a97",
+      "kind": "jobs",
+      "institution": "融美术馆",
+      "position": "藏品管理专员",
+      "deadline": "2026-12-31（公告未注明具体时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-758d14fd2f8a97",
+        "signature": "a9005e1f53f13a16d0d220a5e0fc6e6d734e9e0d8b0b273b98f1a29853f0aa01",
+        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+        "method": "official_page_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-758d14fd2f8a97"
+    },
+    {
+      "id": "job-63de234195a580",
+      "kind": "jobs",
+      "institution": "融美术馆",
+      "position": "展览技术专员",
+      "deadline": "2026-12-31（公告未注明具体时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-63de234195a580",
+        "signature": "c11fd6dacd7dadbada9ef6215b243c37efa739fa160fbeeaadf197c9c194cc9e",
+        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+        "method": "official_page_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-63de234195a580"
+    },
+    {
+      "id": "job-a2b9b20f7676a1",
+      "kind": "jobs",
+      "institution": "融美术馆",
+      "position": "内容编辑",
+      "deadline": "2026-12-31（公告未注明具体时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-a2b9b20f7676a1",
+        "signature": "778489ff207c7d4a6863e0f96a36a8aab5e03d878291e698b715a7b22434af1e",
+        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+        "method": "official_page_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-a2b9b20f7676a1"
+    },
+    {
+      "id": "job-79c6d04f67911e",
+      "kind": "jobs",
+      "institution": "融美术馆",
+      "position": "市场推广",
+      "deadline": "2026-12-31（公告未注明具体时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-79c6d04f67911e",
+        "signature": "a15a9051baa3bfa23d96be5db79b811110dee0a372474c5549f6b4e89bccd57a",
+        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.rongmuseumofart.org.cn/careers/",
+        "method": "official_page_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "本轮馆方官网招聘目录仍列该岗位、截止12月31日及招聘邮箱；未公布时刻或实时余缺。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "jobs.html?status=all#job-79c6d04f67911e"
     },
     {
       "id": "job-aa67e6b1ba43c9",
@@ -963,33 +963,6 @@
       "url": "jobs.html?status=all#job-133ffdd922a5b9"
     },
     {
-      "id": "job-2bba67645cfc7b",
-      "kind": "jobs",
-      "institution": "上海博物馆",
-      "position": "博士后研究人员 2 名",
-      "deadline": "2026-12-31 17:00（择优录取、额满为止，须核实时名额，以收件时间为准）",
-      "deadlineAt": "2026-12-31T17:00:00+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-2bba67645cfc7b",
-        "signature": "847e167360f19a2f7478061f13046f30a6ffaa022a67af76b0b6169222d91e11",
-        "checkedAt": "2026-12-28T01:44:00+00:00",
-        "reviewAfter": "2026-12-31T01:44:00+00:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.gaoxiaojob.com/job/detail/2288774.html",
-        "method": "public_web_extraction",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "高校人才网2026年8月4日2人招聘详情支持12月31日及邮寄、邮件双途径；同一轮另一复载注明17时，以收件时间、额满即止；未核实具体余量。",
-        "state": "stale",
-        "label": "核验记录已过复核期"
-      },
-      "url": "jobs.html?status=all#job-2bba67645cfc7b"
-    },
-    {
       "id": "job-b1d1da65f600d0",
       "kind": "jobs",
       "institution": "上海世界技能博物馆",
@@ -1209,6 +1182,33 @@
       "url": "jobs.html?status=all#job-8f6f7c34f49284"
     },
     {
+      "id": "job-2bba67645cfc7b",
+      "kind": "jobs",
+      "institution": "上海博物馆",
+      "position": "博士后研究人员 2 名",
+      "deadline": "2026-12-31 17:00（择优录取、额满为止，须核实时名额，以收件时间为准）",
+      "deadlineAt": "2026-12-31T17:00:00+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-2bba67645cfc7b",
+        "signature": "847e167360f19a2f7478061f13046f30a6ffaa022a67af76b0b6169222d91e11",
+        "checkedAt": "2026-12-28T01:44:00+00:00",
+        "reviewAfter": "2026-12-31T01:44:00+00:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.gaoxiaojob.com/job/detail/2288774.html",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "高校人才网2026年8月4日2人招聘详情支持12月31日及邮寄、邮件双途径；同一轮另一复载注明17时，以收件时间、额满即止；未核实具体余量。",
+        "state": "stale",
+        "label": "核验记录已过复核期"
+      },
+      "url": "jobs.html?status=all#job-2bba67645cfc7b"
+    },
+    {
       "id": "job-e8550570fa7d00",
       "kind": "jobs",
       "institution": "四川省文物考古研究院",
@@ -1269,33 +1269,6 @@
       "url": "jobs.html?status=all#job-a0d314c5b478f0"
     },
     {
-      "id": "job-a96a9f0aa26f31",
-      "kind": "jobs",
-      "institution": "📍 浙江思睿观通展览展示有限公司（浙大文创全资子公司）",
-      "position": "空间设计 / 平面设计 / 项目管理 各 1 名",
-      "deadline": "2026-12-31（相应岗位聘用落实即停止，资格合格者满3人后择机考评，名额待核）",
-      "deadlineAt": "2026-12-31T23:59:59+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-a96a9f0aa26f31",
-        "signature": "d82d0c5e8d8220228bfb67915809a459a68ad1a8cc4f214b2c7879016e852476",
-        "checkedAt": "2026-12-28T01:44:00+00:00",
-        "reviewAfter": "2026-12-31T01:44:00+00:00",
-        "outcome": "supported",
-        "sourceUrl": "https://fenbi.com/page/fenxiaozhaokaodetail/26/0/467173599631360",
-        "method": "public_web_extraction",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "粉笔复载支持三个岗位、12月31日前落实聘用即关闭、报名邮箱及材料；未核实实时空缺。",
-        "state": "stale",
-        "label": "核验记录已过复核期"
-      },
-      "url": "jobs.html?status=all#job-a96a9f0aa26f31"
-    },
-    {
       "id": "job-82a07cb60be173",
       "kind": "jobs",
       "institution": "📍 杭州访古迹文化发展有限公司",
@@ -1324,6 +1297,33 @@
         "label": "报名信息尚无逐项核验记录"
       },
       "url": "jobs.html?status=all#job-bfe0d528a16a2f"
+    },
+    {
+      "id": "job-a96a9f0aa26f31",
+      "kind": "jobs",
+      "institution": "📍 浙江思睿观通展览展示有限公司（浙大文创全资子公司）",
+      "position": "空间设计 / 平面设计 / 项目管理 各 1 名",
+      "deadline": "2026-12-31（相应岗位聘用落实即停止，资格合格者满3人后择机考评，名额待核）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-a96a9f0aa26f31",
+        "signature": "d82d0c5e8d8220228bfb67915809a459a68ad1a8cc4f214b2c7879016e852476",
+        "checkedAt": "2026-12-28T01:44:00+00:00",
+        "reviewAfter": "2026-12-31T01:44:00+00:00",
+        "outcome": "supported",
+        "sourceUrl": "https://fenbi.com/page/fenxiaozhaokaodetail/26/0/467173599631360",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "粉笔复载支持三个岗位、12月31日前落实聘用即关闭、报名邮箱及材料；未核实实时空缺。",
+        "state": "stale",
+        "label": "核验记录已过复核期"
+      },
+      "url": "jobs.html?status=all#job-a96a9f0aa26f31"
     },
     {
       "id": "job-a8ccbda9f8799a",
@@ -1461,8 +1461,8 @@
           "application"
         ],
         "note": "核对馆方招聘目录及岗位详情。未公布截止日期或实时空缺，详情列有投递邮箱。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
+        "state": "stale",
+        "label": "核验记录已过复核期"
       },
       "url": "intern.html?status=all#job-1ade2088266b9e"
     },
@@ -1488,8 +1488,8 @@
           "application"
         ],
         "note": "核对馆方招聘目录及岗位详情。未公布截止日期或实时空缺，详情列有投递邮箱。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
+        "state": "stale",
+        "label": "核验记录已过复核期"
       },
       "url": "intern.html?status=all#job-cf384cc776e701"
     },
@@ -1515,8 +1515,8 @@
           "application"
         ],
         "note": "核对馆方招聘目录及岗位详情。未公布截止日期或实时空缺，详情列有投递邮箱。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
+        "state": "stale",
+        "label": "核验记录已过复核期"
       },
       "url": "intern.html?status=all#job-c2f88b1db23f18"
     },
@@ -1542,8 +1542,8 @@
           "application"
         ],
         "note": "核对馆方招聘目录及岗位详情。未公布截止日期或实时空缺，详情列有投递邮箱。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
+        "state": "stale",
+        "label": "核验记录已过复核期"
       },
       "url": "intern.html?status=all#job-cd6af153f893b3"
     },
@@ -1569,8 +1569,8 @@
           "application"
         ],
         "note": "馆方官方页面支持常设申请说明及联系渠道，未公布本轮截止或剩余名额；不等于当前有空缺。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
+        "state": "stale",
+        "label": "核验记录已过复核期"
       },
       "url": "intern.html?status=all#job-f43fefd158ca48"
     },
@@ -1758,8 +1758,8 @@
           "application"
         ],
         "note": "馆方官方页面支持常设申请说明及联系渠道，未公布本轮截止或剩余名额；不等于当前有空缺。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
+        "state": "stale",
+        "label": "核验记录已过复核期"
       },
       "url": "intern.html?status=all#job-8b658a4248cae2"
     },
@@ -1785,91 +1785,10 @@
           "application"
         ],
         "note": "馆方官方页面支持常设申请说明及联系渠道，未公布本轮截止或剩余名额；不等于当前有空缺。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
+        "state": "stale",
+        "label": "核验记录已过复核期"
       },
       "url": "intern.html?status=all#job-90f7928c0d0e8f"
-    },
-    {
-      "id": "job-77013f8f41c7ff",
-      "kind": "intern",
-      "institution": "周恩来纪念馆",
-      "position": "海棠情志愿者",
-      "deadline": "2026-12-31（工作日现场报名09:00—11:00、14:00—17:00）",
-      "deadlineAt": "2026-12-31T23:59:59+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-77013f8f41c7ff",
-        "signature": "26e303f41a5a549357d4f456dcf0d987f29ed82285c9cabccda1865c51599fc9",
-        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
-        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
-        "outcome": "supported",
-        "sourceUrl": "https://zel.huaian.gov.cn/col/11780_866853/art/17934624/1793605952959Y0nyZEOd.html",
-        "method": "official_page_readback",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "原机构公告支持12月31日工作日现场报名时段、网上报名邮箱；未核实时余量。",
-        "state": "recent",
-        "label": "报名窗口与入口已核对"
-      },
-      "url": "intern.html?status=all#job-77013f8f41c7ff"
-    },
-    {
-      "id": "job-9c8d1783bf7d23",
-      "kind": "intern",
-      "institution": "南京中国科举博物馆",
-      "position": "研究部志愿者 2名（11月新轮次）",
-      "deadline": "2026-12-31（未注明时刻）",
-      "deadlineAt": "2026-12-31T23:59:59+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-9c8d1783bf7d23",
-        "signature": "fcff1eddbfcee5ebed39c1f2401ac368d1877a02c34ba4e7e93bb66b512b27f2",
-        "checkedAt": "2026-12-28T01:44:00+00:00",
-        "reviewAfter": "2026-12-31T01:44:00+00:00",
-        "outcome": "supported",
-        "sourceUrl": "https://www.sina.cn/news/detail/5364375852679527.html",
-        "method": "public_web_extraction",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "馆方认证微博11月12日原始发布，支持12月31日截止、邮箱及2名研究志愿岗位；非8月份旧轮次，未核实时余量。",
-        "state": "stale",
-        "label": "核验记录已过复核期"
-      },
-      "url": "intern.html?status=all#job-9c8d1783bf7d23"
-    },
-    {
-      "id": "job-3e0b50d02a5756",
-      "kind": "intern",
-      "institution": "安徽博物院",
-      "position": "成人志愿者（讲解／公共区域服务）",
-      "deadline": "2026-12-31（未注明时刻）",
-      "deadlineAt": "2026-12-31T23:59:59+08:00",
-      "opensAt": null,
-      "timeStatus": "open",
-      "evidence": {
-        "jobId": "job-3e0b50d02a5756",
-        "signature": "dbb070ce0e5ed3c46e81430003632036cd6eeda9fcf4716e3e8e580ca3b46e6f",
-        "checkedAt": "2026-12-28T01:44:00+00:00",
-        "reviewAfter": "2026-12-31T01:44:00+00:00",
-        "outcome": "supported",
-        "sourceUrl": "https://anhui.gemu.cn/zhaokao/158159.html",
-        "method": "public_web_extraction",
-        "fields": [
-          "deadline",
-          "application"
-        ],
-        "note": "C级完整招聘复载支持12月31日截止、报名表和投递邮箱，列有原官网公告及附件入口；原官网未能读取，不代表仍有名额。",
-        "state": "stale",
-        "label": "核验记录已过复核期"
-      },
-      "url": "intern.html?status=all#job-3e0b50d02a5756"
     },
     {
       "id": "job-1c620389a6893a",
@@ -1951,6 +1870,87 @@
         "label": "核验记录已过复核期"
       },
       "url": "intern.html?status=all#job-994f0ed7608ade"
+    },
+    {
+      "id": "job-77013f8f41c7ff",
+      "kind": "intern",
+      "institution": "周恩来纪念馆",
+      "position": "海棠情志愿者",
+      "deadline": "2026-12-31（工作日现场报名09:00—11:00、14:00—17:00）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-77013f8f41c7ff",
+        "signature": "26e303f41a5a549357d4f456dcf0d987f29ed82285c9cabccda1865c51599fc9",
+        "checkedAt": "2026-12-31T09:48:40.142321+08:00",
+        "reviewAfter": "2027-01-03T09:48:40.142321+08:00",
+        "outcome": "supported",
+        "sourceUrl": "https://zel.huaian.gov.cn/col/11780_866853/art/17934624/1793605952959Y0nyZEOd.html",
+        "method": "official_page_readback",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "原机构公告支持12月31日工作日现场报名时段、网上报名邮箱；未核实时余量。",
+        "state": "recent",
+        "label": "报名窗口与入口已核对"
+      },
+      "url": "intern.html?status=all#job-77013f8f41c7ff"
+    },
+    {
+      "id": "job-9c8d1783bf7d23",
+      "kind": "intern",
+      "institution": "南京中国科举博物馆",
+      "position": "研究部志愿者 2名（11月新轮次）",
+      "deadline": "2026-12-31（未注明时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-9c8d1783bf7d23",
+        "signature": "fcff1eddbfcee5ebed39c1f2401ac368d1877a02c34ba4e7e93bb66b512b27f2",
+        "checkedAt": "2026-12-28T01:44:00+00:00",
+        "reviewAfter": "2026-12-31T01:44:00+00:00",
+        "outcome": "supported",
+        "sourceUrl": "https://www.sina.cn/news/detail/5364375852679527.html",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "馆方认证微博11月12日原始发布，支持12月31日截止、邮箱及2名研究志愿岗位；非8月份旧轮次，未核实时余量。",
+        "state": "stale",
+        "label": "核验记录已过复核期"
+      },
+      "url": "intern.html?status=all#job-9c8d1783bf7d23"
+    },
+    {
+      "id": "job-3e0b50d02a5756",
+      "kind": "intern",
+      "institution": "安徽博物院",
+      "position": "成人志愿者（讲解／公共区域服务）",
+      "deadline": "2026-12-31（未注明时刻）",
+      "deadlineAt": "2026-12-31T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "closed",
+      "evidence": {
+        "jobId": "job-3e0b50d02a5756",
+        "signature": "dbb070ce0e5ed3c46e81430003632036cd6eeda9fcf4716e3e8e580ca3b46e6f",
+        "checkedAt": "2026-12-28T01:44:00+00:00",
+        "reviewAfter": "2026-12-31T01:44:00+00:00",
+        "outcome": "supported",
+        "sourceUrl": "https://anhui.gemu.cn/zhaokao/158159.html",
+        "method": "public_web_extraction",
+        "fields": [
+          "deadline",
+          "application"
+        ],
+        "note": "C级完整招聘复载支持12月31日截止、报名表和投递邮箱，列有原官网公告及附件入口；原官网未能读取，不代表仍有名额。",
+        "state": "stale",
+        "label": "核验记录已过复核期"
+      },
+      "url": "intern.html?status=all#job-3e0b50d02a5756"
     },
     {
       "id": "job-a84c863f50d194",
@@ -2472,15 +2472,12 @@
     }
   ],
   "reviewQueue": [
-    "job-2bba67645cfc7b",
-    "job-a96a9f0aa26f31",
-    "job-9c8d1783bf7d23",
-    "job-3e0b50d02a5756",
     "job-98555e52023a21",
     "job-652dda22854cbb",
     "job-5aa180a6589d94",
     "job-c4333166f89331",
     "job-bca2b66249cdca",
+    "job-21e36bbb06d436",
     "job-1c620389a6893a",
     "job-9078bf00070a92",
     "job-aa67e6b1ba43c9",
@@ -2502,6 +2499,13 @@
     "job-8cdff02483b43c",
     "job-985e628e8bc99c",
     "job-0c4e1b024b290c",
+    "job-1ade2088266b9e",
+    "job-cf384cc776e701",
+    "job-c2f88b1db23f18",
+    "job-cd6af153f893b3",
+    "job-f43fefd158ca48",
+    "job-8b658a4248cae2",
+    "job-90f7928c0d0e8f",
     "job-a84c863f50d194",
     "job-cabcc5af4a34c4",
     "job-032d0cd11cda4b",
@@ -2526,7 +2530,7 @@
   ],
   "counts": {
     "total": 115,
-    "recentEvidence": 21,
-    "reviewNeeded": 51
+    "recentEvidence": 11,
+    "reviewNeeded": 55
   }
 }
