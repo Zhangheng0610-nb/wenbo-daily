@@ -1,0 +1,141 @@
+{
+ "version": 1,
+ "date": "2027-01-02",
+ "checkedAt": "2027-01-02T09:42:42+08:00",
+ "scanMode": "incremental",
+ "scanWindow": {
+  "start": "2026-12-20",
+  "end": "2027-01-02"
+ },
+ "sourceColumn": 722,
+ "paginationPagesChecked": 1,
+ "sourcePagesChecked": 20,
+ "sourcePagesNew": 4,
+ "contentItemsNew": 4,
+ "duplicatesSkipped": 3,
+ "fetchFailed": 0,
+ "parseFailed": 0,
+ "status": "scan_success_with_update",
+ "note": "",
+ "ordinaryBodyChecks": [
+  {
+   "url": "/art/2027/1/1/art_722_206710.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 3966,
+   "titleMatched": false,
+   "bodySha256": "f77fbd803994ec2cd86df9d865b78b218c14eabd19e2c87f463850d02bdcbe2a"
+  },
+  {
+   "url": "/art/2027/1/1/art_722_206708.html",
+   "status": "matched",
+   "bodyCharacters": 990,
+   "titleMatched": false,
+   "bodySha256": "3b4979fc41d649e25f49a1aaf4c24a9d174d4df93b85c5ff0691c12171346b94"
+  },
+  {
+   "url": "/art/2027/1/1/art_722_206706.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 8,
+   "titleMatched": false,
+   "bodySha256": "9665ae469b808ab6824be8a8d89048fc129536f99cc5842dca34cb530bfe09a2"
+  },
+  {
+   "url": "/art/2026/12/31/art_722_206683.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 528,
+   "titleMatched": false,
+   "bodySha256": "d9f43e9cfc7b212dff5e8c22cd6fde9af4ffd640026c4e73ebae453112666931"
+  },
+  {
+   "url": "/art/2026/12/31/art_722_206681.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 1691,
+   "titleMatched": false,
+   "bodySha256": "d3e00c104cf7b8d09303a2da74778ed2e465bd777945318b9a2205167f7b85f5"
+  },
+  {
+   "url": "/art/2026/12/31/art_722_206679.html",
+   "status": "matched",
+   "bodyCharacters": 2388,
+   "titleMatched": false,
+   "bodySha256": "cace3eb390f73dbed10be103af345ce1805de5eeb67146df9842d483593dc2cf"
+  },
+  {
+   "url": "/art/2026/12/31/art_722_206677.html",
+   "status": "matched",
+   "bodyCharacters": 3432,
+   "titleMatched": false,
+   "bodySha256": "922b4b2b15322914e40e627fa796c43d6b54c850777130a394ca505a8f068cf2"
+  },
+  {
+   "url": "/art/2026/12/31/art_722_206675.html",
+   "status": "matched",
+   "bodyCharacters": 737,
+   "titleMatched": false,
+   "bodySha256": "03a2f4e429e9c6b1aa5701c280c66aa14d69fe81158cd372b8cfd1a0ee29b705"
+  },
+  {
+   "url": "/art/2026/12/30/art_722_206673.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 151,
+   "titleMatched": false,
+   "bodySha256": "c4adc12402216cd89b0ddf676ad22698d0d4053b08110daae70beb819495cf01"
+  },
+  {
+   "url": "/art/2026/12/30/art_722_206671.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 3135,
+   "titleMatched": false,
+   "bodySha256": "4bf9de364e463a7163b411eda48d19c215a92586ccb228b952fca2a211732abd"
+  },
+  {
+   "url": "/art/2026/12/29/art_722_206653.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 3295,
+   "titleMatched": false,
+   "bodySha256": "ae6ea1a6b6d14e16e72f06d139ce2499d8953619fc4b6fc362b5c597780ba1c3"
+  },
+  {
+   "url": "/art/2026/12/26/art_722_206617.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 712,
+   "titleMatched": false,
+   "bodySha256": "f24e2ddca491a41ce2a9582adcddca00813c1d0e757c117e62fcf2e9836c693d"
+  },
+  {
+   "url": "/art/2026/12/25/art_722_206594.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 543,
+   "titleMatched": false,
+   "bodySha256": "35367782d106e285a80835f76f74704d6e15b11e2603e97abd17585f849328d0"
+  },
+  {
+   "url": "/art/2026/12/25/art_722_206592.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 70,
+   "titleMatched": false,
+   "bodySha256": "132bb399379c41e65bd1a3e6321dd758b4aabb77ade97f61c151ac5bf073ca15"
+  },
+  {
+   "url": "/art/2026/12/24/art_722_206584.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 389,
+   "titleMatched": false,
+   "bodySha256": "3a29cd3656e213bf5f3317c4bb4dede188a2009726d071ba23417f91ae56cac4"
+  },
+  {
+   "url": "/art/2026/12/21/art_722_206548.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 4646,
+   "titleMatched": false,
+   "bodySha256": "b4eb604a822f24bb1d24d4f05f368e5301ffda0384fa5faafc4a2a4d0f5aeb3f"
+  },
+  {
+   "url": "/art/2026/12/20/art_722_206512.html",
+   "status": "no_digital_signal",
+   "bodyCharacters": 995,
+   "titleMatched": false,
+   "bodySha256": "6f69718b2e16708b29b7b62636f915d8e536fab6deb279a64deccc959b192be1"
+  }
+ ]
+}

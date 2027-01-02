@@ -278,6 +278,68 @@
       "observationDate": "2026-12-31"
     },
     {
+      "recordId": "operational-20261230-ncha-0021-22206673html",
+      "date": "2026-12-30",
+      "title": "“中华文明探源和文物保护利用科技创新”重点专项2026年度项目申报指南发布",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/30/art_722_206673.html"
+        }
+      ],
+      "scope": "national",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "national",
+      "locationConfidence": 0.85,
+      "themes": [
+        "文物保护",
+        "文化遗产",
+        "政策行业"
+      ],
+      "tags": [
+        "文物保护",
+        "文化遗产",
+        "政策行业"
+      ],
+      "impact": 60,
+      "selectedForDaily": true,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20261230-ncha-0020-22206671html",
+      "date": "2026-12-30",
+      "title": "“景德镇手工瓷业遗存”“中餐”申遗成功入选新华社2026年国内十大新闻",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/30/art_722_206671.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
       "recordId": "operational-20261230-xinhua-wenbo-0032-1d94c6bchtml",
       "date": "2026-12-30",
       "title": "看展｜探秘建在矿上的黄金博物馆",

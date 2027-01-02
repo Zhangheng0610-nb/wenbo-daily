@@ -1,0 +1,2467 @@
+{
+  "schema": "daily-editorial-replay-v1",
+  "date": "2027-01-02",
+  "runType": "same_day_editorial_review",
+  "revisionType": "same_day_editorial_revision",
+  "replayedAt": "2027-01-02T09:45:26+08:00",
+  "replayCutoff": "2027-01-02T09:45:26+08:00",
+  "baseDiscoveryAuditPath": "content/发现/2027-01-02.json",
+  "baseDiscoveryAuditHashMode": "raw",
+  "baseDiscoveryAuditSha256": "b9447e8be4f689adbd3c734b1bb10af39e2c78a4cb10f8cc75c16f873ba05b89",
+  "discoveryAuditUnchanged": true,
+  "queryAudits": [
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.thepaper.cn/newsDetail_forward_34825384",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.shanghai.gov.cn/nw4411/20270101/5088929c142f4175aac98c99d039f391.html",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.ncha.gov.cn/art/2026/12/30/art_722_206673.html",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.pingliang.gov.cn/zfxxgk/fdzdgknr/qtfdxx/xwfb/art/2026/art_a3d75f8a9cd246d0b873fa4568e5ac6c.html",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.beijing.gov.cn/hudong/gfxwjzj/zjxx/202612/t20261231_5032188.html",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.weihai.gov.cn/art/2026/11/30/art_103244_34231.html",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:http://tibet.news.cn/20270101/dbb7b2d7b5144516b8d2f3ffda5a56f3/c.html",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.nlc.cn/nmcb/gonggao/20261231_2655777.shtml",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261231_5030844.html",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.chinanews.com/tp/2027/01-01/10758760.shtml",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.lsszq.gov.cn/szq/bmdt/884509698805893.shtml",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.chinanews.com.cn/cul/2026/12-31/10758157.shtml",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://xinwen.bjd.com.cn/content/s6b362cb9e4b0e42f8f04d996.html",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    },
+    {
+      "queryFamily": "supplemental_source_review",
+      "actualQuery": "open:https://www.lincolnshire.gov.uk/news/article/3108/bringing-you-closer-to-lincolnshire-s-past-museum-enters-final-stage-of-transformation",
+      "executedAt": "2027-01-02T09:45:26+08:00",
+      "backend": "project-http-article-read",
+      "success": true,
+      "returnedResultCount": 1,
+      "acceptedRawCount": 1
+    }
+  ],
+  "supplementalDiscoveryRecords": [
+    {
+      "title": "上海修订文物保护条例，明确考古前置与馆藏管理",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34825384",
+      "publishedDate": "2026-12-31",
+      "scope": "domestic",
+      "discoveredVia": "direct_source_review"
+    },
+    {
+      "title": "国家重点研发计划文物保护与文明探源专项发布申报指南",
+      "url": "https://www.ncha.gov.cn/art/2026/12/30/art_722_206673.html",
+      "publishedDate": "2026-12-30",
+      "scope": "domestic",
+      "discoveredVia": "direct_source_review"
+    },
+    {
+      "title": "平凉崆峒山古建筑保护条例正式施行",
+      "url": "https://www.pingliang.gov.cn/zfxxgk/fdzdgknr/qtfdxx/xwfb/art/2026/art_a3d75f8a9cd246d0b873fa4568e5ac6c.html",
+      "publishedDate": "2026-12-29",
+      "scope": "domestic",
+      "discoveredVia": "direct_source_review"
+    },
+    {
+      "title": "京津冀文物建筑勘察设计文件编制规范公开征求意见",
+      "url": "https://www.beijing.gov.cn/hudong/gfxwjzj/zjxx/202612/t20261231_5032188.html",
+      "publishedDate": "2026-12-31",
+      "scope": "domestic",
+      "discoveredVia": "direct_source_review"
+    },
+    {
+      "title": "威海文物保护管理新办法元旦实施",
+      "url": "https://www.weihai.gov.cn/art/2026/11/30/art_103244_34231.html",
+      "publishedDate": "2026-11-30",
+      "scope": "domestic",
+      "discoveredVia": "direct_source_review"
+    },
+    {
+      "title": "西藏公布城乡历史文化遗产保护阶段投入与下一步安排",
+      "url": "http://tibet.news.cn/20270101/dbb7b2d7b5144516b8d2f3ffda5a56f3/c.html",
+      "publishedDate": "2027-01-01",
+      "scope": "domestic",
+      "discoveredVia": "direct_source_review"
+    },
+    {
+      "title": "国家典籍博物馆样式雷建筑图档专题展开始预展",
+      "url": "https://www.nlc.cn/nmcb/gonggao/20261231_2655777.shtml",
+      "publishedDate": "2026-12-30",
+      "scope": "domestic",
+      "discoveredVia": "direct_source_review"
+    },
+    {
+      "title": "乐山市博物馆焕新开馆并推出长城文化主题展",
+      "url": "https://www.chinanews.com/tp/2027/01-01/10758760.shtml",
+      "publishedDate": "2027-01-01",
+      "scope": "domestic",
+      "discoveredVia": "direct_source_review"
+    },
+    {
+      "title": "内蒙古博物院以数字复原与借展文物呈现阿尔寨石窟",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758157.shtml",
+      "publishedDate": "2026-12-31",
+      "scope": "domestic",
+      "discoveredVia": "direct_source_review"
+    },
+    {
+      "title": "北京大葆台遗址博物馆以日常陶器阐释汉代生活",
+      "url": "https://xinwen.bjd.com.cn/content/s6b362cb9e4b0e42f8f04d996.html",
+      "publishedDate": "2026-12-31",
+      "scope": "domestic",
+      "discoveredVia": "direct_source_review"
+    },
+    {
+      "title": "英国林肯博物馆考古展厅改造进入最后阶段",
+      "url": "https://www.lincolnshire.gov.uk/news/article/3108/bringing-you-closer-to-lincolnshire-s-past-museum-enters-final-stage-of-transformation",
+      "publishedDate": "2026-12-30",
+      "scope": "international",
+      "discoveredVia": "direct_source_review"
+    }
+  ],
+  "highAndMediumPriorityReview": [
+    {
+      "eventId": "event-527aded75a59",
+      "title": "助力古城申遗 留住烟火文脉 新修订的《潮州市历史文化名城保护条例》正式施行",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41TExXcXlldFhKcmVEVURVZWZMVzZFaFdzVVVac1BFT01QYlJKLXlXeko5MVNKdVZQMllHRllza1d5N2xMS2dobUlKWGtkUVd5bDlVNm5wUGt0dmpoWENZU1VXWnRvMURDWndnQ0VaZw?oc=5",
+      "queue": "highPriorityEvidenceQueue",
+      "reviewDecision": "rejected",
+      "reviewReason": "旧条例9月1日实施，重复报道。"
+    },
+    {
+      "eventId": "event-adb7b9a25b4d",
+      "title": "北京市文物局关于对京津冀区域协同地方标准《文物建筑勘察设计文件编制规范（征求意见稿）》征求意见的通知 - 北京市文物局",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHU4VDZtM0laX0JhX3NNUHJHSXJvTmhlOThwQUtoNlB5WHNTVjJ0UEtLZ2h6aHpfUHNBZmR1eXk2WXU1U3YzSVQ2ZWthX24wUE44VFN3SlJnSGY3TzV6eHgwR2JNR3pkclhwWjlUaUxlSmthYy15OWFyZlcwNEp5SnZB?oc=5",
+      "queue": "highPriorityEvidenceQueue",
+      "reviewDecision": "selected",
+      "reviewReason": "北京市文物局原文证实12月31日征求意见。"
+    },
+    {
+      "eventId": "event-500dfdeeec4c",
+      "title": "Michigan Arts and Culture Council awards Saginaw museum $15K grant - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN2EyZVIwdkdoaGJFMEhmamdLVlM3SmN4b2JLdTQxVTJNNWdTOVA0Q1p6MmNYM3ktSkM1RUFvVzVHNUhTczM1dG0yZVd2TEpzTW1laFNKMlV6RzF1NUVISE9PWFZhT0RCOEFGUlVBNWVKUV9oQV9yNnBMQTFFY3NtQnpCU1c2Nm9ZS3RnNXFRamt2NVUtWHAyM2FvX2djTVM3Z1psbWE2MkFPRWNHdlVULThhak9HeHNMZ2c?oc=5",
+      "queue": "highPriorityEvidenceQueue",
+      "reviewDecision": "deferred",
+      "reviewReason": "未获得资助机构正式新决定原文。"
+    },
+    {
+      "eventId": "event-13df18bd3567",
+      "title": "Israel Cut Museum Funding Over Low Visits Despite Post-Oct. 7 Restrictions - Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSHpUU1B4UWd1ZXFVVC00LUdjN3NTSVNUZ0Y1WWpxdTBLUXpULV9fSUQ5TDhDbUw4VHFfZ05IX3ZkR3IxTDNZbGVTelMxSlJoYlRUNzRuT09WUGd4eWlOeHMzRVRINnNhM3phQkFxcGloREVBRWRCQUxTQTlBaFlQZWxlY2ZKY0IybjhGYjg4UDNLRklhYVpTUTBlU1JrOE9Mb1RpV0JBOF9VdFBGTE1LM1pyamZoSFkzWWRGSDRvNnRLeldpZHl4MFQ2OFc5RGtISzAxZ3dMRzFGc19IVzFaa1J6MWktUzlqMHdLbVNWTERSaEhUTXhEbjVfVmJOZWlWaTZ1dklPbEc?oc=5",
+      "queue": "highPriorityEvidenceQueue",
+      "reviewDecision": "deferred",
+      "reviewReason": "未核资助决定原文，敏感事实不凭摘要发布。"
+    },
+    {
+      "eventId": "event-eadb5cd644f8",
+      "title": "Smithsonian appoints interim secretary amid mounting pressure from Trump admin on exhibits - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU1FtanZwdUdZMVJ3WmFOaVZob001bDFVYjY4Qm5vNTVycUxJaW5zTmtkS2dPQkVvazZHblp3dGprTHpwaDU3b05FaG1Kdy1aYUxXbmR1VHZ5R0lna285SzdneHU3cWZkVXRUaWNTNThsMU5NZ1FGX010MVJxaFI3cU45VUtMQnJiODZqWTVVUVNYMmlUaWNMeVUyQ3RHUXBMaEhuQW9Tb3lfTDg4NGZIOXQzblVHd9IBuwFBVV95cUxOTnI4c19XQzJCa0JNOXIwMlJYRGZaSDVuMnNnMHNNdEZjRXkxWFpYdWpfbnEtbjFZdXlxdVV4VTg2eEprWnF5aEd6Njh1djdMZ1ByUUhtUzBMNlNqNG95UU1xTE5BY2xQaFVJSGR6WS03WUdRQ0FJOUx1bFpxNTh1cm0wVHdIVVFqNG1vYUoxTzZkMVB2OUpEUVk1UGpQTFNqOTQ0ejMyTDFveUxHUDdlcGMtSmZWRDZOTHAw?oc=5",
+      "queue": "highPriorityEvidenceQueue",
+      "reviewDecision": "rejected",
+      "reviewReason": "史密森代理秘书长已刊。"
+    },
+    {
+      "eventId": "event-57e0b4a675b7",
+      "title": "上海修订文物保护条例，推动文物系统性、整体性保护",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtaUZWbkpuYlczM1VYUTIxMlRBU29WT2NZVkNBUWQwbXVpRzRyMTNNcXRhc2NLN0k4aU5SMmRITzl6QjlZVmlCckk1eldhRmFwOW5HVW1CMTlXdjhSdXZuWA?oc=5",
+      "queue": "highPriorityEvidenceQueue",
+      "reviewDecision": "selected",
+      "reviewReason": "上海政府门户1月1日确认通过，媒体具名说明。"
+    },
+    {
+      "eventId": "event-a78ed03f5b98",
+      "title": "Smithsonian Secretary Lonnie Bunch resigns amid attacks from Trump administration - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU1JBN2liWnJRbVNMVkFMZVpBeW9oQVg5dk1JWHRFWDZlT2lBQi1vZXdwa3F6UFhmbGNLNnVuODFSa25ubHg0ZTdjY09ZOVM0QUhkVFBadmtMRjlrbm44emd0OUFRWmdUOUY0aExlWFVXdjBuQlpXTlhNUEoyQlRUYjVmQ1lGU3hfb2R5ZWZ3a2tTSmVWUEoyR18ySU54R0J1YXVOQ0Vn0gGrAUFVX3lxTE84T19Ed0x5SFdmd2hNS2d4YzZFY09VbFhSMXBaclE5MFZCYWpwM3RYYWRodjFoT3h6dEpHSmFLcHpOd2RVeW5uUEZBNllUUGFBLUdtSlpLN09ERTlGaUZIRTdzclk3dEM3TXBwQ0x6M3diR1BraHpHRlp3SExaV2FWUlNjV2JTNFB2ZXBsek1tNEJ5NVUtbWlmeURzZ2R5UjNreVBGU2Z0U0FfOA?oc=5",
+      "queue": "highPriorityEvidenceQueue",
+      "reviewDecision": "rejected",
+      "reviewReason": "此前辞任消息重复。"
+    },
+    {
+      "eventId": "event-b8d9c8be5ae6",
+      "title": "南方文物建筑保护修缮技术培训基地在苏州成立",
+      "url": "http://www.ncha.gov.cn/art/2026/12/27/art_722_206622.html",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "rejected",
+      "reviewReason": "12月28日已刊苏州培训基地。"
+    },
+    {
+      "eventId": "event-15688f551288",
+      "title": "顺济桥遗址保护进行中，完工后规划步行游览动线",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85T3Z4V2dQQ0hFV2NlYWlMZHIzS29nZUpOWnJMR1F5T19YaFFxUU0yeWlOSXFIcFVBelVxNlFtbTgxWElfOGd3TU1pOHI?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "deferred",
+      "reviewReason": "未核正式保护进度节点和原始公告。"
+    },
+    {
+      "eventId": "event-4a93dfba4acc",
+      "title": "British Museum leaders address donor ethics amid funding controversies - The Art Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzQzb3MtbE0yS09sSnM1S25TMTRJNDlHRFZTRkpCM1RVLXVQRFZBV1EtTXNTOVdLNjBzdkdraEd4RjUtLWV1RjNkbllpWnZDdlRlb1pMeEFZNUg1Q2F1dlh4NmtpTkdvYm1LQndyMDBZcEFBSF9zdHhmanBoU3lYMlVOV0d2bDdCTlBwdzVyMGxUdldUT3Y3MXBVQzRjZWY3V05Fd0ZDVWhtdnZ1STBkR0ZtMA?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "rejected",
+      "reviewReason": "采访未见具体捐赠决策。"
+    },
+    {
+      "eventId": "event-8ac6d97a2a75",
+      "title": "As Trump administration runs roughshod over Smithsonian, even Mark Twain would get canceled - News From The States",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSGFqTmhxWkVYUXNmOHZGMUdtZEwzMUE0T1BOUzJxUmdaTzZkWUVYQ0k2RDVhVHJlYndQXy1haEstdkFzTXJ6VmloNEc5bUVRVVFyM0kxSTZBUzV5eWgtZTVlaWcwSHZUNWVDVEtWaVBkRC0wTlNuRFJoRkZOY3ZjM0NWeEFfWnFCSXNsUm5ZOVBqaFVXN2UtOFVfbjFJTVBzOUd2Y0dhOEk5bkxMUkx4VFdxNkxCY2xUYUZ3ZW1WVFJWckM5OWxERg?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "rejected",
+      "reviewReason": "评论文章，非实际新机构行动。"
+    },
+    {
+      "eventId": "event-9095bc69b8c3",
+      "title": "《平凉崆峒山古建筑保护条例》颁布实施新闻发布会实录（文+图）",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xc284MVRSYmlncXBpR2w1d3JwQVdtbEJJb0x4UzNNZGtkeG1jeTl4MklxV1hWd1VXYVZuVmJLSV95cDR5LXo1dDh6Uld0Mk9NOFZmT0pB?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "selected",
+      "reviewReason": "发布会明确2027年1月1日生效。"
+    },
+    {
+      "eventId": "event-a6f35a3b6944",
+      "title": "Kuvempu Foundation Gets Rs 1 Crore Yearly Grant; Kalakshetra, Museum Backed - The Bengaluru Live",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTU9mWG1mRTd4eUlKWmRQeVpFYTJhaXdGVUJqb0tCeGY0NDNLVm5lc2FBZGtfZG9ubDE5aEFVMjAxLThKd2VNM1VPSFRJcjhrSGdxbC1WYzJyazkyek5ISXNfVkpMbWtFRXhqRHdpZ3J1THRmTTNuUXg2WXNuVE9hdkNwd2dvc0xGaVp1cERKendvdEd6XzYxR043LTZEREM0TDliSnVjVl9sanJxajlKZlNZUGdySW1DRFAzUnRfeUZhOHk0N3c?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "deferred",
+      "reviewReason": "未核印度基金正式拨款文件。"
+    },
+    {
+      "eventId": "event-39f90af737dd",
+      "title": "故宫文化博物馆馆长吴志华卸任在即 细说五年「从零到一」文化路",
+      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQazBhLWN0cUpOZ0FJR0dsMWQ0blEydDdoZ3hhSlY4UXdLY0ZQejNEMV8zNUJDQVJ5a2otNG5SUnZXMUFkd0d4RHNZd1BjZUZxejZTYmMtdV9wNjVzUWY5MEFHVnl4dnM1Y0N3M1Y3Sk1lQ3NIQVpINGxCamFTVXhKa1ZOTjdCV0F5MWxnZXRYeEtaaUJCaVFVa1RxNXp4OWhQMHpxZFZWNkdFVUh5UndSc19QeWFWWmtTUHhIb3hRQ2NjWUFLdEVVS3hDYk9tWDQzSDNtcXJCazBhaEZlZnVOaFczMWFwZVN0NlE2LXJibU5kT3ctU2tzdnptUlRPSlVtME1sTWF4QkpUR3N1bGR3eVUySk9iRXhXWXNvU3V1ak5QaFh1Nld3VVdJcVN2QUpwX1Ntdnh1US0wUk1HRV96eXJGY25IYW02OFltMG1zcG4yTndmY0xwYkhKX1ViR1NTNFlub3RtRUxzeUJzdHZ1MjZqODMxcXZBQWE2TUE2Mkk3Xy1wSHNlRm5FWWlRMlBWcGZwTVNkU3dDYnNoUWRDWmxrZU1HUQ?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "rejected",
+      "reviewReason": "馆长任命已在12月20日刊发，本篇卸任访谈无新决定。"
+    },
+    {
+      "eventId": "event-33ee169d10a1",
+      "title": "Barrow Dock Museum reopening delayed due to funding issues - Rayo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdUdmX2hwVV93cUY0VDJ2dlZJRGRjeWNyNW9YNEkyUmViVzNiRlhxVjRuelQ2NHRnZXRORnRjNEN6cWdOa0w0SU4yT3diY2dfdi10c2dVUmJTRjhOSWFVcW5fSzVtdzdGRXprdnRqcUVZS0ZHV2FkRlN4UE90Q0dvcjc2YWpZWlJvR3F0cTZvZHFNUkFEQWVFbXRKbzBkOV9lbmtWX0hwOA?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "rejected",
+      "reviewReason": "旧重开延迟事件，未见新决定。"
+    },
+    {
+      "eventId": "event-237e0be19eb4",
+      "title": "Greece to Honor the Archaeologist Who Unearthed the Royal Tombs at Vergina",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcU9nWTgxaVIwU3JadGJNd1AxZE9EOUthUWdpNVc3TG9ZbEJOb25hZkZIQVl2cU1WT25RWlRxT2JTRUxHZEJDUXkzZmhtODFmZko4bVJNNldZNzlWVGpOclBPeVBJVk90QkR2YWd4cXdJUWlTZlZ2OWNubGRpa1lIazU3ZUFCQVFINDE1VlY0aHFvZzQ2XzVxZXdR?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "deferred",
+      "reviewReason": "未核希腊有关部门原始公告。"
+    },
+    {
+      "eventId": "event-18b5dea2458b",
+      "title": "漂泊海外80载 珍贵帛书“完璧归国” - 湖南省人民政府",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OalhJbS1lVjc1VS1QWXNmUm4wMTAzM3V4OFhtUC1fN182clctSnFDWVd0SXdaSGU1eEs0R2tnelhxeFRtcG85TUVmMDFwclNiUGI5QVFNQXZCSy1IWHlZcWRfTFRSMVh6OVhtcjdHRlhBQWNxczNaeHFySQ?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "rejected",
+      "reviewReason": "三卷帛书归国已于12月27日刊载。"
+    },
+    {
+      "eventId": "event-3ce66f54fc48",
+      "title": "四川乐山市博物馆焕新开馆 长城文化主题展开展",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bVk1UHd0QVIxLUt4SmlJVmJEbDU0UFU2d05KRXJOWmlleGw3ZXZYOHRlMHNBOU9ERG5lb1RuemRSOG1WY0lMaHJqNTRiWDkzMjZEcFk2cDh2ZTQ0eXBkNUR3MkdvTVBz?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "selected",
+      "reviewReason": "地方政府安排与中新网1月1日现场报道交叉确认。"
+    },
+    {
+      "eventId": "event-34a0afae643b",
+      "title": "TCL工业博物馆开馆试运营",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc0VWV1lnWEIzazVYZENkdEs2RjFZbENXUERkeWhpczBYb20wMncyWTI2VlQ3VGFOSjU2OWZzTUVsdWpzT25mREZqSFg4MXJHSlFoc1BDNklpcmtOdTlhNk9zenlpRWIwUTUtbGtGTkJuQkpLMzVtS1V6VXRaVXVyakE2cktjVjlpYnBSNg?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "deferred",
+      "reviewReason": "只核到开馆预测和转载，正式试运营实况暂未获机构原文。"
+    },
+    {
+      "eventId": "event-d8fd1f5577ef",
+      "title": "Archaeological excavations in Cernica, Gjilan, lead to new historical discoveries in Kosovo - Bota Sot",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY1Iwb0VYV19kZ0tWM091eHRhWWRwdVpvQ2dXVlpNRkxIaUhpck5fbUZEN0dCSVJxMm5BUlRCNURTTkhQT0J3TVczOUhwMW1qeVBrSllpODA5cV9GOTRCN1RPTkpzVE1jZFMxNU5hczhjRjNiZTIwcTVTQjR6RHktZm5IaUN6YXFyZTJsbUNqM2o0bEVUUU5YOFJqVS1XYzE1bk1wcTRqd3RTYldZMzlwZjNGeGR5RHltRE1MLVl5ZFVMWDNuSkhtT082TjhfT09MMER6Q0N4Z0NuREVsZkE?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "deferred",
+      "reviewReason": "未核发掘机构原始公开材料。"
+    },
+    {
+      "eventId": "event-403c2cd1c4bd",
+      "title": "胡志明市博物馆正在加快数字化进程，以拓展文化遗产体验。",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVTVGam9tTG51Y3RiaWc4TG9TVUl0c1ItLUh1Q25QS2xXaFBqNy1sQjVDUDd1N2ZiMmI2U1huem0tWkVLQ20zRml2Rk5lai1BTWZsU0ZnTHFreFlVUXdlVTVHM1haN0RjU1VCODA2Y0hDZUxiYzNtU2RhY0lQaWlHYmxnTkY2d2t6aV9wbFIydVhPRmJnUEFYNzhYZw?oc=5",
+      "queue": "mediumPriorityEvidenceQueue",
+      "reviewDecision": "rejected",
+      "reviewReason": "年度数字化概述，未定位新上线。"
+    }
+  ],
+  "evidenceQualification": {
+    "status": "completed",
+    "method": "保留实际发现审计；逐条审核原文、历史去重与当前实质行动；不将待核线索刊用。"
+  },
+  "finalEditorialPool": {
+    "status": "completed",
+    "rawQualifiedEvents": 27,
+    "canonicalUniqueEvents": 27,
+    "editoriallyReviewed": 27,
+    "events": [
+      {
+        "eventId": "event-92676d4d4545",
+        "title": "上海修订文物保护条例，明确考古前置与馆藏管理",
+        "representativeTitle": "上海修订文物保护条例，明确考古前置与馆藏管理",
+        "publishedDate": "2026-12-31",
+        "scope": "domestic",
+        "topic": "政策 · 上海",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34825384",
+        "evidenceSources": [
+          {
+            "name": "澎湃新闻",
+            "publisher": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34825384",
+            "tier": "B",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2026-12-31",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动"
+          },
+          {
+            "name": "上海市政府门户（解放日报）",
+            "publisher": "上海市政府门户（解放日报）",
+            "url": "https://www.shanghai.gov.cn/nw4411/20270101/5088929c142f4175aac98c99d039f391.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "corroborating",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2027-01-01",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动"
+          }
+        ],
+        "evidenceTierAfterUpgrade": "B",
+        "candidateDisposition": "evidence_qualified",
+        "discoverySourceType": "direct_source_review",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "独立原文 https://www.thepaper.cn/newsDetail_forward_34825384",
+        "editorialPriorityScore": 86,
+        "editorialPriorityLabel": "high",
+        "editorialReasons": [
+          "policy_or_governance_update",
+          "sustained_public_attention",
+          "primary_freshness"
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "正式表决通过，政府门户独立确认，非审议草案。"
+      },
+      {
+        "eventId": "event-5a6cdfcb8ec4",
+        "title": "国家重点研发计划文物保护与文明探源专项发布申报指南",
+        "representativeTitle": "“中华文明探源和文物保护利用科技创新”重点专项2026年度项目申报指南发布",
+        "url": "https://www.ncha.gov.cn/art/2026/12/30/art_722_206673.html",
+        "publishedDate": "2026-12-30",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 2,
+        "sourceDomains": [
+          "ncha.gov.cn",
+          "www.ncha.gov.cn"
+        ],
+        "publisherDomains": [
+          "ncha.gov.cn"
+        ],
+        "freshnessTier": "backfill_3_7d",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 22,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "backfill_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": true,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-30"
+          ],
+          "sourceTypes": [
+            "official_institution"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "name": "国家文物局",
+            "publisher": "国家文物局",
+            "url": "https://www.ncha.gov.cn/art/2026/12/30/art_722_206673.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2026-12-30",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "“中华文明探源和文物保护利用科技创新”重点专项2026年度项目申报指南发布",
+            "url": "http://www.ncha.gov.cn/art/2026/12/30/art_722_206673.html",
+            "publishedDate": "2026-12-30",
+            "discoveredVia": "ncha-wenwu-news",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "ncha.gov.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "ncha.gov.cn"
+          },
+          {
+            "title": "“中华文明探源和文物保护利用科技创新”重点专项2026年度项目申报指南发布",
+            "url": "http://www.ncha.gov.cn/art/2026/12/30/art_722_206673.html",
+            "publishedDate": "2026-12-30",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "国家文物局固定源监测",
+            "sourceDomain": "www.ncha.gov.cn",
+            "sourcePublisherUrl": "http://www.ncha.gov.cn/art/2026/12/30/art_722_206673.html",
+            "duplicateStatus": "same_day_duplicate",
+            "duplicateOrigin": "same_url_fixed_panel_radar",
+            "notes": "固定源语义标签：文物保护、文化遗产、政策行业",
+            "monitoringRecordId": "operational-20261230-ncha-0021-22206673html",
+            "monitoringPath": "content/监测/2026-12-30.json",
+            "originalSourceUrl": "http://www.ncha.gov.cn/art/2026/12/30/art_722_206673.html",
+            "monitoringScope": "national",
+            "monitoringLocationTier": "national",
+            "monitoringPrimaryProvince": "",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "ncha.gov.cn"
+          }
+        ],
+        "topic": "科研政策 · 全国",
+        "discoverySourceType": "direct_source_review",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "独立原文 https://www.ncha.gov.cn/art/2026/12/30/art_722_206673.html",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "明确的国家专项申报启动与时间窗口，官方原文。"
+      },
+      {
+        "eventId": "event-fe6ae522ee5e",
+        "title": "平凉崆峒山古建筑保护条例正式施行",
+        "representativeTitle": "平凉崆峒山古建筑保护条例正式施行",
+        "publishedDate": "2026-12-29",
+        "scope": "domestic",
+        "topic": "文物保护 · 甘肃",
+        "url": "https://www.pingliang.gov.cn/zfxxgk/fdzdgknr/qtfdxx/xwfb/art/2026/art_a3d75f8a9cd246d0b873fa4568e5ac6c.html",
+        "evidenceSources": [
+          {
+            "name": "平凉市人民政府",
+            "publisher": "平凉市人民政府",
+            "url": "https://www.pingliang.gov.cn/zfxxgk/fdzdgknr/qtfdxx/xwfb/art/2026/art_a3d75f8a9cd246d0b873fa4568e5ac6c.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2026-12-29",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动"
+          }
+        ],
+        "evidenceTierAfterUpgrade": "A",
+        "candidateDisposition": "evidence_qualified",
+        "discoverySourceType": "direct_source_review",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "独立原文 https://www.pingliang.gov.cn/zfxxgk/fdzdgknr/qtfdxx/xwfb/art/2026/art_a3d75f8a9cd246d0b873fa4568e5ac6c.html",
+        "editorialPriorityScore": 64,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "policy_or_governance_update",
+          "backfill_freshness"
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "1月1日法定实施为新政策动作，发布会原文支持。"
+      },
+      {
+        "eventId": "event-c784db49d938",
+        "title": "京津冀文物建筑勘察设计文件编制规范公开征求意见",
+        "representativeTitle": "京津冀文物建筑勘察设计文件编制规范公开征求意见",
+        "publishedDate": "2026-12-31",
+        "scope": "domestic",
+        "topic": "政策 · 京津冀",
+        "url": "https://www.beijing.gov.cn/hudong/gfxwjzj/zjxx/202612/t20261231_5032188.html",
+        "evidenceSources": [
+          {
+            "name": "北京市文物局",
+            "publisher": "北京市文物局",
+            "url": "https://www.beijing.gov.cn/hudong/gfxwjzj/zjxx/202612/t20261231_5032188.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2026-12-31",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动"
+          }
+        ],
+        "evidenceTierAfterUpgrade": "A",
+        "candidateDisposition": "evidence_qualified",
+        "discoverySourceType": "direct_source_review",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "独立原文 https://www.beijing.gov.cn/hudong/gfxwjzj/zjxx/202612/t20261231_5032188.html",
+        "editorialPriorityScore": 70,
+        "editorialPriorityLabel": "high",
+        "editorialReasons": [
+          "policy_or_governance_update",
+          "primary_freshness"
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "正式公开征求意见，非标准已实施。"
+      },
+      {
+        "eventId": "event-d2b5d8d77d6c",
+        "title": "威海文物保护管理新办法元旦实施",
+        "representativeTitle": "威海文物保护管理新办法元旦实施",
+        "publishedDate": "2026-11-30",
+        "scope": "domestic",
+        "topic": "政策 · 山东",
+        "url": "https://www.weihai.gov.cn/art/2026/11/30/art_103244_34231.html",
+        "evidenceSources": [
+          {
+            "name": "威海市人民政府",
+            "publisher": "威海市人民政府",
+            "url": "https://www.weihai.gov.cn/art/2026/11/30/art_103244_34231.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2026-11-30",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动"
+          }
+        ],
+        "evidenceTierAfterUpgrade": "A",
+        "candidateDisposition": "evidence_qualified",
+        "discoverySourceType": "direct_source_review",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "独立原文 https://www.weihai.gov.cn/art/2026/11/30/art_103244_34231.html",
+        "editorialPriorityScore": 62,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "policy_or_governance_update"
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "本次法定生效日在窗口，官方原文明确。"
+      },
+      {
+        "eventId": "event-6121c1f9a91a",
+        "title": "西藏公布城乡历史文化遗产保护阶段投入与下一步安排",
+        "representativeTitle": "西藏城乡历史文化遗产保护提升工程累计投入9.78亿元",
+        "url": "http://tibet.news.cn/20270101/dbb7b2d7b5144516b8d2f3ffda5a56f3/c.html",
+        "publishedDate": "2027-01-01",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "tibet.news.cn"
+        ],
+        "publisherDomains": [
+          "tibet.news.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2027-01-01"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "name": "新华社",
+            "publisher": "新华社",
+            "url": "http://tibet.news.cn/20270101/dbb7b2d7b5144516b8d2f3ffda5a56f3/c.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2027-01-01",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "西藏城乡历史文化遗产保护提升工程累计投入9.78亿元",
+            "url": "http://tibet.news.cn/20270101/dbb7b2d7b5144516b8d2f3ffda5a56f3/c.html",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "新华网文博固定源监测",
+            "sourceDomain": "tibet.news.cn",
+            "sourcePublisherUrl": "http://tibet.news.cn/20270101/dbb7b2d7b5144516b8d2f3ffda5a56f3/c.html",
+            "duplicateStatus": "unique_event",
+            "notes": "固定源语义标签：文化遗产、政策行业、西藏",
+            "monitoringRecordId": "operational-20270101-xinhua-wenbo-0044-a5a56f3chtml",
+            "monitoringPath": "content/监测/2027-01-01.json",
+            "originalSourceUrl": "http://tibet.news.cn/20270101/dbb7b2d7b5144516b8d2f3ffda5a56f3/c.html",
+            "monitoringScope": "province",
+            "monitoringLocationTier": "title",
+            "monitoringPrimaryProvince": "西藏",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "tibet.news.cn"
+          }
+        ],
+        "topic": "文化遗产 · 西藏",
+        "discoverySourceType": "direct_source_review",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "独立原文 http://tibet.news.cn/20270101/dbb7b2d7b5144516b8d2f3ffda5a56f3/c.html",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "新发布会正式披露过去投入和后续工作，明确统计口径。"
+      },
+      {
+        "eventId": "event-35d874e71f47",
+        "title": "国家典籍博物馆样式雷建筑图档专题展开始预展",
+        "representativeTitle": "国家典籍博物馆样式雷建筑图档专题展开始预展",
+        "publishedDate": "2026-12-30",
+        "scope": "domestic",
+        "topic": "展览 · 北京",
+        "url": "https://www.nlc.cn/nmcb/gonggao/20261231_2655777.shtml",
+        "evidenceSources": [
+          {
+            "name": "国家典籍博物馆",
+            "publisher": "国家典籍博物馆",
+            "url": "https://www.nlc.cn/nmcb/gonggao/20261231_2655777.shtml",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2026-12-30",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动",
+            "provisionalScope": "article_only"
+          },
+          {
+            "name": "北京市政府门户（北京日报）",
+            "publisher": "北京市政府门户（北京日报）",
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261231_5030844.html",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "corroborating",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2026-12-31",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动"
+          }
+        ],
+        "evidenceTierAfterUpgrade": "provisional_B",
+        "candidateDisposition": "evidence_qualified",
+        "discoverySourceType": "direct_source_review",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "独立原文 https://www.nlc.cn/nmcb/gonggao/20261231_2655777.shtml",
+        "editorialPriorityScore": 22,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "backfill_freshness"
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "馆方预展公告与政府门户实际开展消息相互核对，保留预展称呼。"
+      },
+      {
+        "eventId": "event-7ab6809444db",
+        "title": "乐山市博物馆焕新开馆并推出长城文化主题展",
+        "representativeTitle": "乐山市博物馆焕新开馆并推出长城文化主题展",
+        "publishedDate": "2027-01-01",
+        "scope": "domestic",
+        "topic": "博物馆 · 四川",
+        "url": "https://www.chinanews.com/tp/2027/01-01/10758760.shtml",
+        "evidenceSources": [
+          {
+            "name": "中国新闻网",
+            "publisher": "中国新闻网",
+            "url": "https://www.chinanews.com/tp/2027/01-01/10758760.shtml",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2027-01-01",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动"
+          },
+          {
+            "name": "乐山市市中区文体旅游局",
+            "publisher": "乐山市市中区文体旅游局",
+            "url": "https://www.lsszq.gov.cn/szq/bmdt/884509698805893.shtml",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "corroborating",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2026-12-24",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动"
+          }
+        ],
+        "evidenceTierAfterUpgrade": "A",
+        "candidateDisposition": "evidence_qualified",
+        "discoverySourceType": "direct_source_review",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "独立原文 https://www.chinanews.com/tp/2027/01-01/10758760.shtml",
+        "editorialPriorityScore": 56,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "significant_museum_or_exhibition_project",
+          "primary_freshness"
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "实际重新开放及主题展启动，现场报道与主管部门安排交叉核对。"
+      },
+      {
+        "eventId": "event-39799eede75b",
+        "title": "内蒙古博物院以数字复原与借展文物呈现阿尔寨石窟",
+        "representativeTitle": "-“草原敦煌”阿尔寨石窟艺术展在内蒙古博物院开展",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758157.shtml",
+        "publishedDate": "2026-12-31",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 2,
+        "sourceDomains": [
+          "chinanews.com.cn",
+          "中国新闻网"
+        ],
+        "publisherDomains": [
+          "chinanews.com.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-31"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "name": "中国新闻网",
+            "publisher": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758157.shtml",
+            "tier": "A",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2026-12-31",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "-“草原敦煌”阿尔寨石窟艺术展在内蒙古博物院开展",
+            "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758157.shtml",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "chinanews-cultural",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "chinanews.com.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "chinanews.com.cn"
+          },
+          {
+            "title": "“草原敦煌”阿尔寨石窟艺术展在内蒙古博物院开展 - 中国新闻网",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBITEtHOWlubVBaMlBtVkplUGFKaTZyUmpRZm1rVjN3eDJGY3pEeC1zLXFVdi1HUzRxNmdRTGZjQWxIWmh1YkYxTDNNbThBTVlIZHpKQ0ZYR3dDMVhTSTFUMGtxUm9xTmNMNHc?oc=5",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "google-news-rss",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "site:chinanews.com.cn 博物馆 展览 after:2026-12-27 before:2027-01-03",
+            "queryFamily": "museum-public-culture",
+            "sourceDomain": "中国新闻网",
+            "sourcePublisherUrl": "https://www.chinanews.com.cn",
+            "duplicateStatus": "same_day_duplicate",
+            "publisherDomain": "chinanews.com.cn",
+            "transportUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBITEtHOWlubVBaMlBtVkplUGFKaTZyUmpRZm1rVjN3eDJGY3pEeC1zLXFVdi1HUzRxNmdRTGZjQWxIWmh1YkYxTDNNbThBTVlIZHpKQ0ZYR3dDMVhTSTFUMGtxUm9xTmNMNHc?oc=5"
+          }
+        ],
+        "topic": "数字化 · 内蒙古",
+        "discoverySourceType": "direct_source_review",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "独立原文 https://www.chinanews.com.cn/cul/2026/12-31/10758157.shtml",
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "新展开幕，策展人具名说明和现场报道。"
+      },
+      {
+        "eventId": "event-01de2f76cd35",
+        "title": "北京大葆台遗址博物馆以日常陶器阐释汉代生活",
+        "representativeTitle": "北京大葆台遗址博物馆以日常陶器阐释汉代生活",
+        "publishedDate": "2026-12-31",
+        "scope": "domestic",
+        "topic": "展览 · 北京",
+        "url": "https://xinwen.bjd.com.cn/content/s6b362cb9e4b0e42f8f04d996.html",
+        "evidenceSources": [
+          {
+            "name": "北京日报客户端",
+            "publisher": "北京日报客户端",
+            "url": "https://xinwen.bjd.com.cn/content/s6b362cb9e4b0e42f8f04d996.html",
+            "tier": "B",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2026-12-31",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动"
+          }
+        ],
+        "evidenceTierAfterUpgrade": "B",
+        "candidateDisposition": "evidence_qualified",
+        "discoverySourceType": "direct_source_review",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "独立原文 https://xinwen.bjd.com.cn/content/s6b362cb9e4b0e42f8f04d996.html",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "展览实际开放，记者现场与馆长具名说明。"
+      },
+      {
+        "eventId": "event-aec8166d041c",
+        "title": "英国林肯博物馆考古展厅改造进入最后阶段",
+        "representativeTitle": "英国林肯博物馆考古展厅改造进入最后阶段",
+        "publishedDate": "2026-12-30",
+        "scope": "international",
+        "topic": "博物馆 · 英国",
+        "url": "https://www.lincolnshire.gov.uk/news/article/3108/bringing-you-closer-to-lincolnshire-s-past-museum-enters-final-stage-of-transformation",
+        "evidenceSources": [
+          {
+            "name": "林肯郡议会",
+            "publisher": "林肯郡议会",
+            "url": "https://www.lincolnshire.gov.uk/news/article/3108/bringing-you-closer-to-lincolnshire-s-past-museum-enters-final-stage-of-transformation",
+            "tier": "provisional_B",
+            "articleVerified": true,
+            "sourceRelationship": "primary",
+            "verifiedAt": "2027-01-02T09:45:26+08:00",
+            "publishedDate": "2026-12-30",
+            "verificationMethod": "直接读取原始文章正文，核对日期、主体和实际行动",
+            "provisionalScope": "article_only"
+          }
+        ],
+        "evidenceTierAfterUpgrade": "provisional_B",
+        "candidateDisposition": "evidence_qualified",
+        "discoverySourceType": "direct_source_review",
+        "discoveredVia": "direct_source_review",
+        "discoveryQuery": "独立原文 https://www.lincolnshire.gov.uk/news/article/3108/bringing-you-closer-to-lincolnshire-s-past-museum-enters-final-stage-of-transformation",
+        "editorialPriorityScore": 22,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "backfill_freshness"
+        ],
+        "finalEditorialDecision": "selected",
+        "finalEditorialReason": "主管地方议会正式公布展品安装进度，非宣布已经重新开放。"
+      },
+      {
+        "eventId": "event-f62b383de3d9",
+        "title": "新发现 | 杭州神尼塔遗址发掘取得重要收获——揭露隋至清五期遗存，发现江南地区最早地宫",
+        "representativeTitle": "新发现 | 杭州神尼塔遗址发掘取得重要收获——揭露隋至清五期遗存，发现江南地区最早地宫",
+        "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261231_6088209.shtml",
+        "publishedDate": "2026-12-31",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "kaogu.cssn.cn"
+        ],
+        "publisherDomains": [
+          "kaogu.cssn.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 62,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "substantive_archaeological_discovery_or_new_knowledge",
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-31"
+          ],
+          "sourceTypes": [
+            "other_publisher"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261231_6088209.shtml",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "新发现 | 杭州神尼塔遗址发掘取得重要收获——揭露隋至清五期遗存，发现江南地区最早地宫",
+            "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261231_6088209.shtml",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "中国考古网固定源监测",
+            "sourceDomain": "kaogu.cssn.cn",
+            "sourcePublisherUrl": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261231_6088209.shtml",
+            "duplicateStatus": "unique_event",
+            "notes": "固定源语义标签：考古",
+            "monitoringRecordId": "operational-20261231-archaeology-0025-6088209shtml",
+            "monitoringPath": "content/监测/2026-12-31.json",
+            "originalSourceUrl": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261231_6088209.shtml",
+            "monitoringScope": "unassigned",
+            "monitoringLocationTier": "unassigned",
+            "monitoringPrimaryProvince": "",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "kaogu.cssn.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "12月31日文章详述已于12月中下旬公开的神尼塔发掘成果，旧发现重复传播，尚无新的行业动作。"
+      },
+      {
+        "eventId": "event-87d961b96148",
+        "title": "Roman Camp and Celtic Settlement Found in Germany",
+        "representativeTitle": "Roman Camp and Celtic Settlement Found in Germany",
+        "url": "https://archaeology.org/news/2026/12/31/roman-camp-and-celtic-settlement-found-in-germany/",
+        "publishedDate": "2026-12-31",
+        "scope": "international",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "archaeology.org"
+        ],
+        "publisherDomains": [
+          "archaeology.org"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 62,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "substantive_archaeological_discovery_or_new_knowledge",
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-31"
+          ],
+          "sourceTypes": [
+            "other_publisher"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "B",
+        "evidenceTierAfterUpgrade": "B",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://archaeology.org/news/2026/12/31/roman-camp-and-celtic-settlement-found-in-germany/",
+            "tier": "B"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "Roman Camp and Celtic Settlement Found in Germany",
+            "url": "https://archaeology.org/news/2026/12/31/roman-camp-and-celtic-settlement-found-in-germany/",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "archaeology-magazine",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "archaeology.org",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "archaeology.org"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "Bad Schönborn罗马军营及凯尔特聚落已在12月30日日报刊载，同事件再报道。"
+      },
+      {
+        "eventId": "event-52d25cdd1bd8",
+        "title": "上海博物馆：跨越山海，与美洲古代文明共赴迎新年之约",
+        "representativeTitle": "上海博物馆：跨越山海，与美洲古代文明共赴迎新年之约",
+        "url": "https://www.chinanews.com.cn/cul/shipin/cns/2027/01-01/news1079608.shtml",
+        "publishedDate": "2027-01-01",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 3,
+        "sourceDomains": [
+          "chinanews.com.cn",
+          "中国新闻网",
+          "广州市人民政府"
+        ],
+        "publisherDomains": [
+          "chinanews.com.cn",
+          "gz.gov.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 56,
+        "editorialPriorityLabel": "medium",
+        "editorialReasons": [
+          "significant_museum_or_exhibition_project",
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 2,
+          "publisherDiversity": 2,
+          "sourceTypeDiversity": 2,
+          "coverageDates": [
+            "2027-01-01"
+          ],
+          "sourceTypes": [
+            "central_media",
+            "official_institution"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 2,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://www.chinanews.com.cn/cul/shipin/cns/2027/01-01/news1079608.shtml",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "上海博物馆：跨越山海，与美洲古代文明共赴迎新年之约",
+            "url": "https://www.chinanews.com.cn/cul/shipin/cns/2027/01-01/news1079608.shtml",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "chinanews-cultural",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "chinanews.com.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "chinanews.com.cn"
+          },
+          {
+            "title": "上海博物馆：跨越山海，与美洲古代文明共赴迎新年之约 - 中国新闻网",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5U3Jic0loU0U5MWpmTk05MDJaWFVFcVVxUGc1Nm5sVC1TX3hWcXJhcmd6R2E1bndWNHpfNHZ6UHFlMnphMUNENmVENUxHVDJGNFZicjRYeHhSTWlTcGZrNXZfVmphUEYzRngtbi1XNEdTMWM5N29JN0ppWXY?oc=5",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "google-news-rss",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "site:chinanews.com.cn 博物馆 展览 after:2026-12-27 before:2027-01-03",
+            "queryFamily": "museum-public-culture",
+            "sourceDomain": "中国新闻网",
+            "sourcePublisherUrl": "https://www.chinanews.com.cn",
+            "duplicateStatus": "same_day_duplicate",
+            "publisherDomain": "chinanews.com.cn",
+            "transportUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5U3Jic0loU0U5MWpmTk05MDJaWFVFcVVxUGc1Nm5sVC1TX3hWcXJhcmd6R2E1bndWNHpfNHZ6UHFlMnphMUNENmVENUxHVDJGNFZicjRYeHhSTWlTcGZrNXZfVmphUEYzRngtbi1XNEdTMWM5N29JN0ppWXY?oc=5"
+          },
+          {
+            "title": "看大展 迎新年 - 广州市人民政府",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JenFoWHd6Qm9uMzk0cmI1cnhJNDJkNDN6QXNZUXU1VXU0aHF0TmQwOU92WFE2Y0x6Z3ZZSnZTQkRaN3hOQkVmMzYwYjNhRUhLelRHVDhxOWJZXzlKLV85Y3ZHaDlpaUdKVmc?oc=5",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "google-news-rss",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "site:gov.cn 博物馆 开馆 展览 after:2026-12-27 before:2027-01-03",
+            "queryFamily": "museum-public-culture",
+            "sourceDomain": "广州市人民政府",
+            "sourcePublisherUrl": "https://www.gz.gov.cn",
+            "duplicateStatus": "historical_duplicate",
+            "publisherDomain": "gz.gov.cn",
+            "transportUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JenFoWHd6Qm9uMzk0cmI1cnhJNDJkNDN6QXNZUXU1VXU0aHF0TmQwOU92WFE2Y0x6Z3ZZSnZTQkRaN3hOQkVmMzYwYjNhRUhLelRHVDhxOWJZXzlKLV85Y3ZHaDlpaUdKVmc?oc=5"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "元旦迎新节目，非重大新展或新的机构运营政策。"
+      },
+      {
+        "eventId": "event-b9f4bd112b49",
+        "title": "看展览 | 博物馆展讯速览",
+        "representativeTitle": "看展览 | 博物馆展讯速览",
+        "url": "http://www.ncha.gov.cn/art/2027/1/1/art_722_206710.html",
+        "publishedDate": "2027-01-01",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 3,
+        "sourceDomains": [
+          "ncha.gov.cn",
+          "www.ncha.gov.cn",
+          "国家文物局"
+        ],
+        "publisherDomains": [
+          "ncha.gov.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": true
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2027-01-01"
+          ],
+          "sourceTypes": [
+            "official_institution"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "http://www.ncha.gov.cn/art/2027/1/1/art_722_206710.html",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "看展览 | 博物馆展讯速览",
+            "url": "http://www.ncha.gov.cn/art/2027/1/1/art_722_206710.html",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "ncha-wenwu-news",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "ncha.gov.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "ncha.gov.cn"
+          },
+          {
+            "title": "看展览| 博物馆展讯速览 - 国家文物局",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IRl9kZFZ1RjJ5WnVDRnpPcUZMcXliUFZQQVAzbFVORmNFUW1FcHJQVzVOYjl4ZFI2bkN0OXIwcmFHWkczV09rS0ZpaDQtUGhoSkI0NjU5WFNHWm84UXlfQVV4VVZsSzg?oc=5",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "google-news-rss",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "site:gov.cn 博物馆 开馆 展览 after:2026-12-27 before:2027-01-03",
+            "queryFamily": "museum-public-culture",
+            "sourceDomain": "国家文物局",
+            "sourcePublisherUrl": "https://www.ncha.gov.cn",
+            "duplicateStatus": "same_day_duplicate",
+            "publisherDomain": "ncha.gov.cn",
+            "transportUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IRl9kZFZ1RjJ5WnVDRnpPcUZMcXliUFZQQVAzbFVORmNFUW1FcHJQVzVOYjl4ZFI2bkN0OXIwcmFHWkczV09rS0ZpaDQtUGhoSkI0NjU5WFNHWm84UXlfQVV4VVZsSzg?oc=5"
+          },
+          {
+            "title": "看展览 | 博物馆展讯速览",
+            "url": "http://www.ncha.gov.cn/art/2027/1/1/art_722_206710.html",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "国家文物局固定源监测",
+            "sourceDomain": "www.ncha.gov.cn",
+            "sourcePublisherUrl": "http://www.ncha.gov.cn/art/2027/1/1/art_722_206710.html",
+            "duplicateStatus": "same_day_duplicate",
+            "duplicateOrigin": "same_url_fixed_panel_radar",
+            "notes": "固定源语义标签：展览、博物馆",
+            "monitoringRecordId": "operational-20270101-ncha-0042-22206710html",
+            "monitoringPath": "content/监测/2027-01-01.json",
+            "originalSourceUrl": "http://www.ncha.gov.cn/art/2027/1/1/art_722_206710.html",
+            "monitoringScope": "unassigned",
+            "monitoringLocationTier": "unassigned",
+            "monitoringPrimaryProvince": "",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "ncha.gov.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "每周展讯汇编含已刊及新展，逐项选取独立原文，不把整份展讯作为独立事件。"
+      },
+      {
+        "eventId": "event-359f23839408",
+        "title": "河南郑州：民众博物馆里共度跨年夜",
+        "representativeTitle": "河南郑州：民众博物馆里共度跨年夜",
+        "url": "https://www.chinanews.com.cn/cul/shipin/cns-d/2027/01-01/news1079638.shtml",
+        "publishedDate": "2027-01-01",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 2,
+        "sourceDomains": [
+          "chinanews.com.cn",
+          "中国新闻网"
+        ],
+        "publisherDomains": [
+          "chinanews.com.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2027-01-01"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://www.chinanews.com.cn/cul/shipin/cns-d/2027/01-01/news1079638.shtml",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "河南郑州：民众博物馆里共度跨年夜",
+            "url": "https://www.chinanews.com.cn/cul/shipin/cns-d/2027/01-01/news1079638.shtml",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "chinanews-cultural",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "chinanews.com.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "chinanews.com.cn"
+          },
+          {
+            "title": "河南郑州：观众博物馆里共度跨年夜 - 中国新闻网",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5naUNiR3ZzeEVHU3gwUVZIZElyNTlnOW9aa0RzWjFzN2JSaWJiM3Zmc3k4UEE4dzVOaG9UQkdpT241MDdqX2RvYU4tWFJoNlVBYTRKeEtwQTBseE1NTzJUWjRnYjlOa19q?oc=5",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "google-news-rss",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "site:chinanews.com.cn 博物馆 展览 after:2026-12-27 before:2027-01-03",
+            "queryFamily": "museum-public-culture",
+            "sourceDomain": "中国新闻网",
+            "sourcePublisherUrl": "https://www.chinanews.com.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "chinanews.com.cn",
+            "transportUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5naUNiR3ZzeEVHU3gwUVZIZElyNTlnOW9aa0RzWjFzN2JSaWJiM3Zmc3k4UEE4dzVOaG9UQkdpT241MDdqX2RvYU4tWFJoNlVBYTRKeEtwQTBseE1NTzJUWjRnYjlOa19q?oc=5"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "节假日常规跨年活动，未见实质性行业动作。"
+      },
+      {
+        "eventId": "event-66b8ed7a8214",
+        "title": "-关公文化西藏传承融合专题展在西藏博物馆展出",
+        "representativeTitle": "-关公文化西藏传承融合专题展在西藏博物馆展出",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758742.shtml",
+        "publishedDate": "2027-01-01",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 2,
+        "sourceDomains": [
+          "chinanews.com.cn",
+          "中国新闻网"
+        ],
+        "publisherDomains": [
+          "chinanews.com.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2027-01-01"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758742.shtml",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "-关公文化西藏传承融合专题展在西藏博物馆展出",
+            "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758742.shtml",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "chinanews-cultural",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "chinanews.com.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "chinanews.com.cn"
+          },
+          {
+            "title": "关公文化西藏传承融合专题展在西藏博物馆展出 - 中国新闻网",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kOEZlY0ViY0FKU0NGdklhVGJBWkZEaXdmV1VidGs3N1BKMWxyb0VnX3lWY2NvOWdsUDcwNC1zclJlbkhIVXpKa2JPeW5mMEE3bzZQRm81bkpTRjBnYWU3aUp1VS01RExBM3c?oc=5",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "google-news-rss",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "site:chinanews.com.cn 博物馆 展览 after:2026-12-27 before:2027-01-03",
+            "queryFamily": "museum-public-culture",
+            "sourceDomain": "中国新闻网",
+            "sourcePublisherUrl": "https://www.chinanews.com.cn",
+            "duplicateStatus": "same_day_duplicate",
+            "publisherDomain": "chinanews.com.cn",
+            "transportUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kOEZlY0ViY0FKU0NGdklhVGJBWkZEaXdmV1VidGs3N1BKMWxyb0VnX3lWY2NvOWdsUDcwNC1zclJlbkhIVXpKa2JPeW5mMEE3bzZQRm81bkpTRjBnYWU3aUp1VS01RExBM3c?oc=5"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "展陈专题开幕已核，但同批展览中阿尔寨、乐山、典籍及大葆台的资源组织和展示意义更明确，暂不选入。"
+      },
+      {
+        "eventId": "event-35f2c7b31071",
+        "title": "-“小投入”何以撬动“大保护” 浙江云和考古的新探索",
+        "representativeTitle": "-“小投入”何以撬动“大保护” 浙江云和考古的新探索",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758695.shtml",
+        "publishedDate": "2027-01-01",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 2,
+        "sourceDomains": [
+          "chinanews.com.cn",
+          "中国新闻网"
+        ],
+        "publisherDomains": [
+          "chinanews.com.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2027-01-01"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758695.shtml",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "-“小投入”何以撬动“大保护” 浙江云和考古的新探索",
+            "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758695.shtml",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "chinanews-cultural",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "chinanews.com.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "chinanews.com.cn"
+          },
+          {
+            "title": "“小投入”何以撬动“大保护” 浙江云和考古的新探索 - 中国新闻网",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41enVNSlkyWnZUVllkQmo2alFKWm41NEJCSmE5ZDc5ajRyNHhpSlV6X21PSm1Rak95QjhjRENlRUUyOW1uYWdpVWdBd05xR04yZGtZWkNpT0szT3Fwa3hDNnhoaXBIM1Rv?oc=5",
+            "publishedDate": "2027-01-01",
+            "discoveredVia": "google-news-rss",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "考古 新发现 遗址 保护 研究成果 after:2026-12-27 before:2027-01-03",
+            "queryFamily": "archaeology-heritage",
+            "sourceDomain": "中国新闻网",
+            "sourcePublisherUrl": "https://www.chinanews.com.cn",
+            "duplicateStatus": "same_day_duplicate",
+            "publisherDomain": "chinanews.com.cn",
+            "transportUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41enVNSlkyWnZUVllkQmo2alFKWm41NEJCSmE5ZDc5ajRyNHhpSlV6X21PSm1Rak95QjhjRENlRUUyOW1uYWdpVWdBd05xR04yZGtZWkNpT0szT3Fwa3hDNnhoaXBIM1Rv?oc=5"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "浙江云和考古保护模式经验报道，未核近期具体新工程或制度行动。"
+      },
+      {
+        "eventId": "event-725e4be47923",
+        "title": "湖北武汉：我国目前发现最早古琴修复后首次亮相",
+        "representativeTitle": "湖北武汉：我国目前发现最早古琴修复后首次亮相",
+        "url": "https://www.chinanews.com.cn/cul/shipin/2026/12-31/news1079485.shtml",
+        "publishedDate": "2026-12-31",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "chinanews.com.cn"
+        ],
+        "publisherDomains": [
+          "chinanews.com.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-31"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://www.chinanews.com.cn/cul/shipin/2026/12-31/news1079485.shtml",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "湖北武汉：我国目前发现最早古琴修复后首次亮相",
+            "url": "https://www.chinanews.com.cn/cul/shipin/2026/12-31/news1079485.shtml",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "chinanews-cultural",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "chinanews.com.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "chinanews.com.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "旁晨琴修复后亮相与湖北音乐文物征集及同日古琴展已于12月30日合并刊发。"
+      },
+      {
+        "eventId": "event-e10baf99f218",
+        "title": "中国文物保护基金会第七届理事会换届大会暨第一次会议在京召开",
+        "representativeTitle": "中国文物保护基金会第七届理事会换届大会暨第一次会议在京召开",
+        "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206683.html",
+        "publishedDate": "2026-12-31",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 2,
+        "sourceDomains": [
+          "ncha.gov.cn",
+          "www.ncha.gov.cn"
+        ],
+        "publisherDomains": [
+          "ncha.gov.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-31"
+          ],
+          "sourceTypes": [
+            "official_institution"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206683.html",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "中国文物保护基金会第七届理事会换届大会暨第一次会议在京召开",
+            "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206683.html",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "ncha-wenwu-news",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "ncha.gov.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "ncha.gov.cn"
+          },
+          {
+            "title": "中国文物保护基金会第七届理事会换届大会暨第一次会议在京召开",
+            "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206683.html",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "国家文物局固定源监测",
+            "sourceDomain": "www.ncha.gov.cn",
+            "sourcePublisherUrl": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206683.html",
+            "duplicateStatus": "same_day_duplicate",
+            "duplicateOrigin": "same_url_fixed_panel_radar",
+            "notes": "固定源语义标签：文物保护、政策行业",
+            "monitoringRecordId": "operational-20261231-ncha-0031-22206683html",
+            "monitoringPath": "content/监测/2026-12-31.json",
+            "originalSourceUrl": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206683.html",
+            "monitoringScope": "unassigned",
+            "monitoringLocationTier": "unassigned",
+            "monitoringPrimaryProvince": "",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "ncha.gov.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "12月25日基金会换届在日期窗口之外。"
+      },
+      {
+        "eventId": "event-79d67b89ed65",
+        "title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+        "representativeTitle": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+        "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206679.html",
+        "publishedDate": "2026-12-31",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 2,
+        "sourceDomains": [
+          "ncha.gov.cn",
+          "www.ncha.gov.cn"
+        ],
+        "publisherDomains": [
+          "ncha.gov.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": true
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-31"
+          ],
+          "sourceTypes": [
+            "official_institution"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206679.html",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+            "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206679.html",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "ncha-wenwu-news",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "ncha.gov.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "ncha.gov.cn"
+          },
+          {
+            "title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+            "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206679.html",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "国家文物局固定源监测",
+            "sourceDomain": "www.ncha.gov.cn",
+            "sourcePublisherUrl": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206679.html",
+            "duplicateStatus": "same_day_duplicate",
+            "duplicateOrigin": "same_url_fixed_panel_radar",
+            "notes": "固定源语义标签：政策行业",
+            "monitoringRecordId": "operational-20261231-ncha-0029-22206679html",
+            "monitoringPath": "content/监测/2026-12-31.json",
+            "originalSourceUrl": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206679.html",
+            "monitoringScope": "national",
+            "monitoringLocationTier": "national",
+            "monitoringPrimaryProvince": "",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "ncha.gov.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "工匠人物通讯，所涉2025年度表彰非本周新行动。"
+      },
+      {
+        "eventId": "event-ee03ff9dfdb1",
+        "title": "“兵马俑——中国秦汉时期的文化遗产”展览在俄举行",
+        "representativeTitle": "“兵马俑——中国秦汉时期的文化遗产”展览在俄举行",
+        "url": "https://www.news.cn/ci/20261231/1fa2c3a4d5374795b4781ba7647da7b6/c.html",
+        "publishedDate": "2026-12-31",
+        "scope": "international",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 4,
+        "sourceDomains": [
+          "news.cn",
+          "www.news.cn",
+          "中国驻俄罗斯大使馆",
+          "华人头条"
+        ],
+        "publisherDomains": [
+          "52hrtt.com",
+          "news.cn",
+          "ru.china-embassy.gov.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 28,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "primary_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "sustained_public_attention",
+          "independentCoverageCount": 3,
+          "publisherDiversity": 3,
+          "sourceTypeDiversity": 3,
+          "coverageDates": [
+            "2026-12-30",
+            "2026-12-31"
+          ],
+          "sourceTypes": [
+            "central_media",
+            "official_institution",
+            "other_publisher"
+          ],
+          "reason": "sustained_public_attention"
+        },
+        "independentCoverageCount": 3,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://www.news.cn/ci/20261231/1fa2c3a4d5374795b4781ba7647da7b6/c.html",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "“兵马俑——中国秦汉时期的文化遗产”展览在俄举行",
+            "url": "https://www.news.cn/ci/20261231/1fa2c3a4d5374795b4781ba7647da7b6/c.html",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "xinhua-cultural",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "news.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "news.cn"
+          },
+          {
+            "title": "张汉晖大使出席“兵马俑—永恒的守卫者”展开幕式 - 中国驻俄罗斯大使馆",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdlZOSXpzMzlweDJyUllTcVAzc0hEYTZuemJPXy16bEhnY08td3VHY0lrR3JBUEV5YUVhb0c2MXBzSnBrYlRVNUpmV202dFZNZjBjLTRCV2pjNXMyR3E5Nk5XODUwc2tjM0lBMkNhMFExWU9V?oc=5",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "google-news-rss",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "site:gov.cn 博物馆 开馆 展览 after:2026-12-27 before:2027-01-03",
+            "queryFamily": "museum-public-culture",
+            "sourceDomain": "中国驻俄罗斯大使馆",
+            "sourcePublisherUrl": "https://ru.china-embassy.gov.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "ru.china-embassy.gov.cn",
+            "transportUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LdlZOSXpzMzlweDJyUllTcVAzc0hEYTZuemJPXy16bEhnY08td3VHY0lrR3JBUEV5YUVhb0c2MXBzSnBrYlRVNUpmV202dFZNZjBjLTRCV2pjNXMyR3E5Nk5XODUwc2tjM0lBMkNhMFExWU9V?oc=5"
+          },
+          {
+            "title": "兵马俑在俄罗斯国家历史博物馆展出_苏里南_新闻 - 华人头条",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaYm81emdQc2VUSzJRTFNKV0QxOHJ3U3lodjRiWVVxVkM1SGgya2JWb3RzXzBLSTlFMUxCRXljSlBPRmQ3SnFlYm1pUW5lUzlCbVNQS05ZeFNsUnVTYTFn?oc=5",
+            "publishedDate": "2026-12-30",
+            "discoveredVia": "google-news-rss",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "博物馆 国际合作 文物展 数字展示 after:2026-12-27 before:2027-01-03",
+            "queryFamily": "museum-public-culture",
+            "sourceDomain": "华人头条",
+            "sourcePublisherUrl": "https://www.52hrtt.com",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "52hrtt.com",
+            "transportUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaYm81emdQc2VUSzJRTFNKV0QxOHJ3U3lodjRiWVVxVkM1SGgya2JWb3RzXzBLSTlFMUxCRXljSlBPRmQ3SnFlYm1pUW5lUzlCbVNQS05ZeFNsUnVTYTFn?oc=5"
+          },
+          {
+            "title": "“兵马俑——中国秦汉时期的文化遗产”展览在俄举行",
+            "url": "https://www.news.cn/ci/20261231/1fa2c3a4d5374795b4781ba7647da7b6/c.html",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "新华网文博固定源监测",
+            "sourceDomain": "www.news.cn",
+            "sourcePublisherUrl": "https://www.news.cn/ci/20261231/1fa2c3a4d5374795b4781ba7647da7b6/c.html",
+            "duplicateStatus": "same_day_duplicate",
+            "duplicateOrigin": "same_url_fixed_panel_radar",
+            "notes": "固定源语义标签：展览、文化遗产、陕西",
+            "monitoringRecordId": "operational-20261231-xinhua-wenbo-0033-47da7b6chtml",
+            "monitoringPath": "content/监测/2026-12-31.json",
+            "originalSourceUrl": "https://www.news.cn/ci/20261231/1fa2c3a4d5374795b4781ba7647da7b6/c.html",
+            "monitoringScope": "province",
+            "monitoringLocationTier": "title",
+            "monitoringPrimaryProvince": "陕西",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "news.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "俄罗斯秦汉联展已于12月31日刊载同一开幕事件。"
+      },
+      {
+        "eventId": "event-5edfb8caa224",
+        "title": "文化中国行｜云湖遗址：改写先民涉海史的时间坐标",
+        "representativeTitle": "文化中国行｜云湖遗址：改写先民涉海史的时间坐标",
+        "url": "https://www.news.cn/ci/20261228/017356f497bc443886227771ff3ebd6b/c.html",
+        "publishedDate": "2026-12-28",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "www.news.cn"
+        ],
+        "publisherDomains": [
+          "news.cn"
+        ],
+        "freshnessTier": "backfill_3_7d",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 22,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "backfill_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-28"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://www.news.cn/ci/20261228/017356f497bc443886227771ff3ebd6b/c.html",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "文化中国行｜云湖遗址：改写先民涉海史的时间坐标",
+            "url": "https://www.news.cn/ci/20261228/017356f497bc443886227771ff3ebd6b/c.html",
+            "publishedDate": "2026-12-28",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "新华网文博固定源监测",
+            "sourceDomain": "www.news.cn",
+            "sourcePublisherUrl": "https://www.news.cn/ci/20261228/017356f497bc443886227771ff3ebd6b/c.html",
+            "duplicateStatus": "unique_event",
+            "notes": "固定源语义标签：考古、文化遗产、浙江",
+            "monitoringRecordId": "operational-20261228-xinhua-wenbo-0028-f3ebd6bchtml",
+            "monitoringPath": "content/监测/2026-12-28.json",
+            "originalSourceUrl": "https://www.news.cn/ci/20261228/017356f497bc443886227771ff3ebd6b/c.html",
+            "monitoringScope": "province",
+            "monitoringLocationTier": "title",
+            "monitoringPrimaryProvince": "浙江",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "news.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "云湖考古首次公开时间早于近期报道，历史事件后续解读非新发现。"
+      },
+      {
+        "eventId": "event-2800c85c705f",
+        "title": "国宝画重点｜古人到底有多会吃？藏在文物里的中华餐饮文化",
+        "representativeTitle": "国宝画重点｜古人到底有多会吃？藏在文物里的中华餐饮文化",
+        "url": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html",
+        "publishedDate": "2026-12-28",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "www.news.cn"
+        ],
+        "publisherDomains": [
+          "news.cn"
+        ],
+        "freshnessTier": "backfill_3_7d",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 22,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "backfill_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-28"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "国宝画重点｜古人到底有多会吃？藏在文物里的中华餐饮文化",
+            "url": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html",
+            "publishedDate": "2026-12-28",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "新华网文博固定源监测",
+            "sourceDomain": "www.news.cn",
+            "sourcePublisherUrl": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html",
+            "duplicateStatus": "unique_event",
+            "notes": "固定源语义标签：政策行业",
+            "monitoringRecordId": "operational-20261228-xinhua-wenbo-0004-d6ae7e4chtml",
+            "monitoringPath": "content/监测/2026-12-28.json",
+            "originalSourceUrl": "https://www.news.cn/ci/20261228/7b1a427f05db4717a37885f23d6ae7e4/c.html",
+            "monitoringScope": "national",
+            "monitoringLocationTier": "national",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "news.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "餐饮文化说明文章，无本周新增文博动作。"
+      },
+      {
+        "eventId": "event-3ceda40c3344",
+        "title": "中国社会科学院考古研究所召开离退休干部工作领导小组会议",
+        "representativeTitle": "中国社会科学院考古研究所召开离退休干部工作领导小组会议",
+        "url": "http://kaogu.cssn.cn/xwzx/bszx/bsdt/202612/t20261228_6087373.shtml",
+        "publishedDate": "2026-12-28",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "kaogu.cssn.cn"
+        ],
+        "publisherDomains": [
+          "kaogu.cssn.cn"
+        ],
+        "freshnessTier": "backfill_3_7d",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 22,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "backfill_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-28"
+          ],
+          "sourceTypes": [
+            "other_publisher"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "http://kaogu.cssn.cn/xwzx/bszx/bsdt/202612/t20261228_6087373.shtml",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "中国社会科学院考古研究所召开离退休干部工作领导小组会议",
+            "url": "http://kaogu.cssn.cn/xwzx/bszx/bsdt/202612/t20261228_6087373.shtml",
+            "publishedDate": "2026-12-28",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "中国考古网固定源监测",
+            "sourceDomain": "kaogu.cssn.cn",
+            "sourcePublisherUrl": "http://kaogu.cssn.cn/xwzx/bszx/bsdt/202612/t20261228_6087373.shtml",
+            "duplicateStatus": "unique_event",
+            "notes": "固定源语义标签：考古、政策行业",
+            "monitoringRecordId": "operational-20261228-archaeology-0019-6087373shtml",
+            "monitoringPath": "content/监测/2026-12-28.json",
+            "originalSourceUrl": "http://kaogu.cssn.cn/xwzx/bszx/bsdt/202612/t20261228_6087373.shtml",
+            "monitoringScope": "unassigned",
+            "monitoringLocationTier": "unassigned",
+            "monitoringPrimaryProvince": "",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "kaogu.cssn.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "内部退休干部工作例会，非专业行业进展。"
+      },
+      {
+        "eventId": "event-1c025774a34b",
+        "title": "聚焦商标注册与保护 最高法发布第50批指导性案例",
+        "representativeTitle": "聚焦商标注册与保护 最高法发布第50批指导性案例",
+        "url": "https://www.news.cn/legal/20261227/5e4d1a56925d4b17be30201d7c0e1eff/c.html",
+        "publishedDate": "2026-12-27",
+        "scope": "domestic",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 1,
+        "sourceDomains": [
+          "www.news.cn"
+        ],
+        "publisherDomains": [
+          "news.cn"
+        ],
+        "freshnessTier": "backfill_3_7d",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 22,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "backfill_freshness"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": false,
+          "hasNationalScope": false
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-27"
+          ],
+          "sourceTypes": [
+            "central_media"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "https://www.news.cn/legal/20261227/5e4d1a56925d4b17be30201d7c0e1eff/c.html",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "聚焦商标注册与保护 最高法发布第50批指导性案例",
+            "url": "https://www.news.cn/legal/20261227/5e4d1a56925d4b17be30201d7c0e1eff/c.html",
+            "publishedDate": "2026-12-27",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "新华网文博固定源监测",
+            "sourceDomain": "www.news.cn",
+            "sourcePublisherUrl": "https://www.news.cn/legal/20261227/5e4d1a56925d4b17be30201d7c0e1eff/c.html",
+            "duplicateStatus": "unique_event",
+            "notes": "固定源语义标签：政策行业、北京",
+            "monitoringRecordId": "operational-20261227-xinhua-wenbo-0025-c0e1effchtml",
+            "monitoringPath": "content/监测/2026-12-27.json",
+            "originalSourceUrl": "https://www.news.cn/legal/20261227/5e4d1a56925d4b17be30201d7c0e1eff/c.html",
+            "monitoringScope": "province",
+            "monitoringLocationTier": "title",
+            "monitoringPrimaryProvince": "北京",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "news.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "商标司法案例与文博行业无实质关系。"
+      },
+      {
+        "eventId": "event-bd31a6bd6494",
+        "title": "中国文物交流中心国际策展培训精准赋能 助力中小博物馆协同发展",
+        "representativeTitle": "中国文物交流中心国际策展培训精准赋能 助力中小博物馆协同发展",
+        "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206681.html",
+        "publishedDate": "2026-12-31",
+        "scope": "international",
+        "candidateDisposition": "evidence_qualified",
+        "reportCount": 3,
+        "sourceDomains": [
+          "ncha.gov.cn",
+          "www.ncha.gov.cn",
+          "国家文物局"
+        ],
+        "publisherDomains": [
+          "ncha.gov.cn"
+        ],
+        "freshnessTier": "primary_0_48h",
+        "newDevelopment": false,
+        "claimRisk": "ordinary",
+        "editorialPriorityScore": 18,
+        "editorialPriorityLabel": "low",
+        "editorialReasons": [
+          "meaningful_institutional_or_international_cooperation",
+          "primary_freshness",
+          "routine_or_peripheral_activity_penalty"
+        ],
+        "museumCollectionOrPublicIncident": false,
+        "heritageGovernance": {
+          "matched": false,
+          "national": false,
+          "hasSubject": false,
+          "hasAction": true,
+          "hasNationalScope": true
+        },
+        "publicSalience": {
+          "level": "normal",
+          "independentCoverageCount": 1,
+          "publisherDiversity": 1,
+          "sourceTypeDiversity": 1,
+          "coverageDates": [
+            "2026-12-31"
+          ],
+          "sourceTypes": [
+            "official_institution"
+          ],
+          "reason": "limited_or_unconfirmed_independent_coverage"
+        },
+        "independentCoverageCount": 1,
+        "evidenceTierAtDiscovery": "A",
+        "evidenceTierAfterUpgrade": "A",
+        "evidenceUpgradeStatus": "not_needed",
+        "evidenceUpgradeAttempted": null,
+        "evidenceUpgradeResult": null,
+        "evidenceSources": [
+          {
+            "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206681.html",
+            "tier": "A"
+          }
+        ],
+        "evidenceResolutionAttempts": null,
+        "discoveryReports": [
+          {
+            "title": "中国文物交流中心国际策展培训精准赋能 助力中小博物馆协同发展",
+            "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206681.html",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "ncha-wenwu-news",
+            "discoverySourceType": "source_scan",
+            "sourceDomain": "ncha.gov.cn",
+            "duplicateStatus": "unique_event",
+            "publisherDomain": "ncha.gov.cn"
+          },
+          {
+            "title": "中国文物交流中心国际策展培训精准赋能助力中小博物馆协同发展 - 国家文物局",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oNzhLLU52bXNfaUNiRHlWUDFjcFBMUy1aVFo2Rko0N1loNTFqYmVEaDV3YlNrbXJ0ZW1kbUt2UDYzQV9JMjE1VmVFOU95TE90QXNKT1NRTjZrbHA3eWp2b0NZSlFHSExVRUE?oc=5",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "google-news-rss",
+            "discoverySourceType": "query_search",
+            "discoveryQuery": "site:gov.cn 博物馆 开馆 展览 after:2026-12-27 before:2027-01-03",
+            "queryFamily": "museum-public-culture",
+            "sourceDomain": "国家文物局",
+            "sourcePublisherUrl": "https://www.ncha.gov.cn",
+            "duplicateStatus": "same_day_duplicate",
+            "publisherDomain": "ncha.gov.cn",
+            "transportUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oNzhLLU52bXNfaUNiRHlWUDFjcFBMUy1aVFo2Rko0N1loNTFqYmVEaDV3YlNrbXJ0ZW1kbUt2UDYzQV9JMjE1VmVFOU95TE90QXNKT1NRTjZrbHA3eWp2b0NZSlFHSExVRUE?oc=5"
+          },
+          {
+            "title": "中国文物交流中心国际策展培训精准赋能 助力中小博物馆协同发展",
+            "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206681.html",
+            "publishedDate": "2026-12-31",
+            "discoveredVia": "fixed-panel-radar",
+            "discoverySourceType": "fixed_panel_radar",
+            "discoverySource": "国家文物局固定源监测",
+            "sourceDomain": "www.ncha.gov.cn",
+            "sourcePublisherUrl": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206681.html",
+            "duplicateStatus": "same_day_duplicate",
+            "duplicateOrigin": "same_url_fixed_panel_radar",
+            "notes": "固定源语义标签：博物馆、国际交流",
+            "monitoringRecordId": "operational-20261231-ncha-0030-22206681html",
+            "monitoringPath": "content/监测/2026-12-31.json",
+            "originalSourceUrl": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206681.html",
+            "monitoringScope": "unassigned",
+            "monitoringLocationTier": "unassigned",
+            "monitoringPrimaryProvince": "",
+            "dailyScopeHint": "domestic",
+            "publisherDomain": "ncha.gov.cn"
+          }
+        ],
+        "finalEditorialDecision": "rejected",
+        "finalEditorialReason": "2021年以来研修班合作综述，未定位本周单独启动/完成的具体项目。"
+      }
+    ]
+  }
+}

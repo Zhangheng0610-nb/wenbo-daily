@@ -1,51 +1,51 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-02",
  "source": "国家文物局官网「文物新闻」栏目",
  "range": {
   "start": "2021-01-01",
-  "end": "2026-12-31"
+  "end": "2027-01-02"
  },
  "stats": {
-  "total": 289,
+  "total": 293,
   "title_hit": 26,
   "digest_extra": 654,
   "levels": {
-   "core": 229,
+   "core": 232,
    "ext": 12,
-   "tech": 48
+   "tech": 49
   },
   "digest_articles": 517,
-  "unique_source_pages": 170,
-  "source_article_total": 13815,
-  "source_unique_pages": 4817,
-  "overall_share": 3.53,
+  "unique_source_pages": 174,
+  "source_article_total": 13825,
+  "source_unique_pages": 4827,
+  "overall_share": 3.6,
   "topic_unique_counts": {
-   "数字保护与数字采集": 87,
-   "AI、三维扫描与科技考古": 81,
-   "数字展览与沉浸式体验": 84,
+   "数字保护与数字采集": 88,
+   "AI、三维扫描与科技考古": 83,
+   "数字展览与沉浸式体验": 85,
    "数字博物馆与公共服务": 30,
-   "数字档案、数据库与知识平台": 51,
+   "数字档案、数据库与知识平台": 52,
    "数字传播与国际交流": 13
   },
-  "classified_article_count": 240,
-  "unclassified_article_count": 49,
-  "matched_record_count": 289,
-  "content_item_count": 289,
+  "classified_article_count": 243,
+  "unclassified_article_count": 50,
+  "matched_record_count": 293,
+  "content_item_count": 293,
   "digest_content_item_count": 250,
-  "standalone_content_item_count": 39,
-  "digital_source_pages": 170,
+  "standalone_content_item_count": 43,
+  "digital_source_pages": 174,
   "digest_source_pages": 131,
-  "standalone_source_pages": 39,
+  "standalone_source_pages": 43,
   "topic_content_item_counts": {
-   "数字保护与数字采集": 87,
-   "AI、三维扫描与科技考古": 81,
-   "数字展览与沉浸式体验": 84,
+   "数字保护与数字采集": 88,
+   "AI、三维扫描与科技考古": 83,
+   "数字展览与沉浸式体验": 85,
    "数字博物馆与公共服务": 30,
-   "数字档案、数据库与知识平台": 51,
+   "数字档案、数据库与知识平台": 52,
    "数字传播与国际交流": 13
   },
-  "classified_content_item_count": 240,
-  "unclassified_content_item_count": 49
+  "classified_content_item_count": 243,
+  "unclassified_content_item_count": 50
  },
  "quality": {
   "source_fetch_complete": true,
@@ -53,10 +53,10 @@
   "note": "关键词只负责纳入趋势库；页面按六类行业方向展示。主数据 articles 按原文URL聚合，保留关键词、方向与摘编命中片段；unique_count按原文URL去重，share按国家文物局全部文物新闻原文URL计算。",
   "topic_taxonomy": "六类行业方向和趋势按 content_items 统计；source_pages 仅用于来源页和 page-level 占比；同一摘编父页的不同条目不会继承彼此方向。",
   "incremental_update_mode": "recent source-page scan",
-  "last_incremental_scan_at": "2026-12-31T09:46:58+08:00",
+  "last_incremental_scan_at": "2027-01-02T09:42:42+08:00",
   "last_incremental_scan_window": {
-   "start": "2026-12-18",
-   "end": "2026-12-31"
+   "start": "2026-12-20",
+   "end": "2027-01-02"
   }
  },
  "topic_info": [
@@ -5451,6 +5451,103 @@
    "from_digest": false,
    "digest_title": "",
    "evidence_snippet": "…质更少，制墨工艺更为精细考究；通过多模态表征系统剖析绢帛质地、颜料成分及保存状况，并推进字形整理和专用字库建设，探索借助人工智能开展视觉识别与字形匹配，辅助文字释读与残片比对。 面向三卷“合璧”的新局面，受国家文物局指定开展第一卷保护研究并负责期间临时保管的湖南省博物馆，正稳步推进各项工作，一条从“精细守护”到“纵深阐释”的路径清晰铺展。 在基础保护层面，馆…",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/12/31/art_722_206679.html",
+   "display_title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+   "source_url": "/art/2026/12/31/art_722_206679.html",
+   "source_page_title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+   "is_digest_item": false,
+   "t": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+   "d": "2026-12-31",
+   "u": "/art/2026/12/31/art_722_206679.html",
+   "l": "core",
+   "w": "数字化",
+   "topics": [
+    "数字保护与数字采集"
+   ],
+   "matched_keywords": [
+    "数字化",
+    "数字化保护"
+   ],
+   "from_digest": false,
+   "digest_title": "",
+   "evidence_snippet": "…家工作室，她以“走出去、请进来”和“以重大项目培养人才”的方式，带出了一支能够独当一面的专业队伍。面向未来，她将目光投向数字化保护——运用3D打印技术开展虚拟修复，借助实时监测手段对文物健康进行“随访”，推动大足石刻从抢救性保护迈向预防性保护。 32载春秋，陈卉丽收获了诸多荣誉，但对她而言，最珍贵的勋章，始终是崖壁上那些安然无恙、重焕光彩的造像。 “荣誉属于…",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/12/31/art_722_206677.html",
+   "display_title": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+   "source_url": "/art/2026/12/31/art_722_206677.html",
+   "source_page_title": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+   "is_digest_item": false,
+   "t": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+   "d": "2026-12-31",
+   "u": "/art/2026/12/31/art_722_206677.html",
+   "l": "core",
+   "w": "数字化",
+   "topics": [
+    "AI、三维扫描与科技考古",
+    "数字展览与沉浸式体验",
+    "数字档案、数据库与知识平台"
+   ],
+   "matched_keywords": [
+    "数字化",
+    "数字平台",
+    "数字科技",
+    "数字赋能",
+    "数字讲解",
+    "人工智能",
+    "VR",
+    "云端",
+    "沉浸式"
+   ],
+   "from_digest": false,
+   "digest_title": "",
+   "evidence_snippet": "…企业围绕网络安全、人工智能等关键领域，结合数字赋能需求，为红色场馆开展“技术+实践案例”的定制化专题讲座，为红色场馆加快数字化转型、长效化发展注入数字动力。百度为中国人民抗日战争纪念馆工作人员分享“人工智能探索实践”相关内容，探讨红色文化产品创新升级、红色资源保护利用与党性教育创新；京东邀请业务专家为红色场馆举办数字赋能专题讲座。 从手机屏幕上的一个点位，到…",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2026/12/31/art_722_206675.html",
+   "display_title": "新年寄语",
+   "source_url": "/art/2026/12/31/art_722_206675.html",
+   "source_page_title": "新年寄语",
+   "is_digest_item": false,
+   "t": "新年寄语",
+   "d": "2026-12-31",
+   "u": "/art/2026/12/31/art_722_206675.html",
+   "l": "core",
+   "w": "数字赋能",
+   "topics": [],
+   "matched_keywords": [
+    "数字赋能"
+   ],
+   "from_digest": false,
+   "digest_title": "",
+   "evidence_snippet": "…明探源工程、“考古中国”等重大项目有序推进，新发现不断丰富中华文明多元一体的实证体系。博物馆公共服务提质升级，展陈创新、数字赋能相得益彰，持续为广大群众提供优质文化供给。文物回归，展现守护国宝的坚定决心和实力。文物对外交流稳步拓展，文明互鉴不断走深走实。 这一年，我们坚持围绕中心、服务大局，持续践行“四力”，用心打磨有分量、有温度、有质感的新闻作品，忠实记录…",
+   "admission_reason": "strong-body"
+  },
+  {
+   "content_item_id": "/art/2027/1/1/art_722_206708.html",
+   "display_title": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+   "source_url": "/art/2027/1/1/art_722_206708.html",
+   "source_page_title": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+   "is_digest_item": false,
+   "t": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+   "d": "2027-01-01",
+   "u": "/art/2027/1/1/art_722_206708.html",
+   "l": "tech",
+   "w": "AI",
+   "topics": [
+    "AI、三维扫描与科技考古"
+   ],
+   "matched_keywords": [
+    "AI"
+   ],
+   "from_digest": false,
+   "digest_title": "",
+   "evidence_snippet": "… 呈如意形 古人的“好运壁纸” 每一处设计都有讲究 一件壁挂 装下古人祝福“全家桶” 凑近看 这些细节都在说“吉利话” AI辅助生成 先看器形 葫芦谐音“福禄” “大”“吉”二字 直书其上 福禄双全、大吉大利 再看瓶盖 瓶盖呈蝙蝠形 开光四周 五只蝙蝠围成一圈 捧着金彩“大”“吉” 寓意“五蝠捧寿”“万寿大吉” 这五只蝙蝠 可不是随意设计的 《洪范》记载：“…",
    "admission_reason": "strong-body"
   }
  ],
@@ -11951,13 +12048,13 @@
   },
   {
    "key": "2026-12",
-   "count": 9,
-   "content_item_count": 9,
-   "source_page_count": 8,
-   "unique_count": 8,
-   "source_count": 24,
-   "source_unique_count": 24,
-   "share": 33.33,
+   "count": 12,
+   "content_item_count": 12,
+   "source_page_count": 11,
+   "unique_count": 11,
+   "source_count": 31,
+   "source_unique_count": 31,
+   "share": 35.48,
    "items": [
     {
      "content_item_id": "/art/2026/12/1/art_722_206209.html",
@@ -12139,6 +12236,103 @@
      "d": "2026-12-26",
      "u": "/art/2026/12/26/art_722_206615.html",
      "t": "八十载流失终“合璧”——子弹库战国帛书归来记",
+     "l": "tech"
+    },
+    {
+     "content_item_id": "/art/2026/12/31/art_722_206679.html",
+     "display_title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+     "source_url": "/art/2026/12/31/art_722_206679.html",
+     "source_page_title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…家工作室，她以“走出去、请进来”和“以重大项目培养人才”的方式，带出了一支能够独当一面的专业队伍。面向未来，她将目光投向数字化保护——运用3D打印技术开展虚拟修复，借助实时监测手段对文物健康进行“随访”，推动大足石刻从抢救性保护迈向预防性保护。 32载春秋，陈卉丽收获了诸多荣誉，但对她而言，最珍贵的勋章，始终是崖壁上那些安然无恙、重焕光彩的造像。 “荣誉属于…",
+     "matched_keywords": [
+      "数字化",
+      "数字化保护"
+     ],
+     "topics": [
+      "数字保护与数字采集"
+     ],
+     "d": "2026-12-31",
+     "u": "/art/2026/12/31/art_722_206679.html",
+     "t": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/31/art_722_206677.html",
+     "display_title": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+     "source_url": "/art/2026/12/31/art_722_206677.html",
+     "source_page_title": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…企业围绕网络安全、人工智能等关键领域，结合数字赋能需求，为红色场馆开展“技术+实践案例”的定制化专题讲座，为红色场馆加快数字化转型、长效化发展注入数字动力。百度为中国人民抗日战争纪念馆工作人员分享“人工智能探索实践”相关内容，探讨红色文化产品创新升级、红色资源保护利用与党性教育创新；京东邀请业务专家为红色场馆举办数字赋能专题讲座。 从手机屏幕上的一个点位，到…",
+     "matched_keywords": [
+      "数字化",
+      "数字平台",
+      "数字科技",
+      "数字赋能",
+      "数字讲解",
+      "人工智能",
+      "VR",
+      "云端",
+      "沉浸式"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古",
+      "数字展览与沉浸式体验",
+      "数字档案、数据库与知识平台"
+     ],
+     "d": "2026-12-31",
+     "u": "/art/2026/12/31/art_722_206677.html",
+     "t": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/31/art_722_206675.html",
+     "display_title": "新年寄语",
+     "source_url": "/art/2026/12/31/art_722_206675.html",
+     "source_page_title": "新年寄语",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…明探源工程、“考古中国”等重大项目有序推进，新发现不断丰富中华文明多元一体的实证体系。博物馆公共服务提质升级，展陈创新、数字赋能相得益彰，持续为广大群众提供优质文化供给。文物回归，展现守护国宝的坚定决心和实力。文物对外交流稳步拓展，文明互鉴不断走深走实。 这一年，我们坚持围绕中心、服务大局，持续践行“四力”，用心打磨有分量、有温度、有质感的新闻作品，忠实记录…",
+     "matched_keywords": [
+      "数字赋能"
+     ],
+     "topics": [],
+     "d": "2026-12-31",
+     "u": "/art/2026/12/31/art_722_206675.html",
+     "t": "新年寄语",
+     "l": "core"
+    }
+   ]
+  },
+  {
+   "key": "2027-01",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 3,
+   "source_unique_count": 3,
+   "share": 33.33,
+   "items": [
+    {
+     "content_item_id": "/art/2027/1/1/art_722_206708.html",
+     "display_title": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+     "source_url": "/art/2027/1/1/art_722_206708.html",
+     "source_page_title": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "… 呈如意形 古人的“好运壁纸” 每一处设计都有讲究 一件壁挂 装下古人祝福“全家桶” 凑近看 这些细节都在说“吉利话” AI辅助生成 先看器形 葫芦谐音“福禄” “大”“吉”二字 直书其上 福禄双全、大吉大利 再看瓶盖 瓶盖呈蝙蝠形 开光四周 五只蝙蝠围成一圈 捧着金彩“大”“吉” 寓意“五蝠捧寿”“万寿大吉” 这五只蝙蝠 可不是随意设计的 《洪范》记载：“…",
+     "matched_keywords": [
+      "AI"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古"
+     ],
+     "d": "2027-01-01",
+     "u": "/art/2027/1/1/art_722_206708.html",
+     "t": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
      "l": "tech"
     }
    ]
@@ -21489,14 +21683,100 @@
   },
   {
    "key": "2026-W53",
-   "count": 0,
-   "content_item_count": 0,
-   "source_page_count": 0,
-   "unique_count": 0,
-   "source_count": 1,
-   "source_unique_count": 1,
-   "share": 0.0,
-   "items": []
+   "count": 4,
+   "content_item_count": 4,
+   "source_page_count": 4,
+   "unique_count": 4,
+   "source_count": 11,
+   "source_unique_count": 11,
+   "share": 36.36,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/31/art_722_206679.html",
+     "display_title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+     "source_url": "/art/2026/12/31/art_722_206679.html",
+     "source_page_title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…家工作室，她以“走出去、请进来”和“以重大项目培养人才”的方式，带出了一支能够独当一面的专业队伍。面向未来，她将目光投向数字化保护——运用3D打印技术开展虚拟修复，借助实时监测手段对文物健康进行“随访”，推动大足石刻从抢救性保护迈向预防性保护。 32载春秋，陈卉丽收获了诸多荣誉，但对她而言，最珍贵的勋章，始终是崖壁上那些安然无恙、重焕光彩的造像。 “荣誉属于…",
+     "matched_keywords": [
+      "数字化",
+      "数字化保护"
+     ],
+     "topics": [
+      "数字保护与数字采集"
+     ],
+     "d": "2026-12-31",
+     "u": "/art/2026/12/31/art_722_206679.html",
+     "t": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/31/art_722_206677.html",
+     "display_title": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+     "source_url": "/art/2026/12/31/art_722_206677.html",
+     "source_page_title": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…企业围绕网络安全、人工智能等关键领域，结合数字赋能需求，为红色场馆开展“技术+实践案例”的定制化专题讲座，为红色场馆加快数字化转型、长效化发展注入数字动力。百度为中国人民抗日战争纪念馆工作人员分享“人工智能探索实践”相关内容，探讨红色文化产品创新升级、红色资源保护利用与党性教育创新；京东邀请业务专家为红色场馆举办数字赋能专题讲座。 从手机屏幕上的一个点位，到…",
+     "matched_keywords": [
+      "数字化",
+      "数字平台",
+      "数字科技",
+      "数字赋能",
+      "数字讲解",
+      "人工智能",
+      "VR",
+      "云端",
+      "沉浸式"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古",
+      "数字展览与沉浸式体验",
+      "数字档案、数据库与知识平台"
+     ],
+     "d": "2026-12-31",
+     "u": "/art/2026/12/31/art_722_206677.html",
+     "t": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/31/art_722_206675.html",
+     "display_title": "新年寄语",
+     "source_url": "/art/2026/12/31/art_722_206675.html",
+     "source_page_title": "新年寄语",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…明探源工程、“考古中国”等重大项目有序推进，新发现不断丰富中华文明多元一体的实证体系。博物馆公共服务提质升级，展陈创新、数字赋能相得益彰，持续为广大群众提供优质文化供给。文物回归，展现守护国宝的坚定决心和实力。文物对外交流稳步拓展，文明互鉴不断走深走实。 这一年，我们坚持围绕中心、服务大局，持续践行“四力”，用心打磨有分量、有温度、有质感的新闻作品，忠实记录…",
+     "matched_keywords": [
+      "数字赋能"
+     ],
+     "topics": [],
+     "d": "2026-12-31",
+     "u": "/art/2026/12/31/art_722_206675.html",
+     "t": "新年寄语",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2027/1/1/art_722_206708.html",
+     "display_title": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+     "source_url": "/art/2027/1/1/art_722_206708.html",
+     "source_page_title": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "… 呈如意形 古人的“好运壁纸” 每一处设计都有讲究 一件壁挂 装下古人祝福“全家桶” 凑近看 这些细节都在说“吉利话” AI辅助生成 先看器形 葫芦谐音“福禄” “大”“吉”二字 直书其上 福禄双全、大吉大利 再看瓶盖 瓶盖呈蝙蝠形 开光四周 五只蝙蝠围成一圈 捧着金彩“大”“吉” 寓意“五蝠捧寿”“万寿大吉” 这五只蝙蝠 可不是随意设计的 《洪范》记载：“…",
+     "matched_keywords": [
+      "AI"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古"
+     ],
+     "d": "2027-01-01",
+     "u": "/art/2027/1/1/art_722_206708.html",
+     "t": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+     "l": "tech"
+    }
+   ]
   }
  ],
  "by_day": [
@@ -45540,6 +45820,126 @@
    "source_unique_count": 1,
    "share": 0.0,
    "items": []
+  },
+  {
+   "key": "2026-12-30",
+   "count": 0,
+   "content_item_count": 0,
+   "source_page_count": 0,
+   "unique_count": 0,
+   "source_count": 2,
+   "source_unique_count": 2,
+   "share": 0.0,
+   "items": []
+  },
+  {
+   "key": "2026-12-31",
+   "count": 3,
+   "content_item_count": 3,
+   "source_page_count": 3,
+   "unique_count": 3,
+   "source_count": 5,
+   "source_unique_count": 5,
+   "share": 60.0,
+   "items": [
+    {
+     "content_item_id": "/art/2026/12/31/art_722_206679.html",
+     "display_title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+     "source_url": "/art/2026/12/31/art_722_206679.html",
+     "source_page_title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…家工作室，她以“走出去、请进来”和“以重大项目培养人才”的方式，带出了一支能够独当一面的专业队伍。面向未来，她将目光投向数字化保护——运用3D打印技术开展虚拟修复，借助实时监测手段对文物健康进行“随访”，推动大足石刻从抢救性保护迈向预防性保护。 32载春秋，陈卉丽收获了诸多荣誉，但对她而言，最珍贵的勋章，始终是崖壁上那些安然无恙、重焕光彩的造像。 “荣誉属于…",
+     "matched_keywords": [
+      "数字化",
+      "数字化保护"
+     ],
+     "topics": [
+      "数字保护与数字采集"
+     ],
+     "d": "2026-12-31",
+     "u": "/art/2026/12/31/art_722_206679.html",
+     "t": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/31/art_722_206677.html",
+     "display_title": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+     "source_url": "/art/2026/12/31/art_722_206677.html",
+     "source_page_title": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…企业围绕网络安全、人工智能等关键领域，结合数字赋能需求，为红色场馆开展“技术+实践案例”的定制化专题讲座，为红色场馆加快数字化转型、长效化发展注入数字动力。百度为中国人民抗日战争纪念馆工作人员分享“人工智能探索实践”相关内容，探讨红色文化产品创新升级、红色资源保护利用与党性教育创新；京东邀请业务专家为红色场馆举办数字赋能专题讲座。 从手机屏幕上的一个点位，到…",
+     "matched_keywords": [
+      "数字化",
+      "数字平台",
+      "数字科技",
+      "数字赋能",
+      "数字讲解",
+      "人工智能",
+      "VR",
+      "云端",
+      "沉浸式"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古",
+      "数字展览与沉浸式体验",
+      "数字档案、数据库与知识平台"
+     ],
+     "d": "2026-12-31",
+     "u": "/art/2026/12/31/art_722_206677.html",
+     "t": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+     "l": "core"
+    },
+    {
+     "content_item_id": "/art/2026/12/31/art_722_206675.html",
+     "display_title": "新年寄语",
+     "source_url": "/art/2026/12/31/art_722_206675.html",
+     "source_page_title": "新年寄语",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "…明探源工程、“考古中国”等重大项目有序推进，新发现不断丰富中华文明多元一体的实证体系。博物馆公共服务提质升级，展陈创新、数字赋能相得益彰，持续为广大群众提供优质文化供给。文物回归，展现守护国宝的坚定决心和实力。文物对外交流稳步拓展，文明互鉴不断走深走实。 这一年，我们坚持围绕中心、服务大局，持续践行“四力”，用心打磨有分量、有温度、有质感的新闻作品，忠实记录…",
+     "matched_keywords": [
+      "数字赋能"
+     ],
+     "topics": [],
+     "d": "2026-12-31",
+     "u": "/art/2026/12/31/art_722_206675.html",
+     "t": "新年寄语",
+     "l": "core"
+    }
+   ]
+  },
+  {
+   "key": "2027-01-01",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 3,
+   "source_unique_count": 3,
+   "share": 33.33,
+   "items": [
+    {
+     "content_item_id": "/art/2027/1/1/art_722_206708.html",
+     "display_title": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+     "source_url": "/art/2027/1/1/art_722_206708.html",
+     "source_page_title": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+     "digest_title": "",
+     "is_digest_item": false,
+     "evidence_snippet": "… 呈如意形 古人的“好运壁纸” 每一处设计都有讲究 一件壁挂 装下古人祝福“全家桶” 凑近看 这些细节都在说“吉利话” AI辅助生成 先看器形 葫芦谐音“福禄” “大”“吉”二字 直书其上 福禄双全、大吉大利 再看瓶盖 瓶盖呈蝙蝠形 开光四周 五只蝙蝠围成一圈 捧着金彩“大”“吉” 寓意“五蝠捧寿”“万寿大吉” 这五只蝙蝠 可不是随意设计的 《洪范》记载：“…",
+     "matched_keywords": [
+      "AI"
+     ],
+     "topics": [
+      "AI、三维扫描与科技考古"
+     ],
+     "d": "2027-01-01",
+     "u": "/art/2027/1/1/art_722_206708.html",
+     "t": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+     "l": "tech"
+    }
+   ]
   }
  ],
  "by_year": [
@@ -45595,13 +45995,23 @@
   },
   {
    "key": "2026",
-   "count": 74,
-   "content_item_count": 74,
-   "source_page_count": 42,
-   "unique_count": 42,
-   "source_count": 590,
-   "source_unique_count": 330,
-   "share": 12.73
+   "count": 77,
+   "content_item_count": 77,
+   "source_page_count": 45,
+   "unique_count": 45,
+   "source_count": 597,
+   "source_unique_count": 337,
+   "share": 13.35
+  },
+  {
+   "key": "2027",
+   "count": 1,
+   "content_item_count": 1,
+   "source_page_count": 1,
+   "unique_count": 1,
+   "source_count": 3,
+   "source_unique_count": 3,
+   "share": 33.33
   }
  ],
  "content_items": [
@@ -50881,9 +51291,138 @@
     "AI、三维扫描与科技考古"
    ],
    "is_digest_item": false
+  },
+  {
+   "content_item_id": "/art/2026/12/31/art_722_206679.html",
+   "display_title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+   "source_url": "/art/2026/12/31/art_722_206679.html",
+   "source_page_title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+   "digest_title": "",
+   "date": "2026-12-31",
+   "level": "core",
+   "matched_keywords": [
+    "数字化",
+    "数字化保护"
+   ],
+   "evidence_snippet": "…家工作室，她以“走出去、请进来”和“以重大项目培养人才”的方式，带出了一支能够独当一面的专业队伍。面向未来，她将目光投向数字化保护——运用3D打印技术开展虚拟修复，借助实时监测手段对文物健康进行“随访”，推动大足石刻从抢救性保护迈向预防性保护。 32载春秋，陈卉丽收获了诸多荣誉，但对她而言，最珍贵的勋章，始终是崖壁上那些安然无恙、重焕光彩的造像。 “荣誉属于…",
+   "topics": [
+    "数字保护与数字采集"
+   ],
+   "is_digest_item": false
+  },
+  {
+   "content_item_id": "/art/2026/12/31/art_722_206677.html",
+   "display_title": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+   "source_url": "/art/2026/12/31/art_722_206677.html",
+   "source_page_title": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+   "digest_title": "",
+   "date": "2026-12-31",
+   "level": "core",
+   "matched_keywords": [
+    "数字化",
+    "数字平台",
+    "数字科技",
+    "数字赋能",
+    "数字讲解",
+    "人工智能",
+    "VR",
+    "云端",
+    "沉浸式"
+   ],
+   "evidence_snippet": "…企业围绕网络安全、人工智能等关键领域，结合数字赋能需求，为红色场馆开展“技术+实践案例”的定制化专题讲座，为红色场馆加快数字化转型、长效化发展注入数字动力。百度为中国人民抗日战争纪念馆工作人员分享“人工智能探索实践”相关内容，探讨红色文化产品创新升级、红色资源保护利用与党性教育创新；京东邀请业务专家为红色场馆举办数字赋能专题讲座。 从手机屏幕上的一个点位，到…",
+   "topics": [
+    "AI、三维扫描与科技考古",
+    "数字展览与沉浸式体验",
+    "数字档案、数据库与知识平台"
+   ],
+   "is_digest_item": false
+  },
+  {
+   "content_item_id": "/art/2026/12/31/art_722_206675.html",
+   "display_title": "新年寄语",
+   "source_url": "/art/2026/12/31/art_722_206675.html",
+   "source_page_title": "新年寄语",
+   "digest_title": "",
+   "date": "2026-12-31",
+   "level": "core",
+   "matched_keywords": [
+    "数字赋能"
+   ],
+   "evidence_snippet": "…明探源工程、“考古中国”等重大项目有序推进，新发现不断丰富中华文明多元一体的实证体系。博物馆公共服务提质升级，展陈创新、数字赋能相得益彰，持续为广大群众提供优质文化供给。文物回归，展现守护国宝的坚定决心和实力。文物对外交流稳步拓展，文明互鉴不断走深走实。 这一年，我们坚持围绕中心、服务大局，持续践行“四力”，用心打磨有分量、有温度、有质感的新闻作品，忠实记录…",
+   "topics": [],
+   "is_digest_item": false
+  },
+  {
+   "content_item_id": "/art/2027/1/1/art_722_206708.html",
+   "display_title": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+   "source_url": "/art/2027/1/1/art_722_206708.html",
+   "source_page_title": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+   "digest_title": "",
+   "date": "2027-01-01",
+   "level": "tech",
+   "matched_keywords": [
+    "AI"
+   ],
+   "evidence_snippet": "… 呈如意形 古人的“好运壁纸” 每一处设计都有讲究 一件壁挂 装下古人祝福“全家桶” 凑近看 这些细节都在说“吉利话” AI辅助生成 先看器形 葫芦谐音“福禄” “大”“吉”二字 直书其上 福禄双全、大吉大利 再看瓶盖 瓶盖呈蝙蝠形 开光四周 五只蝙蝠围成一圈 捧着金彩“大”“吉” 寓意“五蝠捧寿”“万寿大吉” 这五只蝙蝠 可不是随意设计的 《洪范》记载：“…",
+   "topics": [
+    "AI、三维扫描与科技考古"
+   ],
+   "is_digest_item": false
   }
  ],
  "source_pages": [
+  {
+   "source_page_id": "/art/2027/1/1/art_722_206708.html",
+   "source_url": "/art/2027/1/1/art_722_206708.html",
+   "source_page_title": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+   "date": "2027-01-01",
+   "is_digest_page": false,
+   "content_item_ids": [
+    "/art/2027/1/1/art_722_206708.html"
+   ],
+   "content_item_count": 1,
+   "digest_content_item_count": 0,
+   "standalone_content_item_count": 1
+  },
+  {
+   "source_page_id": "/art/2026/12/31/art_722_206679.html",
+   "source_url": "/art/2026/12/31/art_722_206679.html",
+   "source_page_title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+   "date": "2026-12-31",
+   "is_digest_page": false,
+   "content_item_ids": [
+    "/art/2026/12/31/art_722_206679.html"
+   ],
+   "content_item_count": 1,
+   "digest_content_item_count": 0,
+   "standalone_content_item_count": 1
+  },
+  {
+   "source_page_id": "/art/2026/12/31/art_722_206677.html",
+   "source_url": "/art/2026/12/31/art_722_206677.html",
+   "source_page_title": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+   "date": "2026-12-31",
+   "is_digest_page": false,
+   "content_item_ids": [
+    "/art/2026/12/31/art_722_206677.html"
+   ],
+   "content_item_count": 1,
+   "digest_content_item_count": 0,
+   "standalone_content_item_count": 1
+  },
+  {
+   "source_page_id": "/art/2026/12/31/art_722_206675.html",
+   "source_url": "/art/2026/12/31/art_722_206675.html",
+   "source_page_title": "新年寄语",
+   "date": "2026-12-31",
+   "is_digest_page": false,
+   "content_item_ids": [
+    "/art/2026/12/31/art_722_206675.html"
+   ],
+   "content_item_count": 1,
+   "digest_content_item_count": 0,
+   "standalone_content_item_count": 1
+  },
   {
    "source_page_id": "/art/2026/12/27/art_722_206622.html",
    "source_url": "/art/2026/12/27/art_722_206622.html",

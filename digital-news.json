@@ -1,9 +1,55 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-02",
   "scope": "published_reporting_latest_issue_minus_13_days",
   "countUnit": "editorial_event",
   "items": [
+    {
+      "eventId": "event-fe6ae522ee5e",
+      "title": "平凉崆峒山古建筑保护条例正式施行",
+      "summary": "《平凉崆峒山古建筑保护条例》于2027年1月1日施行。平凉市政府新闻办公室12月28日举行发布会，实录29日公开。条例规定古建保护责任、档案建设、数字化扫描及三维建模，并要求合理核定游客承载量。",
+      "reportDate": "2027-01-02",
+      "publishedDate": "2026-12-29",
+      "reportUrl": "reports/2027-01-02.html#item3",
+      "sources": [
+        {
+          "title": "平凉市人民政府",
+          "url": "https://www.pingliang.gov.cn/zfxxgk/fdzdgknr/qtfdxx/xwfb/art/2026/art_a3d75f8a9cd246d0b873fa4568e5ac6c.html"
+        }
+      ],
+      "topics": [
+        "AI、三维扫描与科技考古",
+        "数字档案、数据库与知识平台"
+      ],
+      "matchedKeywords": [
+        "数字化"
+      ]
+    },
+    {
+      "eventId": "event-7ab6809444db",
+      "title": "乐山市博物馆焕新开馆并推出长城文化主题展",
+      "summary": "1月1日，乐山市博物馆焕新开放，“长城文脉·嘉州同根”展同步开展。展览使用史料、历史图像、数字影像和三维模型，并设置乐山本土文化板块；馆方配套推出文物观察、描摹和主题明信片等活动。",
+      "reportDate": "2027-01-02",
+      "publishedDate": "2027-01-01",
+      "reportUrl": "reports/2027-01-02.html#item8",
+      "sources": [
+        {
+          "title": "中国新闻网",
+          "url": "https://www.chinanews.com/tp/2027/01-01/10758760.shtml"
+        },
+        {
+          "title": "乐山市市中区文体旅游局",
+          "url": "https://www.lsszq.gov.cn/szq/bmdt/884509698805893.shtml"
+        }
+      ],
+      "topics": [
+        "数字展览与沉浸式体验",
+        "数字档案、数据库与知识平台"
+      ],
+      "matchedKeywords": [
+        "数字影像"
+      ]
+    },
     {
       "eventId": "event-99585abef81f",
       "title": "首届天府非遗双年展在成都博物馆开展",
@@ -154,26 +200,6 @@
       "matchedKeywords": [
         "线上展览",
         "虚拟展厅"
-      ]
-    },
-    {
-      "eventId": "event-aa0af843b169",
-      "title": "湖北两馆公布元青花四爱图梅瓶联合检测结果",
-      "summary": "12月18日，湖北省博物馆公布与武汉博物馆合作的无损比对结果。两件梅瓶的CT图像都呈现分段模制后拼接的结构，青花料元素分布也接近。馆方据此将产地范围指向元末景德镇同一或相邻窑厂，并用数字展示呈现差异。",
-      "reportDate": "2026-12-19",
-      "publishedDate": "2026-12-18",
-      "reportUrl": "reports/2026-12-19.html#item2",
-      "sources": [
-        {
-          "title": "中国新闻网",
-          "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751218.shtml"
-        }
-      ],
-      "topics": [
-        "数字展览与沉浸式体验"
-      ],
-      "matchedKeywords": [
-        "数字展示"
       ]
     }
   ]

@@ -1493,6 +1493,18 @@
         "application"
       ],
       "note": "原机构公告支持12月31日工作日现场报名时段、网上报名邮箱；未核实时余量。"
+    },
+    {
+      "jobId": "job-8a215db8b530c7",
+      "signature": "00e2ed9950a20d32d342ea86ef24e2f749bf3672995d1e97e1dacf5b807b5fbc",
+      "outcome": "supported",
+      "fields": [
+        "deadline"
+      ],
+      "sourceUrl": "https://www.bjp.org.cn/kphd/zyzzmqs/zyzgwms/index.shtml",
+      "checkedAt": "2027-01-02T09:46:02+08:00",
+      "reviewAfter": "2027-01-05T09:46:02+08:00",
+      "note": "官网正文明确2月14日截止并说明个人报名二维码；尚未实测二维码表单及名额，投递入口待核。"
     }
   ]
 }

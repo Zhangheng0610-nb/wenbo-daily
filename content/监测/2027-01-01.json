@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "mode": "archive-backfill",
+  "coverage": [
+    {
+      "sourceId": "ncha",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 3,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "cultural-relics-news",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "archaeology",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 3,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "museum-association",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "xinhua-wenbo",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 2,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    },
+    {
+      "sourceId": "cctv-wenbo",
+      "mode": "archive-backfill",
+      "status": "partial",
+      "checkedAt": null,
+      "candidateCount": 0,
+      "note": "本次重叠窗口补收；没有该日实际巡检记录。",
+      "checkedAtStatus": "unknown",
+      "checkedAtNote": "仅有后续补收，没有原日检查时间。"
+    }
+  ],
+  "items": [
+    {
+      "recordId": "operational-20270101-archaeology-0039-6088297shtml",
+      "date": "2027-01-01",
+      "title": "中国社会科学院建院50周年专题网站正式上线",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xwzx/skyw/202701/t20270101_6088297.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20270101-archaeology-0037-6088295shtml",
+      "date": "2027-01-01",
+      "title": "我们一起走过的2026——中国社会科学院年度视频",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xwzx/skyw/202701/t20270101_6088295.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20270101-archaeology-0038-6088296shtml",
+      "date": "2027-01-01",
+      "title": "社科要闻 | 中国社会科学院召开2026年度党建工作领导小组暨党风廉政建设领导小组专题会",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xwzx/skyw/202701/t20270101_6088296.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20270101-ncha-0041-22206708html",
+      "date": "2027-01-01",
+      "title": "文博日历丨两百多年前的壁挂 装下新年祝福“全家桶”",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2027/1/1/art_722_206708.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20270101-ncha-0042-22206710html",
+      "date": "2027-01-01",
+      "title": "看展览 | 博物馆展讯速览",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2027/1/1/art_722_206710.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "展览",
+        "博物馆"
+      ],
+      "tags": [
+        "展览",
+        "博物馆"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20270101-ncha-0040-22206706html",
+      "date": "2027-01-01",
+      "title": "祝您新年快乐！",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2027/1/1/art_722_206706.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20270101-xinhua-wenbo-0043-c46e4bdchtml",
+      "date": "2027-01-01",
+      "title": "山东完成首例考古出土文物规范化属地移交",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "http://sd.news.cn/20270101/9900a6a8ad25468cb7948f14ec46e4bd/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "山东",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "考古",
+        "政策行业"
+      ],
+      "tags": [
+        "考古",
+        "政策行业",
+        "山东"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "duplicateProvenance": {
+        "rule": "same_source_same_day_normalized_title",
+        "canonicalUrl": "http://sd.news.cn/20270101/9900a6a8ad25468cb7948f14ec46e4bd/c.html",
+        "duplicateUrls": [
+          "http://www.sd.xinhuanet.com/20270101/9900a6a8ad25468cb7948f14ec46e4bd/c.html"
+        ]
+      },
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20270101-xinhua-wenbo-0044-a5a56f3chtml",
+      "date": "2027-01-01",
+      "title": "西藏城乡历史文化遗产保护提升工程累计投入9.78亿元",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "http://tibet.news.cn/20270101/dbb7b2d7b5144516b8d2f3ffda5a56f3/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "西藏",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "文化遗产",
+        "政策行业"
+      ],
+      "tags": [
+        "文化遗产",
+        "政策行业",
+        "西藏"
+      ],
+      "impact": 60,
+      "selectedForDaily": true,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    }
+  ]
+}

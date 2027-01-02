@@ -102,6 +102,305 @@
   ],
   "items": [
     {
+      "recordId": "operational-20261231-archaeology-0024-6088215shtml",
+      "date": "2026-12-31",
+      "title": "内蒙古赤峰大甸子墓地人群的社会等级和健康状况",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/xslw/202612/t20261231_6088215.shtml"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "内蒙古",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业",
+        "内蒙古"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20261231-archaeology-0025-6088209shtml",
+      "date": "2026-12-31",
+      "title": "新发现 | 杭州神尼塔遗址发掘取得重要收获——揭露隋至清五期遗存，发现江南地区最早地宫",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261231_6088209.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "考古"
+      ],
+      "tags": [
+        "考古"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20261231-archaeology-0026-6088220shtml",
+      "date": "2026-12-31",
+      "title": "新发现丨辽墓新见——辽宁建平大拉罕沟村发现两座辽代壁画墓",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xwzx/kgdt/202612/t20261231_6088220.shtml"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "辽宁",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.9,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业",
+        "辽宁"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20261231-archaeology-0023-6088212shtml",
+      "date": "2026-12-31",
+      "title": "河西走廊东部地区汉代城址的空间分布研究",
+      "sources": [
+        {
+          "sourceId": "archaeology",
+          "name": "中国考古网",
+          "url": "http://kaogu.cssn.cn/xsqy/kycg/xslw/202612/t20261231_6088212.shtml"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20261231-ncha-0029-22206679html",
+      "date": "2026-12-31",
+      "title": "与时光交手的人——记2025年度“全国文物大工匠”、大足石刻研究院陈卉丽",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206679.html"
+        }
+      ],
+      "scope": "national",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "national",
+      "locationConfidence": 0.85,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 80,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20261231-ncha-0030-22206681html",
+      "date": "2026-12-31",
+      "title": "中国文物交流中心国际策展培训精准赋能 助力中小博物馆协同发展",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206681.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "博物馆",
+        "国际交流"
+      ],
+      "tags": [
+        "博物馆",
+        "国际交流"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20261231-ncha-0031-22206683html",
+      "date": "2026-12-31",
+      "title": "中国文物保护基金会第七届理事会换届大会暨第一次会议在京召开",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206683.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "文物保护",
+        "政策行业"
+      ],
+      "tags": [
+        "文物保护",
+        "政策行业"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20261231-ncha-0027-22206675html",
+      "date": "2026-12-31",
+      "title": "新年寄语",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206675.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20261231-ncha-0028-22206677html",
+      "date": "2026-12-31",
+      "title": "馆企共建 红色同行——“京彩丹心 e企绽放”党建共建联建活动一年间",
+      "sources": [
+        {
+          "sourceId": "ncha",
+          "name": "国家文物局",
+          "url": "http://www.ncha.gov.cn/art/2026/12/31/art_722_206677.html"
+        }
+      ],
+      "scope": "unassigned",
+      "primaryProvince": "",
+      "relatedProvinces": [],
+      "locationTier": "unassigned",
+      "locationConfidence": 0.0,
+      "themes": [
+        "政策行业"
+      ],
+      "tags": [
+        "政策行业"
+      ],
+      "impact": 45,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
+      "recordId": "operational-20261231-xinhua-wenbo-0033-47da7b6chtml",
+      "date": "2026-12-31",
+      "title": "“兵马俑——中国秦汉时期的文化遗产”展览在俄举行",
+      "sources": [
+        {
+          "sourceId": "xinhua-wenbo",
+          "name": "新华网文博",
+          "url": "https://www.news.cn/ci/20261231/1fa2c3a4d5374795b4781ba7647da7b6/c.html"
+        }
+      ],
+      "scope": "province",
+      "primaryProvince": "陕西",
+      "relatedProvinces": [],
+      "locationTier": "title",
+      "locationConfidence": 0.62,
+      "themes": [
+        "展览",
+        "文化遗产"
+      ],
+      "tags": [
+        "展览",
+        "文化遗产",
+        "陕西"
+      ],
+      "impact": 60,
+      "selectedForDaily": false,
+      "origin": "fixed-panel-monitoring",
+      "runType": "live",
+      "observedAt": "2027-01-02T09:42:08+08:00",
+      "observationDate": "2027-01-02"
+    },
+    {
       "recordId": "operational-20261231-xinhua-wenbo-0033-b059b8achtml",
       "date": "2026-12-31",
       "title": "“大音希声——湖北出土周代曾、楚古琴”展在湖北省博物馆开幕",
@@ -167,7 +466,14 @@
       "origin": "fixed-panel-monitoring",
       "runType": "live",
       "observedAt": "2026-12-31T09:46:58+08:00",
-      "observationDate": "2026-12-31"
+      "observationDate": "2026-12-31",
+      "duplicateProvenance": {
+        "rule": "same_source_same_day_normalized_title",
+        "canonicalUrl": "https://www.news.cn/culture/20261231/0fdf0f0ec4254d80851de4801c240a7c/c.html",
+        "duplicateUrls": [
+          "https://www.news.cn/ci/20261231/5da63ba2cc0447698e39691b9b28256a/c.html"
+        ]
+      }
     },
     {
       "recordId": "operational-20261231-xinhua-wenbo-0035-38532bechtml",

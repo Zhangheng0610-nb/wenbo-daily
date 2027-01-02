@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T09:42:26.290191+08:00",
+  "generatedAt": "2027-01-02T09:46:52.250234+08:00",
   "items": [
     {
       "id": "job-20696ce0f48470",
@@ -1413,6 +1413,31 @@
       "url": "jobs.html?status=all#job-0e5f1058a5cc6f"
     },
     {
+      "id": "job-8a215db8b530c7",
+      "kind": "intern",
+      "institution": "北京天文馆",
+      "position": "成人志愿者（讲解／运行服务／宣传设计／摄影摄像）",
+      "deadline": "2027-02-14（公告截止日期；扫码入口及实时名额待核）",
+      "deadlineAt": "2027-02-14T23:59:59+08:00",
+      "opensAt": null,
+      "timeStatus": "open",
+      "evidence": {
+        "jobId": "job-8a215db8b530c7",
+        "signature": "00e2ed9950a20d32d342ea86ef24e2f749bf3672995d1e97e1dacf5b807b5fbc",
+        "outcome": "supported",
+        "fields": [
+          "deadline"
+        ],
+        "sourceUrl": "https://www.bjp.org.cn/kphd/zyzzmqs/zyzgwms/index.shtml",
+        "checkedAt": "2027-01-02T09:46:02+08:00",
+        "reviewAfter": "2027-01-05T09:46:02+08:00",
+        "note": "官网正文明确2月14日截止并说明个人报名二维码；尚未实测二维码表单及名额，投递入口待核。",
+        "state": "incomplete",
+        "label": "报名核验依据不完整"
+      },
+      "url": "intern.html?status=all#job-8a215db8b530c7"
+    },
+    {
       "id": "job-9230a200a9e527",
       "kind": "intern",
       "institution": "UCCA尤伦斯当代艺术中心",
@@ -2479,6 +2504,7 @@
     "job-bca2b66249cdca",
     "job-21e36bbb06d436",
     "job-1c620389a6893a",
+    "job-8a215db8b530c7",
     "job-9078bf00070a92",
     "job-aa67e6b1ba43c9",
     "job-b1d1da65f600d0",
@@ -2529,8 +2555,8 @@
     "job-d3f8f544020b5b"
   ],
   "counts": {
-    "total": 115,
+    "total": 116,
     "recentEvidence": 11,
-    "reviewNeeded": 55
+    "reviewNeeded": 56
   }
 }
